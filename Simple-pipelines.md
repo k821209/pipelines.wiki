@@ -11,7 +11,7 @@ $ ll *
  drwxrwxr-x 4 k821209 k821209      4096  1?? 21 11:21 Bisulfite_Genome/
  -rwxr-xr-x 1 k821209 k821209 464854829  1?? 21 11:14 Vradi_ver6.fa*
 ```
-*Reference preparation in gw folder*
+1. Reference preparation in gw folder
 ```
  $bismark_genome_preparation --bowtie2 --path_to_bowtie /usr/local/bin/ /working_folder/gw/
 ```
