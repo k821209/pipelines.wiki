@@ -13,6 +13,7 @@ $ ll *
 ```
 1. running pipeline
 ```
+ file:run.bismark.sh
  path2bowtie=/where/is/
  path2samtools=/where/is/
  bismark_genome_preparation --bowtie2 --path_to_bowtie ${path2bowtie} ${PWD}/gw/
