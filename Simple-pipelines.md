@@ -11,9 +11,8 @@ $ ll *
  drwxrwxr-x 4 k821209 k821209      4096  1?? 21 11:21 Bisulfite_Genome/
  -rwxr-xr-x 1 k821209 k821209 464854829  1?? 21 11:14 Vradi_ver6.fa*
 ```
-1. running pipeline
+1. file:run.bismark.sh
 ```
- file:run.bismark.sh
  path2bowtie=/where/is/
  path2samtools=/where/is/
  bismark_genome_preparation --bowtie2 --path_to_bowtie ${path2bowtie} ${PWD}/gw/
