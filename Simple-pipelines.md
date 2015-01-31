@@ -32,9 +32,15 @@ samtools mpileup -DSugf Enzyme_site_block_ApeKI.txt.fa *.bam | bcftools view -bv
 
 False discovery rate (FDR) calculation using R
 
-    > source("http://bioconductor.org/biocLite.R")
-    > biocLite("qvalue")
-    > library(qvalue)
-    > p<-scan("S_all.pv.txt.pv")
-    > qobj <- qvalue(p)
-    > qwrite(qobj, filename="myresults.txt")
+```
+> source("http://bioconductor.org/biocLite.R")
+> biocLite("qvalue")
+
+> library(qvalue)
+> p<-scan("S_all.pv.txt.pv")
+> qobj <- qvalue(p)
+> qobj1 <- qvalue(p, lambda=0.5, robust=TRUE)
+> qobj2 <- qvalue(p, fdr.level=0.05, pi0.method="bootstrap")
+> qwrite(qobj, filename="myresults.txt")
+
+```
