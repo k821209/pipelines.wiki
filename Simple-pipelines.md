@@ -37,7 +37,7 @@ False discovery rate (FDR) calculation using R
 > biocLite("qvalue")
 
 > library(qvalue)
-> p<-scan("S_all.pv.txt.pv")
+> p<-scan("S_all.pv.txt.pv") # only number containing file ex > 1 \n 0.01 \n 0.2 \n ...
 > qobj <- qvalue(p)
 > qobj1 <- qvalue(p, lambda=0.5, robust=TRUE)
 > qobj2 <- qvalue(p, fdr.level=0.05, pi0.method="bootstrap")
