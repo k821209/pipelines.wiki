@@ -27,3 +27,14 @@ For GBS, we can use whole reference genome for read mapping procedure or sub gen
 ```
 samtools mpileup -DSugf Enzyme_site_block_ApeKI.txt.fa *.bam | bcftools view -bvcg - > all.bvcg.bcf
 ```
+
+**Q value**
+
+False discovery rate (FDR) calculation using R
+
+    > source("http://bioconductor.org/biocLite.R")
+    > biocLite("qvalue")
+    > library(qvalue)
+    > p<-scan("S_all.pv.txt.pv")
+    > qobj <- qvalue(p)
+    > qwrite(qobj, filename="myresults.txt")
