@@ -44,3 +44,33 @@ False discovery rate (FDR) calculation using R
 > qwrite(qobj, filename="myresults.txt")
 
 ```
+
+**RWebLogo**
+
+```
+file:S_total.CHG.context.7mer.lensync
+GACCGTG
+GACCGAA
+TGCAGCA
+TGCTGCA
+TTCTGTT
+AACAGAA
+CACTGTT
+AACAGTG
+CTCTGTC
+GACAGAG
+AACTGCT
+AGCAGTT
+GTCCGTA
+AACTGCA
+TGCAGTT
+TACTGTC
+GACAGTA
+....
+```
+```
+> library('RWebLogo')
+> data_CHG <- read.table('S_total.CHG.context.7mer.lensync',header=F)
+> aln_CHG <- as.character(data_CHG[,1])
+> weblogo(seqs=aln_CHG, file.out='mylogo.CHG.pdf')
+```
