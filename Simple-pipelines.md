@@ -74,3 +74,9 @@ GACAGTA
 > aln_CHG <- as.character(data_CHG[,1])
 > weblogo(seqs=aln_CHG, file.out='mylogo.CHG.pdf')
 ```
+
+**Weblogo python**
+
+```
+weblogo --format pdf --size large --resolution 300 --datatype fasta --composition "{'A':20, 'C':30, 'G':30, 'T':20}" --fin S_total.CG.context.fa > S_total.CG.context.fa.pdf
+```
