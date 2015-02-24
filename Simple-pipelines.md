@@ -81,3 +81,10 @@ GACAGTA
 # composition 에 예상되는 비율을 넣어줘야 함!
 weblogo --format pdf --size large --resolution 300 --datatype fasta --composition "{'A':20, 'C':30, 'G':30, 'T':20}" --fin S_total.CG.context.fa > S_total.CG.context.fa.pdf
 ```
+
+**RNA structure**
+
+```
+~/programs/RNAstructure/exe/MaxExpect comp_test3.fa comp_test3.fa.me.ct --sequence
+# 결과 outfile.ct 는 jViz.Rna 로 Visualization
+```
