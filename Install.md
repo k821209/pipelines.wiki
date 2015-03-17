@@ -8,7 +8,7 @@ R과 연동을 위해
 https://github.com/takluyver/IRkernel
 
 ```sh
-sudo apt-get install libtool
+sudo apt-get install libtool autoconf automake uuid-dev build-essential
 
 git clone git://github.com/jedisct1/libsodium.git
 cd libsodium
