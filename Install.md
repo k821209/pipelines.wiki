@@ -33,4 +33,8 @@ cd czmq
 sudo make install
 sudo ldconfig
 cd ..
+
+git clone https://github.com/zeromq/cppzmq.git
+cd cppzmq
+sudo cp zmq.hpp /usr/local/include/ 
 ```
