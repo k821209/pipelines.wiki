@@ -8,6 +8,8 @@ R과 연동을 위해
 https://github.com/takluyver/IRkernel
 
 ```sh
+sudo apt-get install libtool
+
 git clone git://github.com/jedisct1/libsodium.git
 cd libsodium
 ./autogen.sh
