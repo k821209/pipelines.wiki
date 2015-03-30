@@ -32,3 +32,32 @@ merge
 4  baz   3        NaN   NaN
 5  NaN   NaN      qux   7
 ```
+merge 이후 nan 있는 행/열 지우기
+```python
+In [45]: df
+Out[45]: 
+   one       two     three
+a  NaN  0.036220  0.184735
+c  NaN -0.271020  1.288393
+e  NaN  0.000000  0.000000
+f  NaN  0.000000  0.000000
+h  NaN -0.059268  0.249698
+
+In [46]: df.dropna(axis=0)
+Out[46]: 
+Empty DataFrame
+Columns: [one, two, three]
+Index: []
+
+In [47]: df.dropna(axis=1)
+Out[47]: 
+        two     three
+a  0.036220  0.184735
+c -0.271020  1.288393
+e  0.000000  0.000000
+f  0.000000  0.000000
+h -0.059268  0.249698
+
+In [48]: df['one'].dropna()
+Out[48]: Series([], Name: one, dtype: float64)
+```
