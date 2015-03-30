@@ -5,7 +5,7 @@ import pandas as pd
 df = pd.read_csv('S_total.CG.q.dict.exonmethylv.txt',sep='\t')
 print(df)
 ```
-***result***
+result
 ```sh
                    genename  TotalM    TotalU  Methylation Level
 Vradi02g00170.1           0     831  0.000000           2.747080
