@@ -13,7 +13,7 @@ Vradi0223s00280.1         0     289  0.000000           0.000000
 Vradi06g13740.1           0     679  0.000000           0.000000
 Vradi05g10140.1           0     580  0.000000           5.414350
 ```
-merge
+**merge**
 ```sh
 >>> A              >>> B
     lkey value         rkey value
@@ -32,7 +32,7 @@ merge
 4  baz   3        NaN   NaN
 5  NaN   NaN      qux   7
 ```
-merge 이후 nan 있는 행/열 지우기
+**merge 이후 nan 있는 행/열 지우기**
 ```python
 In [45]: df
 Out[45]: 
@@ -61,8 +61,7 @@ h -0.059268  0.249698
 In [48]: df['one'].dropna()
 Out[48]: Series([], Name: one, dtype: float64)
 ```
-add column
-
+**add column**
 trait_category라는 column을 새로 만들고 이 것은 QTL_name이라는 기존의 Column의 값을 dicName2Cat이라는 딕셔너리에 키값으로 넣은 뒤 나오는 value값으로 채운다. 
 ```python
 df_soybean_QTL["trait_category"] = df_soybean_QTL["QTL_name"].apply(dicName2Cat.get)
