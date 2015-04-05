@@ -61,3 +61,9 @@ h -0.059268  0.249698
 In [48]: df['one'].dropna()
 Out[48]: Series([], Name: one, dtype: float64)
 ```
+add column
+
+trait_category라는 column을 새로 만들고 이 것은 QTL_name이라는 기존의 Column의 값을 dicName2Cat이라는 딕셔너리에 키값으로 넣은 뒤 나오는 value값으로 채운다. 
+```python
+df_soybean_QTL["trait_category"] = df_soybean_QTL["QTL_name"].apply(dicName2Cat.get)
+```
