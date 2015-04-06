@@ -1,5 +1,10 @@
 **Pandas**
 http://pandas.pydata.org/pandas-docs/dev/cookbook.html
+
+visualization
+
+http://pandas.pydata.org/pandas-docs/stable/visualization.html
+
 ```python
 import pandas as pd
 df = pd.read_csv('S_total.CG.q.dict.exonmethylv.txt',sep='\t')
