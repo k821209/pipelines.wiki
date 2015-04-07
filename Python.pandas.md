@@ -72,3 +72,11 @@ trait_category라는 column을 새로 만들고 이 것은 QTL_name이라는 기
 ```python
 df_soybean_QTL["trait_category"] = df_soybean_QTL["QTL_name"].apply(dicName2Cat.get)
 ```
+
+**word frequency**
+```python
+from collections import Counter
+counter = Counter(df_PGDB_sub["Scientific name"])
+counter
+```
+>Counter({'Solanum lycopersicum': 21607, 'Arachis hypogaea': 14392, 'Manihot esculenta': 7946, 'Trifolium pratense': 7493, 'Glycine max': 7020, 'Fragaria x ananassa': 5818, 'Capsicum annuum': 5753, 'Eucalyptus camaldulensis': 5684, 'Raphanus sativus': 5068, 'Brassica napus': 2156, 'Trifolium repens': 1993, 'Brassica rapa': 1893, 'Brassica oleracea': 1556, 'Medicago truncatula': 1435, 'Lotus japonicus': 1155, 'Nicotiana tabacum': 912, 'Malus x domestica': 902, 'Jatropha curcas': 855, 'Camellia sinensis': 850, 'Solanum tuberosum': 550, 'Dianthus caryophyllus': 496, 'Vitis vinifera': 424, 'Lactuca sativa': 420, 'Prunus persica': 401, 'Allium cepa': 271, 'Ricinus communis': 223, 'Brachypodium distachyon': 214, 'Theobroma cacao': 199, 'Cajanus cajan': 142, 'Fragaria vesca': 105, 'Ipomoea nil': 75, 'Populus trichocarpa': 67, 'Carica papaya': 53, 'Phoenix dactylifera': 42, 'Citrus unshiu': 41, 'Eucalyptus globulus': 38, 'Allium fistulosum': 33, 'Chrysanthemum morifolium': 26, 'Spinacia oleracea': 23, 'Cucumis sativus': 2})
