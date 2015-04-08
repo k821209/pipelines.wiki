@@ -86,6 +86,7 @@ counter
 ```python
 c = df_PGDB_sub["Scientific name"].value_counts()
 c
+#c.plot(kind='bar') # plotting
 ```
 >Solanum lycopersicum        21607
 Arachis hypogaea            14392
