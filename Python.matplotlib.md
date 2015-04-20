@@ -10,3 +10,9 @@ import matplotlib.patches as mpatches
 colors = sns.color_palette("deep", 20)
 plt.figlegend([mpatches.Patch(color=colors[x]) for x in dicCat2num.values()],list(dicCat2num.keys()),'upper right')
 ```
+
+**savefig시에 짤릴때 추가**
+
+``` python
+plt.gcf().subplots_adjust(bottom=0.15)
+```
