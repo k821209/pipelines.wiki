@@ -1,4 +1,7 @@
-**run server**
+**basic commands**
 ```sh
-k821209@cropgenomics03:~/django/mysite$ python manage.py runserver 0.0.0.0:8000
+# run server
+~/django/mysite$ python manage.py runserver 0.0.0.0:8000
+# app start
+~/django/mysite$ python manage.py startapp polls
 ```
