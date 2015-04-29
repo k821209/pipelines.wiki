@@ -31,3 +31,5 @@ models.CharField(max_length=200) 의 경우는 max_length값을 지정해줘야�
 # migration run
 ~/django/mysite$ python manage.py migrate
 ```
+
+django에서는 class myname(model.Model): 과 같은 모양을 많이 쓰게 되는데 model.Model이라는 class를 내가 지정한 클레스 이름으로 불러온뒤에 model.Model에 있는 변수들을 설정하는 작업을 하는 것이라고 이해하는 것이 편하다. 
