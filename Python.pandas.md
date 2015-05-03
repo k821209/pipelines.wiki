@@ -7,7 +7,7 @@ http://pandas.pydata.org/pandas-docs/stable/visualization.html
 
 ```python
 import pandas as pd
-df = pd.read_csv('S_total.CG.q.dict.exonmethylv.txt',sep='\t')
+df = pd.read_csv('S_total.CG.q.dict.exonmethylv.txt',sep='\t') # header=None 을 넣으면 헤더를 숫자로 알아서 넣어줌.
 print(df)
 ```
 result
