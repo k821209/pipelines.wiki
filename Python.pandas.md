@@ -114,7 +114,7 @@ Solanum tuberosum             550
 dtype: int64
 
 **각 row를 iteration**
--df.iterrows() : generator를 만들기 때문에 for를 사용가능
+- df.iterrows() : generator를 만들기 때문에 for를 사용가능
 
 **원하는 col을 index화**
--df.set_index("원하는col이름")
+- df.set_index("원하는col이름")
