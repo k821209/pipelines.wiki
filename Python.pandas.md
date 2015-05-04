@@ -1,5 +1,6 @@
-**Pandas**
-http://pandas.pydata.org/pandas-docs/dev/cookbook.html
+**Pandas** 
+http://pandas.pydata.org/pandas-docs/dev/cookbook.html 
+https://gist.github.com/why-not/4582705
 
 visualization
 
