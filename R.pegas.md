@@ -3,7 +3,7 @@
 # pegas가 안깔려 있을 경우
 install.packages("pegas")
 ```
-다음 파일을 준비한다 alignment파일을 parsing
+multiple alignment 를 다음과 같이 parsing 
 ```sh
 #seq.dat
 a,t,g,c,g,c,g,c,g,g,g,g,g
