@@ -1,0 +1,20 @@
+**Tajima D**
+```R
+# pegas가 안깔려 있을 경우
+install.packages("pegas")
+```
+다음 파일을 준비한다 alignment파일을 parsing
+```sh
+#seq.dat
+a,t,g,c,g,c,g,c,g,g,g,g,g
+a,t,g,g,c,c,g,c,g,g,g,c,g
+a,t,c,g,g,c,g,c,g,g,c,g,g
+a,t,c,g,g,c,g,c,g,g,c,g,g
+```
+```R
+library("pegas")
+data <- read.csv("seq.dat",header=F)
+data <- as.matrix(data)
+data <- as.DNAbin(data)
+tajima.test(data)
+```
