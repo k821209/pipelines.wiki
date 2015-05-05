@@ -1,3 +1,5 @@
+**figure size**
+- figure(num=None, figsize=(8, 6), dpi=80, facecolor='w', edgecolor='k')
 **subplots legend**
 
 용법 : plt.figlegend([1.],[2.],3.)
