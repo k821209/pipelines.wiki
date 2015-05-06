@@ -9,6 +9,7 @@
 2. 각 인스턴스들에 해당하는 라벨 리스트
 3. 레전드 위치
 ```python
+import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 colors = sns.color_palette("deep", 20)
 plt.figlegend([mpatches.Patch(color=colors[x]) for x in dicCat2num.values()],list(dicCat2num.keys()),'upper right')
