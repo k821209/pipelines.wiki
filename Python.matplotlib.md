@@ -1,3 +1,15 @@
+**import**
+```python
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+colors = sns.color_palette("deep", 20)
+sns.set(context="poster")
+sns.set_style("dark")
+%matplotlib inline
+```
+
 **plot**
 ```python
 fig, ((ax1,ax2,ax3,ax4,ax5)) = plt.subplots(1,5,sharey=True,figsize=(15, 6))
