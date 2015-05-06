@@ -1,6 +1,6 @@
 **plot**
 ```python
-fig, ((ax1,ax2,ax3),(ax4,ax5,ax6),(ax7,ax8,ax9),(ax10,ax11,ax12),(ax13,ax14,ax15)) = plt.subplots(5,3,sharey=True)
+fig, ((ax1,ax2,ax3,ax4,ax5)) = plt.subplots(1,5,sharey=True,figsize=(15, 6))
 x = df_WE_Aly[0][:5]
 y = df_WE_Aly[1][:5]
 ax1.plot(np.arange(len(y)),y)
