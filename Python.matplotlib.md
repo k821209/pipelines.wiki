@@ -4,7 +4,8 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
-colors = sns.color_palette("deep", 20)
+#colors = sns.color_palette("deep", 20)
+colors = sns.choose_colorbrewer_palette('qualitative') #{‘sequential’, ‘diverging’, ‘qualitative’}
 sns.set(context="poster")
 sns.set_style("dark")
 %matplotlib inline
