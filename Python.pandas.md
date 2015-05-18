@@ -113,6 +113,11 @@ Solanum tuberosum             550
 ...
 dtype: int64
 
+**dataframe 만들기 **
+```python
+#array to df
+pd.DataFrame(data[1:,1:], index=data[1:,0], columns=data[0,1:])
+```
 **각 row를 iteration**
 - df.iterrows() : generator를 만들기 때문에 for를 사용가능
 
