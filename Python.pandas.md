@@ -122,6 +122,7 @@ dtype: int64
 - df.index
 ```python
 for i in df.index:
-    print df.ix[i]
+    print df.ix[i].values  # values : 반환되는 series를 numpy array로 바꿔줌
+```
 **df 행열 전환**
 - df.T
