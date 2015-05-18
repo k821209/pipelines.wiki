@@ -118,6 +118,10 @@ dtype: int64
 
 **원하는 col을 index화**
 - df.set_index("원하는col이름")
-
+**index를 generate**
+- df.index
+```python
+for i in df.index:
+    print df.ix[i]
 **df 행열 전환**
 - df.T
