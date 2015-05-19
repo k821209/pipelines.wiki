@@ -10,7 +10,13 @@ sns.set(context="poster")
 sns.set_style("dark")
 %matplotlib inline
 ```
-
+**colors**
+```python
+n=20 # number of colors
+color=iter(cm.rainbow(np.linspace(0,1,n)))
+c=next(color)
+plt.plot(x,y,c=c)
+```
 **plot**
 ```python
 fig, ((ax1,ax2,ax3,ax4,ax5)) = plt.subplots(1,5,sharey=True,figsize=(15, 6))
