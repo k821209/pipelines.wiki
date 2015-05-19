@@ -12,6 +12,7 @@ sns.set_style("dark")
 ```
 **colors**
 ```python
+import matplotlib.cm as cm
 n=20 # number of colors
 color=iter(cm.rainbow(np.linspace(0,1,n)))
 c=next(color)
