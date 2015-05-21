@@ -127,6 +127,9 @@ pd.DataFrame(data[1:,1:], index=data[1:,0], columns=data[0,1:])
 **index select**
 - df.loc["indexname"]
 
+**select multiple column**
+- df[["col1","col2"]]
+
 **column reordering**
 - df = df.reindex_axis(sorted(df.columns), axis=1)
 - df = df.reindex_axis([l,i,s,t], axis=1)
