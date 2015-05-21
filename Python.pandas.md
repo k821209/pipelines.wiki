@@ -124,6 +124,9 @@ pd.DataFrame(data[1:,1:], index=data[1:,0], columns=data[0,1:])
 **원하는 col을 index화**
 - df.set_index("원하는col이름")
 
+**index select**
+= df.loc("indexname")
+
 **column reordering**
 - df = df.reindex_axis(sorted(df.columns), axis=1)
 - df = df.reindex_axis([l,i,s,t], axis=1)
