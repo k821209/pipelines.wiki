@@ -6,3 +6,10 @@
 
 **euclidean distance**
 - numpy.linalg.norm(a-b)
+
+**numpy ndarray, unique rows retrieve**
+```python
+x = np.array([[1,1],[1,1],[2,1],[2,1]])
+new_x = [tuple(row) for row in x]
+np.vstack(set(new_x))
+```
