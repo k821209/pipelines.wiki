@@ -38,3 +38,7 @@ git clone https://github.com/zeromq/cppzmq.git
 cd cppzmq
 sudo cp zmq.hpp /usr/local/include/ 
 ```
+
+**blast2go**
+
+https://www.blast2go.com/local-blast2go-database-installation
