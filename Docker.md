@@ -10,6 +10,8 @@ $ wget -qO- https://get.docker.com/ | sh
 ```
 **명령**
 
+이유는 모르겠지만 맥에서는 sudo안해도 되고, 우분투 서버에서는 꼭 sudo를 붙여줘야됨. 
+
 ```sh
 $ docker search ubuntu # 우분투라는 이름을 가진 이미지를 검색함. 도커 서버에서 다운 받을 수 있음 
 $ docker pull ubuntu:lastest # 기본 우분투 이미지의 최신 버전을 받아서 HostOS로 사용. 상당히 빠르다. 
@@ -58,4 +60,20 @@ kangbase            0.1                 1ceaa0f0bfc7        25 minutes ago      
 ubuntu              latest              fa81ed084842        5 days ago          188.3 MB
 
 $ docker push k821209/bioinfo:0.1
+
+```
+
+```sh
+$ sudo docker pull k821209/bioinfo:0.1
+0.1: Pulling from k821209/bioinfo
+e118faab2e16: Pull complete 
+7e2c5c55ef2c: Pull complete 
+e04c66a223c4: Pull complete 
+fa81ed084842: Pull complete 
+1ceaa0f0bfc7: Already exists 
+Digest: sha256:aedf5cbde894772968d068b29fada4923d96f76b1f3b8984ab2dc8ce96cb957a
+Status: Downloaded newer image for k821209/bioinfo:0.1
+$ sudo docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+k821209/bioinfo     0.1                 1ceaa0f0bfc7        55 minutes ago      1.644 GB
 ```
