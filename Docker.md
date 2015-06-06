@@ -31,4 +31,28 @@ $ docker rmi ubuntu:latest # 이미지 삭제하기
 
 $ docker commit -a "Kang, Yang Jae <kangyangjae@gmail.com>" -m "add log.txt" hello kangbase:0.1
 #hello 라는 컨테이너를 호스트 이미지에 병합하여 새로운 이미지를 만든다. -a 는 기록자, -m은 로그파일
+
+## 새로운 이미지를 도커 허브에 올리는 과정
+$ docker login # 도커허브에 가입해야됨 일단.
+Username: ***
+Password: 
+Email: kangyangjae@gmail.com
+WARNING: login credentials saved in /Users/kangyangjae/.dockercfg.
+Login Succeeded
+
+$ docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+kangbase            0.1                 1ceaa0f0bfc7        22 minutes ago      1.644 GB
+ubuntu              latest              fa81ed084842        5 days ago          188.3 MB
+
+$ docker tag 1ceaa0f0bfc7 k821209/bioinfo:0.1
+# 도커 이미지를 허브에 올릴 수 있게 repo 이름 지어주는 것. 좀 귀찮은 스텝인듯?
+
+$ docker images
+REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
+k821209/bioinfo     0.1                 1ceaa0f0bfc7        25 minutes ago      1.644 GB
+kangbase            0.1                 1ceaa0f0bfc7        25 minutes ago      1.644 GB
+ubuntu              latest              fa81ed084842        5 days ago          188.3 MB
+
+$ docker push k821209/bioinfo:0.1
 ```
