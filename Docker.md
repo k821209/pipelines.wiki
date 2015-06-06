@@ -1,0 +1,31 @@
+Docker란, 
+
+1. Host OS (Image)에 Guest구획 (컨테이너) 을 제공함. 
+2. Guest구획의 활동은 Host OS에 영향을 미치지 않음. 
+3. Guest구획의 활동은 기록됨
+4. Guest구획의 활동을 모아서 하나의 Image를 생성가능. 
+
+**명령**
+
+```sh
+$ docker search ubuntu # 우분투라는 이름을 가진 이미지를 검색함. 도커 서버에서 다운 받을 수 있음 
+$ docker pull ubuntu:lastest # 기본 우분투 이미지의 최신 버전을 받아서 HostOS로 사용. 상당히 빠르다. 
+$ docker run -i -t --name hello ubuntu /bin/bash # hello라는 이름의 컨테이너를 생성 
+# /bin/bash를 실행하고, -i , -t (interactive, Pseudo-tty) 옵션을 주면 일반적인 커맨드 창을 열어줌.
+# -d 옵션을 주면 백그라운드로 실행함
+
+$ exit
+# exit를 하면 컨테이너는 stop됨
+
+$ docker start hello
+# hello 컨테이너를 다시 실행 restart 하면 재부팅 stop하면 정지.
+
+$ docker ps 
+# docker 컨테이너 실행 현황 -a 옵션을 주면 정지된 애들까지 보여줌
+
+$ docker attach hello # 실행된 컨테이너에 접속
+
+$ docker rm hello # 컨테이너 제거
+$ docker rmi ubuntu:latest # 이미지 삭제하기 
+```
+
