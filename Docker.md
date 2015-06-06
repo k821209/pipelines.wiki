@@ -4,7 +4,10 @@ Docker란,
 2. Guest구획의 활동은 Host OS에 영향을 미치지 않음. 
 3. Guest구획의 활동은 기록됨
 4. Guest구획의 활동을 모아서 하나의 Image를 생성가능. 
-
+**설치**
+```sh
+$ wget -qO- https://get.docker.com/ | sh
+```
 **명령**
 
 ```sh
