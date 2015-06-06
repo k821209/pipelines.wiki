@@ -10,6 +10,7 @@ Docker란,
 ```sh
 $ docker search ubuntu # 우분투라는 이름을 가진 이미지를 검색함. 도커 서버에서 다운 받을 수 있음 
 $ docker pull ubuntu:lastest # 기본 우분투 이미지의 최신 버전을 받아서 HostOS로 사용. 상당히 빠르다. 
+$ docker images # 설치된 이미지 확인
 $ docker run -i -t --name hello ubuntu /bin/bash # hello라는 이름의 컨테이너를 생성 
 # /bin/bash를 실행하고, -i , -t (interactive, Pseudo-tty) 옵션을 주면 일반적인 커맨드 창을 열어줌.
 # -d 옵션을 주면 백그라운드로 실행함
@@ -31,4 +32,3 @@ $ docker rmi ubuntu:latest # 이미지 삭제하기
 $ docker commit -a "Kang, Yang Jae <kangyangjae@gmail.com>" -m "add log.txt" hello kangbase:0.1
 #hello 라는 컨테이너를 호스트 이미지에 병합하여 새로운 이미지를 만든다. -a 는 기록자, -m은 로그파일
 ```
-
