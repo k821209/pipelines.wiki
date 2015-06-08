@@ -4,3 +4,8 @@ nr database to gpu format db
 $ $bindir/makeblastdb -in ./nr -out ./sorted_nr -sort_volumes -input_type blastdb -dbtype prot -max_file_sz 200MB
 # max file size를 조절하면 메모리 문제를 해결할 수 있다 메모리 킬이 나면 줄이자.
 ```
+
+**실행**
+```sh
+$ gpu_blastp -db ../db/sorted_nr -query best_candidates.pep -gpu t -method 2
+$ 
