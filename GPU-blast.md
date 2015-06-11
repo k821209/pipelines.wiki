@@ -8,4 +8,4 @@ $ $bindir/makeblastdb -in ./nr -out ./sorted_nr -sort_volumes -input_type blastd
 **실행**
 ```sh
 $ gpu_blastp -db ../db/sorted_nr -query best_candidates.pep -gpu t -method 2
-$ 
+$ gpu_blastp -db db -query input.fa -gpu t -evalue 1e-5 -outfmt 7 -num_alignments 1 -out out.ev1e5.out
