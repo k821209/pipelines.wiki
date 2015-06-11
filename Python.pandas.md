@@ -142,3 +142,9 @@ for i in df.index:
 ```
 **df 행열 전환**
 - df.T
+**data frame save**
+```python
+df.to_pickle(file_name)  # where to save it, usually as a .pkl
+df = pd.read_pickle(file_name)
+```
+```
