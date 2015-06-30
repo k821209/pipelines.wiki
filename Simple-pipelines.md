@@ -1,3 +1,8 @@
+**Jellyfish:Kmercount**
+```sh
+$ zcat SunhwaN_?.fastq.gz | jellyfish count -C -m 22 -s 50G -t 10 -c 6 -o output /dev/fd/0
+$ jellyfish histo -o hist.out output_0 
+```
 **BSseq**
 ```
 $ ll *
