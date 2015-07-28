@@ -1,3 +1,7 @@
+**beagle path**
+
+/usr/local/lib64/ 에 비글라이브러리를 패스로 잡아줘야한다. 
+
 **check**
 
 다음 명령을 통해 GPU가 잡혀야된다.
