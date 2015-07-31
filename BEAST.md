@@ -13,4 +13,5 @@ java -jar ../../programs/BEASTv1.8.2/lib/beast.jar -beagle_info
 **실행**
 ```sh
 $ java -jar ../../programs/BEASTv1.8.2/lib/beast.jar -beagle_GPU -beagle_order 1,2,3 bean_180.xml
+$ treeannotator -burnin 1000 -heights mean test.trees out.txt
 ```
