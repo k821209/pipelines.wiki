@@ -27,6 +27,7 @@ ax1.set_xticklabels(x, rotation=60,ha='right')
 ```
 
 **figure size**
+- sns.set_context(rc={"figure.figsize": (16, 5)})
 - figure(num=None, figsize=(8, 6), dpi=80, facecolor='w', edgecolor='k')
 
 **subplots legend**
