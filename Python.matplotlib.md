@@ -43,6 +43,11 @@ import matplotlib.patches as mpatches
 colors = sns.color_palette("deep", 20)
 plt.figlegend([mpatches.Patch(color=colors[x]) for x in dicCat2num.values()],list(dicCat2num.keys()),'upper right')
 ```
+서브플랏의 공통 라벨! 
+```python
+fig.text(0.5, 0.04, 'common X', ha='center')
+fig.text(0.04, 0.5, 'common Y', va='center', rotation='vertical')
+```
 
 **savefig시에 짤릴때 추가**
 
