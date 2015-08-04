@@ -1,3 +1,12 @@
+**Trinity RNAseq assemble**
+
+```sh
+#single end
+/path/trinityrnaseq_r2013-02-25/Trinity.pl --seqType fq --single ERR185151.fastq --JM 2G --CPU 4 --no_cleanup --monitoring
+#paired end
+메뉴얼 보삼
+```
+
 **Jellyfish:Kmercount**
 ```sh
 $ zcat SunhwaN_?.fastq.gz | jellyfish count -C -m 22 -s 50G -t 10 -c 6 -o output /dev/fd/0
