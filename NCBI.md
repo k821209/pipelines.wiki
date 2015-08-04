@@ -1,6 +1,7 @@
 **Aspera download**
 
 만약에 SRR304976.sra를 받고 싶다면 절대주소는 다음과 같다.
+
 /sra/sra-instant/reads/ByRun/sra/SRR/**SRR304**/**SRR304976**/**SRR304976.sra** 
 
 ```sh
