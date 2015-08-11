@@ -1,3 +1,13 @@
+**원격 데스크탑에서 자격증명 에러가 날때**
+
+1. 원격 데스크탑을 실행한다. mstsc 
+2. 옵션을 누른뒤 서버주소와 아이디를 입력하고 다른이름으로 저장을 눌러 원격 데스크탑 파일을 만든다.
+3. 메모장과 같은 에디터로 해당 파일을 열고 마지막 줄에 
+4. enablecredsspsupport:i:0
+5. 를 추가한뒤 파일을 열어서 접속한다. 
+6. 끝
+
+
 **cannot find -lgfortran**
 ```sh
 $ gfortran -print-file-name=libgfortran.so
