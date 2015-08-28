@@ -1,3 +1,34 @@
+**Venndia gram**
+
+```
+Filename : ts.Rin
+Flower       Leaf       Pod       Root
+Vang01g00010    Vang01g00010    Vang01g00010    Vang01g00010
+Vang01g00020    Vang01g00030    Vang01g00030    Vang01g00020
+Vang01g00030    Vang01g00050    Vang01g00050    Vang01g00030
+Vang01g00050    Vang01g00110    Vang01g00110    Vang01g00050
+Vang01g00110    Vang01g00120    Vang01g00120    Vang01g00110
+Vang01g00120    Vang01g00160    Vang01g00160    Vang01g00120
+Vang01g00140    Vang01g00170    Vang01g00170    Vang01g00140
+Vang01g00160    Vang01g00250    Vang01g00250    Vang01g00160
+Vang01g00170    Vang01g00270    Vang01g00270    Vang01g00170
+Vang01g00180    Vang01g00310    Vang01g00310    Vang01g00250
+Vang01g00210    Vang01g00320    Vang01g00320    Vang01g00270
+.....
+```
+
+```R
+source("http://faculty.ucr.edu/~tgirke/Documents/R_BioCond/My_R_Scripts/overLapper.R")
+sets <- read.delim("ts.Rin")
+setlist <- lapply(colnames(sets), function(x) as.character(sets[sets[,x]!="", x]))
+names(setlist) <- colnames(sets)
+OLlist <- overLapper(setlist=setlist, sep="", type="vennsets"); OLlist; names(OLlist)
+setlist5 <- setlist[1:5]; OLlist5 <- overLapper(setlist=setlist5, sep="", type="vennsets")
+counts <- sapply(OLlist5$Venn_List, length)
+vennPlot(counts=counts, ccol=c(rep(1,30),2), lcex=1.5, ccex=c(rep(1.5,5), rep(0.6,25),1.5))
+```
+
+
 **Interpro**
 
 ```sh
