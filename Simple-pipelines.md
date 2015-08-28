@@ -1,3 +1,9 @@
+**Interpro**
+
+```sh
+$/data2/k821209/programs/interproscan-5-RC4/interproscan.sh -appl Pfam -T /data2/k821209/Mungbean/maker4/TMP/ -i target.pep.fa
+```
+
 **LTR search using gt**
 
 ```sh
