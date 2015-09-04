@@ -1,3 +1,9 @@
+**ipython notebook server**
+
+```sh
+$ ipython notebook --profile=nbserver
+```
+
 **Venndia gram**
 
 ```
