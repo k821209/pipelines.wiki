@@ -25,6 +25,11 @@ y = df_WE_Aly[1][:5]
 ax1.plot(np.arange(len(y)),y)
 ax1.set_xticks(np.arange(len(y)))
 ax1.set_xticklabels(x, rotation=60,ha='right')
+
+
+## histogram
+x = df_phenotype_mask['Height'].values.astype(float)
+plt.hist(x,bins=np.arange(min(x),max(x),1))
 ```
 
 **figure size**
