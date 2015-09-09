@@ -13,3 +13,12 @@ x = np.array([[1,1],[1,1],[2,1],[2,1]])
 new_x = [tuple(row) for row in x]
 np.vstack(set(new_x))
 ```
+**2d array to 1d array**
+
+```python
+a = np.array([[1,2,3], [4,5,6]])
+b = a.ravel()
+
+In [14]: b
+Out[14]: array([1, 2, 3, 4, 5, 6])
+```
