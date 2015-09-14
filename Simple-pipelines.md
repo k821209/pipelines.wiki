@@ -1,3 +1,51 @@
+**Orthomcl**
+
+orthomcl 는 알아서 이름을 바꾸면된다.
+Make config file : orthomcl.config.template
+dbVendor=mysql
+dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:localhost:3306
+dbLogin=orthomcl
+dbPassword=8804555
+similarSequencesTable=SimilarSequences
+orthologTable=Ortholog
+inParalogTable=InParalog
+coOrthologTable=CoOrtholog
+interTaxonMatchView=InterTaxonMatch
+percentMatchCutoff=50
+evalueExponentCutoff=-5
+oracleIndexTblSpc=NONE
+```sh
+$ mysql -u root -p
+mysql> CREATE DATABASE orthomcl;
+mysql> GRANT SELECT,INSERT,UPDATE,DELETE,CREATE VIEW,CREATE, INDEX, DROP on orthomcl.* TO orthomcl@localhost;
+mysql> set password for orthomcl@localhost = password('8804555');
+$ orthomclInstallSchema orthomcl.config.template
+$ orthomclAdjustFasta VRA final.assembly.pep.fasta.primary.SH.fa 1
+$ mkdir ./compliantFasta/
+$ mv VRA.fasta ./compliantFasta/ # same for the ATH.fasta etc.
+$ orthomclFilterFasta ./compliantFasta/ 10 20
+$ blastall -m 8 -a 10 -p blastp -F 'm S' -v 100000 -b 100000 -z 259701 -e 1e-5 -d goodProteins.fasta -i goodProteins.fasta -o goodProteins.fasta.self.out # 27개 할 때 보름 이상걸림
+#-z database size : grep -v '>' INPUT.fa | tr -d '\n' | wc
+$ gpu:/data/k821209/programs/gpu-blast-1.1_ncbi-blast-2.2.26/ncbi-blast-2.2.26+-src/c++/GCC460-ReleaseMT64/bin/blastp -query ./goodProteins.fasta -dbsize 101358393 -evalue 1e-5 -out self.out -outfmt 6 -seg yes -db ./goodProteins.fasta.sorted -gpu t
+$ orthomclBlastParser goodProteins.fasta.self.out compliantFasta/ >> similarSequences.txt # 27개 accession할 때 이 스텝만 6시간 정도 걸림
+$ orthomclLoadBlast orthomcl.config.template similarSequences.txt # 용량 많이 먹음 충분히 확보
+$ orthomclPairs orthomcl.config.template orthomcl_pairs.log cleanup=no
+$ orthomclDumpPairsFiles orthomcl.config.template
+$ mcl mclInput --abc -I 1.5 -o mclOutput
+$ orthomclMclToGroups CLST 1000 < mclOutput > groups.txt
+$ python3 /data2/k821209/good_python_code/orthomcl/groups_count.py
+```
+Venndia gram
+```R
+source("http://faculty.ucr.edu/~tgirke/Documents/R_BioCond/My_R_Scripts/overLapper.R")
+sets <- read.delim("groups.txt.Rin")
+setlistImp <- lapply(colnames(sets), function(x) as.character(sets[sets[,x]!="", x]))
+names(setlistImp) <- colnames(sets)
+setlist5 <- setlistImp[1:5]; OLlist5 <- overLapper(setlist=setlist5, sep="_", type="vennsets")
+counts <- sapply(OLlist5$Venn_List, length)
+vennPlot(counts=counts, ccol=c(rep(1,30),2), lcex=1.5, ccex=c(rep(1.5,5), rep(0.6,25),1.5))
+```
+
 **ipython notebook server**
 
 ```sh
