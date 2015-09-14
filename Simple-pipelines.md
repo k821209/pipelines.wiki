@@ -35,7 +35,7 @@ $ mcl mclInput --abc -I 1.5 -o mclOutput
 $ orthomclMclToGroups CLST 1000 < mclOutput > groups.txt
 $ python3 /data2/k821209/good_python_code/orthomcl/groups_count.py
 ```
-Venndia gram
+Venndia gram via R
 ```R
 source("http://faculty.ucr.edu/~tgirke/Documents/R_BioCond/My_R_Scripts/overLapper.R")
 sets <- read.delim("groups.txt.Rin")
