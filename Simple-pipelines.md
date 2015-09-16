@@ -16,8 +16,11 @@ $ cat Pv2Va.collinearity.kaks.Rin Va2Gm.collinearity.kaks.Rin Va2Vr.collinearity
 data<-read.table('merge.Rin',header=F,sep='\t')
 sub<-subset(data,!grepl("s",data$V3)) # remove scaffolds
 sub<-subset(sub,!grepl("SS",sub$V3)) # remove super scaffolds
+g <- ggplot(data, aes(x=V6,y=V7,color=factor(V3))) + geom_point(alpha=0.5,size=1) + facet_grid(V5 ~ V1) + ylim(0,3) + 
+scale_x_continuous(labels = comma) + ylab('Ks value') + xlab('Genomic position')
+
 png('all.png', height=600, width=1240, res = 100, units = 'px')
-print(ggplot(sub, aes(x=V4,y=V7,color=factor(V5))) + geom_point(alpha=0.5,size=1) + facet_grid(V3 ~ V1) + ylim(0,2))
+print(g)
 dev.off()
 ```
 
