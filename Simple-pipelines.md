@@ -3,7 +3,7 @@
 ```sh
 $ cat ath.gff.cor.gff aha.gff.cor.gff > At2Ah.gff
 $ /data2/k821209/programs/MCScanX/MCScanX At2Ah
-$ 
+$ /usr/bin/perl /data2/k821209/programs/MCScanX/downstream_analyses/add_ka_and_ks_to_collinearity.pl -i At2Ah.collinearity -d At2Ah.cds -o At2Ah.collinearity.kaks
 ```
 ```sh
 #synteny chromosome plot
