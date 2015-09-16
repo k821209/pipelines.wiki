@@ -5,6 +5,21 @@ $ cat ath.gff.cor.gff aha.gff.cor.gff > At2Ah.gff
 $ /data2/k821209/programs/MCScanX/MCScanX At2Ah
 $ 
 ```
+```sh
+synteny chromosome plot
+python3 /data2/k821209/good_python_code/synteny_plot_parse.py Pv2Va.collinearity.kaks Pv2Va Pv2Va.gff
+python3 synteny_plot_parse.py Va2Gm.collinearity.kaks Va2Gm Va2Gm.gff
+cat Pv2Va.collinearity.kaks.Rin Va2Gm.collinearity.kaks.Rin Va2Vr.collinearity.kaks.Rin > merge.Rin
+```
+
+```R
+data<-read.table('merge.Rin',header=F,sep='\t')
+sub<-subset(data,!grepl("s",data$V3)) # remove scaffolds
+sub<-subset(sub,!grepl("SS",sub$V3)) # remove super scaffolds
+png('all.png', height=600, width=1240, res = 100, units = 'px')
+print(ggplot(sub, aes(x=V4,y=V7,color=factor(V5))) + geom_point(alpha=0.5,size=1) + facet_grid(V3 ~ V1) + ylim(0,2))
+dev.off()
+```
 
 **Orthomcl**
 
