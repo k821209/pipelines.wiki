@@ -1,3 +1,11 @@
+**MCSCANX**
+
+```sh
+$ cat ath.gff.cor.gff aha.gff.cor.gff > At2Ah.gff
+$ /data2/k821209/programs/MCScanX/MCScanX At2Ah
+$ 
+```
+
 **Orthomcl**
 
 orthomcl 는 알아서 이름을 바꾸면된다.
