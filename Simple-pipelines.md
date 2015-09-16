@@ -1,7 +1,8 @@
 **Orthomcl**
 
 orthomcl 는 알아서 이름을 바꾸면된다.
-Make config file : orthomcl.config.template
+```coffee
+#Make config file : orthomcl.config.template
 dbVendor=mysql
 dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:localhost:3306
 dbLogin=orthomcl
@@ -14,6 +15,7 @@ interTaxonMatchView=InterTaxonMatch
 percentMatchCutoff=50
 evalueExponentCutoff=-5
 oracleIndexTblSpc=NONE
+```
 ```sh
 $ mysql -u root -p
 mysql> CREATE DATABASE orthomcl;
