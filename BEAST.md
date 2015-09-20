@@ -9,6 +9,11 @@
 java -jar ../../programs/BEASTv1.8.2/lib/beast.jar -beagle_info
 ```
 
+**model selection**
+
+```sh
+$ parallel -j 1 "java -jar /data2/k821209/programs/jmodeltest-2.1.5/jModelTest.jar -d {1} -g 4 -i -f -AIC -BIC -a -o {1}.jmodel" ::: Glyma.*.fasta
+```
 
 **실행**
 ```sh
