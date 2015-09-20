@@ -20,4 +20,5 @@ $ parallel -j 1 "java -jar /data2/k821209/programs/jmodeltest-2.1.5/jModelTest.j
 $ java -jar ../../programs/BEASTv1.8.2/lib/beast.jar -beagle_GPU -beagle_order 1,2,3 bean_180.xml
 $ java -jar ../../programs/BEASTv1.8.2/lib/beast.jar -beagle_GPU -beagle_order 1,2,3 -threads 5 -beagle_scaling always Soybean_select_ver2.xml # site가 많고 sample이 많을땐 저 옵션을 하나 더넣어주면 잘돔
 $ treeannotator -burnin 1000 -heights mean test.trees out.txt
+# burnin 은 number of states 의 10퍼를 잡아주자. 예를 들면 50,000,000 mcmc를 했다면 500,000 burnin 하라 mcmc sampling이 모델에 saturation되기 까지는 시행이 많이 필요하므로. 
 ```
