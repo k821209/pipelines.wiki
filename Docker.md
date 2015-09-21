@@ -33,7 +33,7 @@ $ docker ps
 # docker 컨테이너 실행 현황 -a 옵션을 주면 정지된 애들까지 보여줌
 
 $ docker attach hello # 실행된 컨테이너에 접속
-
+# docker detach : ctrl + p + ctrl + q
 $ docker rm hello # 컨테이너 제거
 $ docker rmi ubuntu:latest # 이미지 삭제하기 
 
