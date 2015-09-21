@@ -11,7 +11,7 @@ $ ~/.aspera/connect/bin/ascp  -i /home/k821209/.aspera/connect/etc/asperaweb_id_
 ```sh
 #Use examples:
 $ fastq-dump -X 5 -Z SRR390728
-#Prints the first five spots (-X 5) to standard out (-Z). This is a useful starting point for verifying other #formatting options before dumping a whole file.
+# Prints the first five spots (-X 5) to standard out (-Z). This is a useful starting point for verifying other #formatting options before dumping a whole file.
 $ fastq-dump -I --split-files SRR390728
 # Produces two fastq files (--split-files) containing ".1" and ".2" read suffices (-I) for paired-end data.
 $ fastq-dump --split-files --fasta 60 SRR390728
