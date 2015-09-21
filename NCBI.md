@@ -8,8 +8,10 @@
 $ ~/.aspera/connect/bin/ascp  -i /home/k821209/.aspera/connect/etc/asperaweb_id_dsa.openssh -k 1 -T -l20m anonftp@ftp.ncbi.nlm.nih.gov:/sra/sra-instant/reads/ByRun/sra/SRR/SRR304/SRR304976/SRR304976.sra ./
 ```
 
+
+**sra toolkit**
 ```sh
-#Use examples:
+# Use examples:
 $ fastq-dump -X 5 -Z SRR390728
 # Prints the first five spots (-X 5) to standard out (-Z). This is a useful starting point for verifying other formatting options before dumping a whole file.
 $ fastq-dump -I --split-files SRR390728
