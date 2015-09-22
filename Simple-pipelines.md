@@ -1,3 +1,9 @@
+**Trinity**
+
+```sh
+$ ../../download/trinityrnaseq-2.0.6/Trinity --seqType fq --left SRR2132444_1.fastq --right SRR2132444_2.fastq --SS_lib_type FR --CPU 4 --max_memory 50G
+```
+
 **MCSCANX**
 
 ```sh
