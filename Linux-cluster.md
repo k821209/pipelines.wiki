@@ -1,0 +1,1 @@
+https://github.com/harvardinformatics/bioblog/blob/master/Trinity.Oases.Assembly/submit.trinity.sh
