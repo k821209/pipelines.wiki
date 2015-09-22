@@ -1,0 +1,8 @@
+**Path export**
+
+```sh
+## please note 'PATH' is CASE sensitivity and must be in UPPERCASE ##
+export PATH=$PATH:/path/to/dir1
+export PATH=$PATH:/path/to/dir1:/path/to/dir2
+```
+
