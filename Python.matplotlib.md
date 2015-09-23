@@ -49,6 +49,11 @@ import matplotlib.patches as mpatches
 colors = sns.color_palette("deep", 20)
 plt.figlegend([mpatches.Patch(color=colors[x]) for x in dicCat2num.values()],list(dicCat2num.keys()),'upper right')
 ```
+```python
+plt.figlegend([mpatches.Patch(color=colors[x]) for x in [0,1,2,3]],\
+              ['gene length < 2000','2000 <= gene length < 4000','4000 <= gene length < 6000','6000 < gene length'],\
+              'upper right',bbox_to_anchor=(1.5, 0.98))
+```
 서브플랏의 공통 라벨! 
 ```python
 fig.text(0.5, 0.04, 'common X', ha='center')
