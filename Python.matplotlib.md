@@ -56,8 +56,8 @@ plt.figlegend([mpatches.Patch(color=colors[x]) for x in [0,1,2,3]],\
 ```
 서브플랏의 공통 라벨! 
 ```python
-fig.text(0.5, 0.04, 'common X', ha='center',fontsize=15)
-fig.text(0.04, 0.5, 'common Y', va='center', rotation='vertical',fontsize=15)
+fig.text(0.5, -0.02, 'Coverage', ha='center',fontsize=20)
+fig.text(-0.02, 0.5, 'Counts', va='center', rotation='vertical',fontsize=20)
 ```
 
 **savefig시에 짤릴때 추가**
