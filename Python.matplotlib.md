@@ -99,3 +99,17 @@ plt.axis('equal')
 
 plt.show()
 ```
+
+**line histogram**
+
+```python
+fig, ax = plt.subplots(1,sharex=True,sharey=True,figsize=(10, 7))
+fig1, ax2 = plt.subplots(1,sharex=True,sharey=True,figsize=(10, 7))
+inlist = [len_dist_ath,len_dist_cre,len_dist_osa,len_dist_yst]
+labels = ['ATH','CRE','OSA','SCE']
+x = np.arange(0,10000,100) #for CDS
+for i,j in enumerate(inlist):
+    a,b,c = ax.hist(j,bins=x,color=colors[i],label=labels[i])
+    ax2.plot(b[0:len(a)],a,alpha=0.9,color=colors[i],label=labels[i])
+plt.legend()
+```
