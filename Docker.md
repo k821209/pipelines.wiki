@@ -15,6 +15,9 @@ $ wget -qO- https://get.docker.com/ | sh
 ```sh
 #Ubuntu/Debian: edit your /etc/default/docker file with the -g option: 
 DOCKER_OPTS="-dns 8.8.8.8 -dns 8.8.4.4 -g /mnt"
+
+$ service docker stop
+$ service docker start
 ```
 
 **명령**
