@@ -12,7 +12,7 @@ $ wget -qO- https://get.docker.com/ | sh
 
 **저장 위치 바꾸기**
 
-```
+```sh
 #Ubuntu/Debian: edit your /etc/default/docker file with the -g option: 
 DOCKER_OPTS="-dns 8.8.8.8 -dns 8.8.4.4 -g /mnt"
 ```
