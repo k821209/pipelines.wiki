@@ -18,4 +18,5 @@ $ mount -t ntfs /dev/sdb1 /mnt/ntfs
 $ sudo apt-get install build-essential
 $ sudo apt-get install zlibc zlib1g zlib1g-dev
 $ sudo apt-get install libncurses5-dev
+$ sudo apt-get install oracle-java7-installer
 ```
