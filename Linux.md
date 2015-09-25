@@ -6,3 +6,8 @@ export PATH=$PATH:/path/to/dir1
 export PATH=$PATH:/path/to/dir1:/path/to/dir2
 ```
 
+**mount ntfs**
+
+```sh
+$ mount -t ntfs /dev/sdb1 /mnt/ntfs 
+```
