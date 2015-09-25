@@ -16,4 +16,5 @@ $ mount -t ntfs /dev/sdb1 /mnt/ntfs
 
 ```sh
 $ sudo apt-get install build-essential
+$ sudo apt-get install zlibc zlib1g zlib1g-dev
 ```
