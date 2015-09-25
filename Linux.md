@@ -11,3 +11,9 @@ export PATH=$PATH:/path/to/dir1:/path/to/dir2
 ```sh
 $ mount -t ntfs /dev/sdb1 /mnt/ntfs 
 ```
+
+**ubuntu**
+
+```sh
+$ sudo apt-get install build-essential
+```
