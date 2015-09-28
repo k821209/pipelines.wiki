@@ -91,3 +91,10 @@ $ sudo docker images
 REPOSITORY          TAG                 IMAGE ID            CREATED             VIRTUAL SIZE
 k821209/bioinfo     0.1                 1ceaa0f0bfc7        55 minutes ago      1.644 GB
 ```
+
+**docker cp**
+
+```sh
+# cp from container to host
+docker cp <containerId>:/file/path/within/container /host/path/target
+```
