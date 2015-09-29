@@ -35,7 +35,7 @@ $ docker run -i -t --name hello ubuntu /bin/bash # hello라는 이름의 컨테�
 # -d 옵션을 주면 백그라운드로 실행함
 # ctrl + p + q 하면 빠져나옴
 $ docker run -v /root/analysis/storage/ref:/ref -it 541cda031390 /bin/bash
-# host의 /root/analysis/storage/ref 를 container 의 /ref 에 마운트 해서 541cda031390 이미지를 기본으로하는 컨테이너를 만드삼. 이때 이름을 지정안하면 알아서 아무 이름으로 해준다. 
+# host의 /root/analysis/storage/ref 를 container 의 /ref 에 마운트 해서 541cda031390 이미지를 기본으로하는 컨테이너를 만드삼. 이때 이름을 지정안하면 알아서 아무 이름으로 해준다. 컨테이너에 마운트 된 /ref는 호스트에 영향을 미친다. 컨테이너에서 작업한거 그대로 호스트 드라이브에 반영됨
 
 $ docker exec -t -i mycontainer /bin/bash 
 # 돌고 있는 컨테이너에 새로 접속; ctrl + p + q 로 빠져나왔을때, docker attach 로 들어가면 돌고 있는 중간 화면만 나옴.
