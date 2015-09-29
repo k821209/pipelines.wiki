@@ -1,7 +1,7 @@
 **E-PCR**
 
 ```sh
-$ famap -tN -b ${1}.genome.famap ./${1}
+$ famap -tN -b ${1}.genome.famap ./${1} # ${1} : fasta file
 $ fahash -b ${1}.genome.hash -w 12 -f3 ./${1}.genome.famap
 # hashing
 $ re-PCR -S Creinhardtii_281_v5.5.transcript_primaryTranscriptOnly.fa.genome.hash -n1 -g1 primers.sts -o primers.sts.trans.out
