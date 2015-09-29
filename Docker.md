@@ -48,6 +48,11 @@ $ docker attach hello # 실행된 컨테이너에 접속
 $ docker rm hello # 컨테이너 제거
 $ docker rmi ubuntu:latest # 이미지 삭제하기 
 
+$ docker commit -m 'add blat,ssh' -a 'kangyangjae' c63f7434c68d k821209/trinity:0.1
+# c63f7434c68d : container ID,  k821209/trinity:0.1 : 업뎃할 이미지 이름
+$ docker push k821209/trinity
+# 태그된 애들까지 다 올라가는듯. 
+
 $ docker commit -a "Kang, Yang Jae <kangyangjae@gmail.com>" -m "add log.txt" hello kangbase:0.1
 #hello 라는 컨테이너를 호스트 이미지에 병합하여 새로운 이미지를 만든다. -a 는 기록자, -m은 로그파일
 
