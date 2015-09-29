@@ -34,6 +34,8 @@ $ docker run -i -t --name hello ubuntu /bin/bash # hello라는 이름의 컨테�
 # /bin/bash를 실행하고, -i , -t (interactive, Pseudo-tty) 옵션을 주면 일반적인 커맨드 창을 열어줌.
 # -d 옵션을 주면 백그라운드로 실행함
 # ctrl + p + q 하면 빠져나옴
+$ docker run -v /root/analysis/storage/ref:/ref -it 541cda031390 /bin/bash
+# host의 /root/analysis/storage/ref 를 container 의 /ref 에 마운트 해서 541cda031390 이미지를 기본으로하는 컨테이너를 만드삼. 이때 이름을 지정안하면 알아서 아무 이름으로 해준다. 
 
 $ docker exec -t -i mycontainer /bin/bash 
 # 돌고 있는 컨테이너에 새로 접속; ctrl + p + q 로 빠져나왔을때, docker attach 로 들어가면 돌고 있는 중간 화면만 나옴.
