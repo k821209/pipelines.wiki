@@ -33,6 +33,10 @@ $ docker-machine ssh default # 왜해야되는지는 모르겠다.
 $ docker run -i -t --name hello ubuntu /bin/bash # hello라는 이름의 컨테이너를 생성 
 # /bin/bash를 실행하고, -i , -t (interactive, Pseudo-tty) 옵션을 주면 일반적인 커맨드 창을 열어줌.
 # -d 옵션을 주면 백그라운드로 실행함
+# ctrl + p + q 하면 빠져나옴
+
+$ docker exec -t -i mycontainer /bin/bash 
+# 돌고 있는 컨테이너에 새로 접속; ctrl + p + q 로 빠져나왔을때, docker attach 로 들어가면 돌고 있는 중간 화면만 나옴.
 
 $ exit
 # exit를 하면 컨테이너는 stop됨
