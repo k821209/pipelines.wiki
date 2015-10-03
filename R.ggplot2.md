@@ -37,3 +37,20 @@ hp<- hp +
     geom_text(data = xdat, aes(x=med.x,y=med.y,label=val_mean,size=10)) + xlim(0,1)
 hp
 ```
+
+**bar plot**
+
+```data
+Copia	31	556	1138	30932	Aly	1.51548848794	0.0322779523166
+Solo-LTR	761	4556	408	26932	Aly	11.0257815593	2.86558074588e-322
+Gypsy	21	376	1148	31112	Aly	1.51362221069	0.0753685608702
+Other	39	768	1130	30720	Aly	1.38053097345	0.0550579190245
+Solo-LTR	838	2692	281	23605	Ath	26.1496962134	0.0
+Copia	13	129	1106	26168	Ath	2.38434472994	0.00815830574331
+Other	10	157	1109	26140	Ath	1.5013238529	0.232988344777
+Gypsy	3	33	1116	26264	Ath	2.1394591072	0.180586291765
+```
+```R
+> df <- read.table('repeat_stat_ver2.Rin',header = FALSE)
+> ggplot(df,aes(x=V6,y=-log10(V8),fill=V1)) + geom_bar(stat="identity") + facet_grid(V1 ~ .)
+```
