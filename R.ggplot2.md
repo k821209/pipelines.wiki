@@ -71,5 +71,6 @@ G. max	56044.00	1131.00	2862.00
 ```
 ```R
 > p <- ggplot(df_tandem,aes(x=V4,y=V3,fill=V1,color=V1)) + geom_point(size=4)
-> p + geom_text(data= df_tandem, aes(x=V4+400,y=V3,label=V1,size=10))
+> p + geom_text(data= df_tandem, aes(x=V4+400,y=V3,label=V1,size=10)) 
++ theme(legend.text=element_text(size=15,face = "italic")) # SIZE, FONT
 ```
