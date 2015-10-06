@@ -56,7 +56,7 @@ Gypsy	3	33	1116	26264	Ath	2.1394591072	0.180586291765
 > ggplot(df,aes(x=V6,y=-log10(V8),fill=V1)) + geom_bar(stat="identity") + facet_grid(V1 ~ .)
 ```
 
-**scatter plot ** 
+**scatter plot** 
 
 ```
 #data
