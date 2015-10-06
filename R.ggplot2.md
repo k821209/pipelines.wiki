@@ -55,3 +55,21 @@ Gypsy	3	33	1116	26264	Ath	2.1394591072	0.180586291765
 > df <- read.table('repeat_stat_ver2.Rin',header = FALSE)
 > ggplot(df,aes(x=V6,y=-log10(V8),fill=V1)) + geom_bar(stat="identity") + facet_grid(V1 ~ .)
 ```
+
+**scatter plot ** 
+
+```
+#data
+A. lyrata	32657.00	534.00	1169.00
+A. thaliana	27416.00	499.00	1119.00
+B. rapa	40905.00	637.00	1376.00
+C. clementina	24533.00	808.00	2238.00
+C. rubella	26521.00	449.00	1022.00
+E. grandis	36376.00	2136.00	6509.00
+F. vesca	32831.00	453.00	996.00
+G. max	56044.00	1131.00	2862.00
+```
+```R
+> p <- ggplot(df_tandem,aes(x=V4,y=V3,fill=V1,color=V1)) + geom_point(size=4)
+> p + geom_text(data= df_tandem, aes(x=V4+400,y=V3,label=V1,size=10))
+```
