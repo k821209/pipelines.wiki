@@ -7,5 +7,6 @@ data$V1 <- factor(data$V1,levels = c("Tca", "Gra", "Ptr", "Ccl", "Egr", "Fve", "
 **R square for linear models**
 
 ```R
- data<-read.csv("") test<- lm(V1,V2, data) # V1 엔 x값 V2엔 y값 summary(test)
+ data<-read.csv("") 
+test<- lm(V1 ~ V2, data) # V1 엔 x값 V2엔 y값 summary(test)
 ```
