@@ -11,7 +11,14 @@ apt-get update
 apt-get install \
  lynx unzip zip ncftp gcc libc6-dev make mysql-server apache2 \
  perl libgd-gd2-perl libcgi-session-perl libclass-base-perl libexpat1-dev
+#http://www.bioperl.org/wiki/Installing_BioPerl_on_Ubuntu_Server
 ```
+
+```sh
+$ cpan
+> install Bundle::BioPerl
+```
+
 
 **Jupyter**
 
