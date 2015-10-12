@@ -1,3 +1,11 @@
+**openmpi**
+
+```sh
+wget https://www.open-mpi.org/software/ompi/v1.8/downloads/openmpi-1.8.1.tar.gz
+sudo apt-get install libibnetdisc-dev
+```
+http://sysads.co.uk/2014/05/install-open-mpi-1-8-ubuntu-14-04-13-10/
+
 **bioperl**
 
 ```sh
