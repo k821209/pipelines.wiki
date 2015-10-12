@@ -1,3 +1,18 @@
+**bioperl**
+
+```sh
+apt-get clean
+apt-get update
+apt-get upgrade
+apt-get install ssh screen
+apt-get clean
+
+apt-get update
+apt-get install \
+ lynx unzip zip ncftp gcc libc6-dev make mysql-server apache2 \
+ perl libgd-gd2-perl libcgi-session-perl libclass-base-perl libexpat1-dev
+```
+
 **Jupyter**
 
 ```sh
