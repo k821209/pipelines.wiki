@@ -1,3 +1,7 @@
+**SSLeay.xs:163:25: fatal error: openssl/err.h: No such file or directory**
+```sh
+$ apt-get install libssl-dev
+```
 **원격 데스크탑에서 자격증명 에러가 날때**
 
 1. 원격 데스크탑을 실행한다. mstsc 
