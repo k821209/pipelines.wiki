@@ -25,4 +25,5 @@ $ sudo apt-get install build-essential
 $ sudo apt-get install zlibc zlib1g zlib1g-dev
 $ sudo apt-get install libncurses5-dev
 $ sudo apt-get install openjdk-7-jdk
+$ apt-get -y install libgd2-xpm-dev 
 ```
