@@ -28,6 +28,7 @@ $ mount -t ntfs /dev/sdb1 /mnt/ntfs
 $ sudo apt-get install build-essential
 $ sudo apt-get install zlibc zlib1g zlib1g-dev
 $ sudo apt-get install libncurses5-dev
+$ apt-get install libpng-dev
 $ sudo apt-get install openjdk-7-jdk
 $ apt-get -y install libgd2-xpm-dev 
 $ apt-get install libssl-dev
