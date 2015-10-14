@@ -2,6 +2,7 @@
 
 ```sh
 $ bin/prepare-refseqs.pl --fasta name.fa
+$ bin/flatfile-to-json.pl --gff path/to/my.gff3 --trackType CanvasFeatures
 ```
 
 **Maker**
