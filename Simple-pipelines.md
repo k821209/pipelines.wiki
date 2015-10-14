@@ -1,3 +1,9 @@
+**Jbrowser**
+
+```sh
+$ bin/prepare-refseqs.pl --fasta name.fa
+```
+
 **Maker**
 
 http://gmod.org/wiki/MAKER_Tutorial
