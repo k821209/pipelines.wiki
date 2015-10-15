@@ -32,4 +32,6 @@ $ apt-get install libpng-dev
 $ sudo apt-get install openjdk-7-jdk
 $ apt-get -y install libgd2-xpm-dev 
 $ apt-get install libssl-dev
+
+# apt-get install -y libgd2-xpm-dev zlibc zlib1g zlib1g-dev libncurses5-dev libpng-dev libssl-dev
 ```
