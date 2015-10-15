@@ -117,5 +117,7 @@ docker cp <containerId>:/file/path/within/container /host/path/target
 # 윈도우는 vm을 쓰기 때문에 virtual box setting에서 network -> portforwarding에서 rule을 추가 
 # 141.40.118.40 7080 <- 0.0.0.0 7080 
 $ docker run -it -p 0.0.0.0:7080:80 --name Jbrowser_server -v /c/Users/User/Downloads/:/ref/ k821209/jbrowser:0.1 /bin/bash
+# within container
+$ /etc/init.d/apache2 restart
 ```
 
