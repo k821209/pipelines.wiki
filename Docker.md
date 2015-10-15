@@ -109,3 +109,13 @@ k821209/bioinfo     0.1                 1ceaa0f0bfc7        55 minutes ago      
 # cp from container to host
 docker cp <containerId>:/file/path/within/container /host/path/target
 ```
+ 
+**docker window jbrowser server**
+
+```sh
+# container 의 80 포트를 host의 0.0.0.0:7080으로 빼온다. 
+# 윈도우는 vm을 쓰기 때문에 virtual box setting에서 network -> portforwarding에서 rule을 추가 
+# 141.40.118.40 7080 <- 0.0.0.0 7080 
+$ docker run -it -p 0.0.0.0:7080:80 --name Jbrowser_server -v /c/Users/User/Downloads/:/ref/ k821209/jbrowser:0.1 /bin/bash
+```
+
