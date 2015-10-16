@@ -3,6 +3,13 @@
 ```sh
 $ bin/prepare-refseqs.pl --fasta name.fa
 $ bin/flatfile-to-json.pl --gff Creinhardtii_281_v5.5.gene.gff3 --trackType CanvasFeatures --trackLabel original_genemodel
+$ ../bin/flatfile-to-json.pl --trackLabel repeatrunner \
+  --type protein_match:repeatrunner \ # repeatrunner  protein_match feature를 가져옴
+  --key RepeatRunner \   
+  --className generic_parent \
+  --subfeatureClasses '{"match_part" : "feature"}' \
+  --gff Creinhardtii_281_v5.0.all.gff.gff3
+  
 # removing track
 $  ../bin/remove-track.pl  --trackLabel maker_gff
 ```
