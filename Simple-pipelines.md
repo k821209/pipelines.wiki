@@ -7,7 +7,8 @@ $ ../bin/flatfile-to-json.pl --trackLabel repeatrunner \
   --type protein_match:repeatrunner \ # repeatrunner  protein_match feature를 가져옴
   --key RepeatRunner \   
   --className generic_parent \
-  --subfeatureClasses '{"match_part" : "feature"}' \
+  --subfeatureClasses '{"match_part" : "feature"}' \ # 여기서 feature에 해당하는 것을 바꾸면 디자인이 바뀐다 
+                                                     # 뭘로 바꾸면 되는지는 JBrowse-1.11.6/track_styles.css
   --gff Creinhardtii_281_v5.0.all.gff.gff3
   
 # removing track
