@@ -26,7 +26,7 @@ apt-get install \
 $ cpan
 > install Bundle::BioPerl
 ```
-
+jbrowser 를 깔면 자동으로 깔아짐. 잘되있음
 
 **Jupyter**
 
