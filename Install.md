@@ -69,6 +69,10 @@ cd cppzmq
 sudo cp zmq.hpp /usr/local/include/ 
 ```
 
+anaconda 에서 인스톨 하는 법
+
+https://samrelton.wordpress.com/2015/07/02/rconda/
+
 **blast2go**
 
 https://www.blast2go.com/local-blast2go-database-installation
