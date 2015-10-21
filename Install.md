@@ -1,3 +1,11 @@
+**GCC**
+
+http://stackoverflow.com/questions/9450394/how-to-install-gcc-from-scratch-with-gmp-mpfr-mpc-elf-without-shared-librari
+
+stub error가 나면
+
+./configure .... --disable-multilib
+
 **openmpi**
 
 ```sh
