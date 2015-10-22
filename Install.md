@@ -5,7 +5,11 @@ make install DESTDIR=/my/path/
 해줘야하며
 export LIBRARY_PATH=/my/path/usr/lib/:$LIBRARY_PATH 
 해줘야된다. LD_LIBRARY_PATH랑은 다른듯. 시퐁. 
-
+```sh
+$ ./configure --with-shared --with-termlib=tinfo
+$ make install 
+$ make install DESTDIR=~/ncurse/
+```
 
 **GCC**
 
