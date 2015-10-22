@@ -1,3 +1,10 @@
+**trinity에서 새로운 fastq인식 못할때**
+
+https://github.com/fstrozzi/Fastool/issues/5
+```sh
+$ fastool --append /1 --to-fasta SRA_1.fastq > SRA_1_fixed.fastq
+$ fastool --append /2 --to-fasta SRA_2.fastq > SRA_2_fixed.fastq
+```
 **SSLeay.xs:163:25: fatal error: openssl/err.h: No such file or directory**
 ```sh
 $ apt-get install libssl-dev
