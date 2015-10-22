@@ -1,3 +1,12 @@
+**ncurse**
+
+룻이 없을때, 다운 받고 설치를 하긴하는데 컨피규레이션 할때 shared-library를 꼭 지정해줘야하고
+make install DESTDIR=/my/path/ 
+해줘야하며
+export LIBRARY_PATH=/my/path/usr/lib/:$LIBRARY_PATH 
+해줘야된다. LD_LIBRARY_PATH랑은 다른듯. 시퐁. 
+
+
 **GCC**
 
 http://stackoverflow.com/questions/9450394/how-to-install-gcc-from-scratch-with-gmp-mpfr-mpc-elf-without-shared-librari
