@@ -27,7 +27,7 @@ sudo apt-get install libibnetdisc-dev
 ```
 http://sysads.co.uk/2014/05/install-open-mpi-1-8-ubuntu-14-04-13-10/
 
-# centos
+*centos*
 
 ```sh
 $ ../configure --prefix=/mpi/ --disable-dlopen
