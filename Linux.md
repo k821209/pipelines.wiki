@@ -2,6 +2,7 @@
 
 ```sh
 $ yum groupinstall "Development Tools"
+$ yum install glibc-static
 $ yum -y install openmpi openmpi-devel
 $ logout && login
 $ module add openmpi-x86_64
