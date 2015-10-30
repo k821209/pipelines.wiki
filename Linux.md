@@ -1,3 +1,9 @@
+**centos**
+
+```sh
+$ yum groupinstall "Development Tools"
+```
+
 **non-root cpan install**
 
 http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user
