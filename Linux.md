@@ -10,6 +10,12 @@ $ logout && login
 $ module add openmpi-x86_64
 ```
 
+**cpan non-prompt**
+
+```sh
+# 처음 실행할때 이렇게 한번 해주면 이후엔 그냥 cpan 치고 들어가서 설치하면 된다.
+$ perl -MCPAN -e 'my $c = "CPAN::HandleConfig"; $c->load(doit => 1, autoconfig => 1); $c->edit(prerequisites_policy => "follow"); $c->edit(build_requires_install_policy => "yes"); $c->commit'
+```
 **non-root cpan install**
 
 http://stackoverflow.com/questions/2980297/how-can-i-use-cpan-as-a-non-root-user
