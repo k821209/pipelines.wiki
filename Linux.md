@@ -2,6 +2,9 @@
 
 ```sh
 $ yum groupinstall "Development Tools"
+$ yum -y install openmpi openmpi-devel
+$ logout && login
+$ module add openmpi-x86_64
 ```
 
 **non-root cpan install**
