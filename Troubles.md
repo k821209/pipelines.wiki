@@ -1,3 +1,11 @@
+**centos 에서 openmpi 깔고 개소리뜰때 **
+
+```sh
+#mca: base: component_find 어쩌고 에러뜨면
+export LD_PRELOAD=/openmpi_location/lib/libmpi.so
+#open mpi location 은 which mpiexec 해서 나오는 bin 폴더 한칸 밑 lib로 가면된다. 
+```
+
 **trinity에서 새로운 fastq인식 못할때**
 
 https://github.com/fstrozzi/Fastool/issues/5
