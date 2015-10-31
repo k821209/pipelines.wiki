@@ -1,4 +1,4 @@
-**centos 에서 openmpi 깔고 개소리뜰때 **
+**centos 에서 openmpi 깔고 개소리뜰때**
 
 ```sh
 #mca: base: component_find 어쩌고 에러뜨면
