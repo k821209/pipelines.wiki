@@ -8,6 +8,7 @@ $ yum install perl-CPAN
 $ yum -y install openmpi openmpi-devel
 $ logout && login
 $ module add openmpi-x86_64
+$ export LD_PRELOAD=/openmpi_location/lib/libmpi.so # 트러블슈팅위키란 참조
 ```
 
 **cpan non-prompt**
