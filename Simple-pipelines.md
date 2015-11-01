@@ -2,6 +2,14 @@
 
 https://help.ubuntu.com/community/TransmissionHowTo
 
+```sh
+$ sudo service transmission-daemon stop
+$ sudo usermod -a -G debian-transmission k821209
+$ sudo chgrp debian-transmission /home/k821209/download
+$ sudo chmod 770 /home/k821209/download
+$ sudo service transmission-daemon start
+```
+
 **Jbrowser**
 
 ```sh
