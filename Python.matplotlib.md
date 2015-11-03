@@ -113,3 +113,9 @@ for i,j in enumerate(inlist):
     ax2.plot(b[0:len(a)],a,alpha=0.9,color=colors[i],label=labels[i])
 plt.legend()
 ```
+
+**Histogram**
+```python
+ax.hist(GDarray, 50, histtype='bar',color=colors[0])
+```
+
