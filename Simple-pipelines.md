@@ -8,6 +8,7 @@ $ sudo usermod -a -G debian-transmission k821209
 $ sudo chgrp debian-transmission /home/k821209/download
 $ sudo chmod 770 /home/k821209/download
 $ sudo service transmission-daemon start
+# torrent file : /var/lib/transmission-daemon/info/torrents/
 ```
 
 **Jbrowser**
