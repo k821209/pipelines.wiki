@@ -119,3 +119,12 @@ plt.legend()
 ax.hist(GDarray, 50, histtype='bar',color=colors[0])
 ```
 
+**boxplot**
+
+```python
+fig, ax = plt.subplots(1)
+ax.boxplot(dicT2GC.values(),)
+ax.set_xticklabels(dicT2GC.keys(), rotation=60,ha='right')
+ax.set_ylabel('GC contents')
+```
+
