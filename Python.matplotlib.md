@@ -121,6 +121,7 @@ ax.hist(GDarray, 50, histtype='bar',color=colors[0])
 
 **boxplot**
 
+http://blog.bharatbhole.com/creating-boxplots-with-matplotlib/
 ```python
 fig, ax = plt.subplots(1)
 ax.boxplot(dicT2GC.values(),)
