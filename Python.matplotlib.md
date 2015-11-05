@@ -9,6 +9,9 @@ import seaborn as sns
 colors = sns.choose_colorbrewer_palette('qualitative') #{‘sequential’, ‘diverging’, ‘qualitative’}
 sns.set(context="poster")
 sns.set_style("dark")
+## 다음도 스타일 주는법
+import matplotlib
+matplotlib.style.use('ggplot') 
 
 ```
 **colors**
