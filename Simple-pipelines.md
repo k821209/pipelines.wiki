@@ -23,6 +23,7 @@ $ ../bin/flatfile-to-json.pl --trackLabel repeatrunner \
   --subfeatureClasses '{"match_part" : "feature"}' \ # 여기서 feature에 해당하는 것을 바꾸면 디자인이 바뀐다 
                                                      # 뭘로 바꾸면 되는지는 JBrowse-1.11.6/track_styles.css
   --gff Creinhardtii_281_v5.0.all.gff.gff3
+$ ../../bin/flatfile-to-json.pl --trackLabel est2genome --type expressed_sequence_match:est2genome --key est2genome --className generic_parent --subfeatureClasses '{"match_part" : "feature2"}' --gff Creinhardtii_281_v5.0.all.maker_try3.gff.fastaremoved.gff.est2genome.gff
 $ ../../bin/generate-names.pl -v
 # 올리고 난 뒤에 고치려면 data/trackList.json 를 고치면됨
 # removing track
