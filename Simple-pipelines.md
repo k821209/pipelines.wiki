@@ -23,6 +23,7 @@ $ ../bin/flatfile-to-json.pl --trackLabel repeatrunner \
   --subfeatureClasses '{"match_part" : "feature"}' \ # 여기서 feature에 해당하는 것을 바꾸면 디자인이 바뀐다 
                                                      # 뭘로 바꾸면 되는지는 JBrowse-1.11.6/track_styles.css
   --gff Creinhardtii_281_v5.0.all.gff.gff3
+$ ../../bin/generate-names.pl -v
 # 올리고 난 뒤에 고치려면 data/trackList.json 를 고치면됨
 # removing track
 $  ../bin/remove-track.pl  --trackLabel maker_gff
