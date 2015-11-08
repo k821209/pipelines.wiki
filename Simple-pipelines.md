@@ -13,6 +13,7 @@ $ sudo service transmission-daemon start
 
 **Jbrowser**
 
+http://gmod.org/wiki/JBrowse_Configuration_Guide
 ```sh
 $ bin/prepare-refseqs.pl --fasta name.fa
 $ bin/flatfile-to-json.pl --gff Creinhardtii_281_v5.5.gene.gff3 --trackType CanvasFeatures --trackLabel original_genemodel
