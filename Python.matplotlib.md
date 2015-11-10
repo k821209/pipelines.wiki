@@ -132,3 +132,18 @@ ax.set_xticklabels(dicT2GC.keys(), rotation=60,ha='right')
 ax.set_ylabel('GC contents')
 ```
 
+**local max/min**
+
+```python
+data = coins_flatten
+x = np.linspace(0,1,len(data))
+
+# that's the line, you need:
+a = diff(sign(diff(data))).nonzero()[0] + 1 # local min+max
+b = (diff(sign(diff(data))) > 0).nonzero()[0] + 1 # local min
+c = (diff(sign(diff(data))) < 0).nonzero()[0] + 1 # local max
+
+plt.plot(x,data)
+plt.plot(x[b], data[b], "o", label="min")
+plt.plot(x[c], data[c], "o", label="max")
+```
