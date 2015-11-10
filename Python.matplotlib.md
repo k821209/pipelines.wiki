@@ -147,3 +147,7 @@ plt.plot(x,data)
 plt.plot(x[b], data[b], "o", label="min")
 plt.plot(x[c], data[c], "o", label="max")
 ```
+
+**peak detection**
+
+https://gist.github.com/endolith/250860
