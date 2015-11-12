@@ -154,6 +154,8 @@ https://gist.github.com/endolith/250860
 
 **heat map**
 
+http://stackoverflow.com/questions/14391959/heatmap-in-matplotlib-with-pcolor
+
 ```python
 column_labels = list('ABCDEFGH')
 row_labels = list('0123456789')
