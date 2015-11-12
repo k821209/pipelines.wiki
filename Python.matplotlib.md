@@ -151,3 +151,25 @@ plt.plot(x[c], data[c], "o", label="max")
 **peak detection**
 
 https://gist.github.com/endolith/250860
+
+**heat map**
+
+```python
+column_labels = list('ABCDEFGH')
+row_labels = list('0123456789')
+data = deduced_density
+fig, ax = plt.subplots()
+heatmap = ax.pcolor(data, cmap=plt.cm.Blues)
+
+# put the major ticks at the middle of each cell
+ax.set_xticks(np.arange(data.shape[1])+0.5, minor=False)
+ax.set_yticks(np.arange(data.shape[0])+0.5, minor=False)
+
+# want a more natural, table-like display
+ax.invert_yaxis()
+ax.xaxis.tick_top()
+
+ax.set_xticklabels(row_labels, minor=False)
+ax.set_yticklabels(column_labels, minor=False)
+plt.show()
+```
