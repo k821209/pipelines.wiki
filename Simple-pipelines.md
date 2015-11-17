@@ -31,6 +31,24 @@ $ ../../bin/generate-names.pl -v
 $  ../bin/remove-track.pl  --trackLabel maker_gff
 ```
 
+*bam file*
+
+data/tracks.conf 에 붙여넣음 된다.
+```
+# make a section for the new track called tracks.(unique name)
+[ tracks.my-bam-track ]
+
+# settings for what data is shown in the track
+storeClass     = JBrowse/Store/SeqFeature/BAM
+urlTemplate    = ../../raw/volvox/volvox-sorted.bam
+baiUrlTemplate = ../../raw/volvox/volvox-sorted.bam.bai
+
+# settings for how the track looks
+category = NGS   #< category for this track
+type = JBrowse/View/Track/Alignments2
+key  = BAM alignments from sample XYZ
+```
+
 **Maker**
 
 http://gmod.org/wiki/MAKER_Tutorial
