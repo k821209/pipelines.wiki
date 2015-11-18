@@ -10,6 +10,12 @@ $ logout && login
 $ module add openmpi-x86_64
 $ export LD_PRELOAD=/openmpi_location/lib/libmpi.so # 트러블슈팅위키란 참조
 ```
+adduser
+```sh
+$ adduser username
+$ passwd username
+```
+
 
 **cpan non-prompt**
 
