@@ -1,4 +1,5 @@
 **command line**
+
 http://explainshell.com/explain?cmd=tail+-q+-n+%2B2+test.log
 
 **centos**
