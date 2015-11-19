@@ -153,3 +153,9 @@ df = pd.read_pickle(file_name)
 ```python
 result = df.sort(['A', 'B'], ascending=[1, 0])
 ```
+
+**triangular matrix에서 값만 가져오기**
+
+```python
+cor_dist = df_cor.values[np.tril_indices_from(df_cor,-1)]
+```
