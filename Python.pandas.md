@@ -160,3 +160,9 @@ result = df.sort(['A', 'B'], ascending=[1, 0])
 ```python
 cor_dist = df_cor.values[np.tril_indices_from(df_cor,-1)]
 ```
+
+**column 가져오기**
+
+```python
+my_dataframe.columns.values
+```
