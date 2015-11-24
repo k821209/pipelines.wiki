@@ -148,7 +148,9 @@ for i in df.index:
 df.to_pickle(file_name)  # where to save it, usually as a .pkl
 df = pd.read_pickle(file_name)
 ```
-
+```python
+df.to_csv('test.gff',index=None,header=False,sep='\t')
+```
 
 **df sort**
 ```python
