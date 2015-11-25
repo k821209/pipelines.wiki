@@ -168,3 +168,7 @@ cor_dist = df_cor.values[np.tril_indices_from(df_cor,-1)]
 ```python
 my_dataframe.columns.values
 ```
+
+**apply**
+
+http://stackoverflow.com/questions/13331698/how-to-apply-a-function-to-two-columns-of-pandas-dataframe
