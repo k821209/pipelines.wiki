@@ -172,3 +172,11 @@ my_dataframe.columns.values
 **apply**
 
 http://stackoverflow.com/questions/13331698/how-to-apply-a-function-to-two-columns-of-pandas-dataframe
+
+**multiple index**
+```python
+file_mayra_index = 'mayra.plate.index.txt'
+df_mayra_index   = pd.read_csv(file_mayra_index,sep='\t',index_col=['platename','Pos.Nr'])
+
+df_mayra_index.loc['P1kCre1+2','1']
+```
