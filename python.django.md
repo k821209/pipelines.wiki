@@ -9,6 +9,7 @@
 # migration of webapp
 ~/django/mysite$ python manage.py makemigrations polls
 # migration
+~/django/mysite$ python manage.py sqlmigrate polls 0001
 ~/django/mysite$ python manage.py migrate
 ```
 
