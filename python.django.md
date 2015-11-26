@@ -8,6 +8,8 @@
 ~/django/mysite/polls$ vi models.py 
 # migration of webapp
 ~/django/mysite$ python manage.py makemigrations polls
+# migration
+~/django/mysite$ python manage.py migrate
 ```
 
 ```python
