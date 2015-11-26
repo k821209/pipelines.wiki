@@ -4,6 +4,10 @@
 ~/django/mysite$ python manage.py runserver 0.0.0.0:8000
 # build webapp named "polls"
 ~/django/mysite$ python manage.py startapp polls
+# configure webapp
+~/django/mysite/polls$ vi models.py 
+# migration of webapp
+~/django/mysite$ python manage.py makemigrations polls
 ```
 
 ```python
