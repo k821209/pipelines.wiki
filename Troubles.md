@@ -1,3 +1,10 @@
+**tight_vnc 깔고는 vnc서버 안에서 탭키가 지랄 작업창이동될때**
+
+http://blog.zerosum42.com/2011/10/tech-fixing-tab-key-in-vnc.html
+
+xfconf-query -c xfce4-keyboard-shortcuts -p /xfwm4/custom/'<'Super'>'Tab -r
+
+
 **centos 에서 openmpi 깔고 개소리뜰때**
 
 ```sh
