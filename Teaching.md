@@ -13,3 +13,7 @@ https://oneau.wordpress.com/2011/02/28/simple-statistics-with-scipy/
 *array to pdf*
 
 http://stackoverflow.com/questions/23251759/how-to-determine-what-is-the-probability-distribution-function-from-a-numpy-arra
+
+**machine learning**
+
+http://cs229.stanford.edu/materials.html
