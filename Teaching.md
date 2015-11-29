@@ -17,3 +17,8 @@ http://stackoverflow.com/questions/23251759/how-to-determine-what-is-the-probabi
 **machine learning**
 
 http://cs229.stanford.edu/materials.html
+
+**q-q normalization**
+
+http://adnoctum.tistory.com/184
+
