@@ -62,21 +62,21 @@ if __name__ == "__main__":
     app = web.application(urls, globals())
     app.run()
 ```
-```
-<!--index.html--> 
-<!--시작은 파이선 코드에서 index.html로 밀어주는 변수를 받는 것으로 시작-->  
+```HTML
+#<!--index.html--> 
+#<!--시작은 파이선 코드에서 index.html로 밀어주는 변수를 받는 것으로 시작-->  
 $def with (chromosome_list,form)
 
-<!--아무렇게 제목을 써준다. 다음은 큰제목을 박아주는 테그->  
+#<!--아무렇게 제목을 써준다. 다음은 큰제목을 박아주는 테그->  
 <h1> Chlamydomonas reinhardtii sequence extractor </h1>
 
-<!--post를 해준다.받아온 form에 렌더 함수를 적용시켜서 화면에 텍스트 박스를 뿌려준다.->  
+#<!--post를 해준다.받아온 form에 렌더 함수를 적용시켜서 화면에 텍스트 박스를 뿌려준다.->  
 <form action="" method="post">
 $:form.render()
 </form>
-<!--텍스트 박스에 뭘 써넣을 수 있는지에 대한 설명->  
+#<!--텍스트 박스에 뭘 써넣을 수 있는지에 대한 설명->  
 <h1>Use following chromosomes</h1>
-<!--다음과 같이 html안에서도 파이선 명령을 사용할 수 있다 텝으로 indent줘야함->  
+#<!--다음과 같이 html안에서도 파이선 명령을 사용할 수 있다 텝으로 indent줘야함->  
 <code>
 $for chromosome in chromosome_list:
     $chromosome
