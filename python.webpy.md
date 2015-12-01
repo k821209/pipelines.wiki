@@ -62,7 +62,7 @@ if __name__ == "__main__":
     app = web.application(urls, globals())
     app.run()
 ```
-```html
+```
 <!--index.html--> 
 <!--시작은 파이선 코드에서 index.html로 밀어주는 변수를 받는 것으로 시작-->  
 $def with (chromosome_list,form)
