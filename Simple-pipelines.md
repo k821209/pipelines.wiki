@@ -1,5 +1,6 @@
 **blat**
 
+http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/blat/ # download
 http://iubio.bio.indiana.edu/gmod/tandy/blat2gff.pl # psl2gff
 ```sh
 blat Creinhardtii_281_v5.0.fa /dev/null /dev/null -tileSize=11 -makeOoc=Cre281.11.ooc
