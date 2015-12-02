@@ -1,5 +1,6 @@
 **blat**
 
+http://iubio.bio.indiana.edu/gmod/tandy/blat2gff.pl # psl2gff
 ```sh
 blat Creinhardtii_281_v5.0.fa /dev/null /dev/null -tileSize=11 -makeOoc=Cre281.11.ooc
 blat Creinhardtii_281_v5.0.fa SRR2132408_trinity_out.Trinity.fasta -ooc=Cre281.11.ooc -minIdentity=98 output.psl
