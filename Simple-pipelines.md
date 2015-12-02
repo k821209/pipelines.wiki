@@ -1,3 +1,9 @@
+**blat**
+
+```sh
+blat Creinhardtii_281_v5.0.fa /dev/null /dev/null -tileSize=11 -makeOoc=Cre281.11.ooc
+```
+
 **transmission**
 
 https://help.ubuntu.com/community/TransmissionHowTo
