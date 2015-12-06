@@ -3,6 +3,16 @@
 from intermine.webservice import Service
 service = Service("http://phytozome.jgi.doe.gov/phytomine/service")
 ```
+**desc ret**
+```python
+def get_desc(name): # genename 
+    template = service.get_template('Gene_info')
+    rows = template.rows(
+            A = {"op": "=", "value": name}
+            )
+    for row in rows:
+        return row["briefDescription"]
+```
 **pep ret**
 ```python
 def get_pep(name): # name should be transcript name
