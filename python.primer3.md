@@ -14,3 +14,16 @@ c = primer3.bindings.designPrimers(
 
     })
 ```
+
+- dg : deltaG (Gibbs free energy) of the structure (cal/mol)
+- dh : deltaH (entropy) of the structure (cal/mol)
+- ds : deltaS (enthalpy) of the structure (cal/K*mol)
+- tm : Melting temperature of the structure in deg. C
+
+```python
+primer3.calcHairpin('CCCCCATCCGATCAGGGGG')
+```
+```sh
+ThermoResult(structure_found=True, tm=34.15, dg=337.09, dh=-36300.00, ds=-118.13)
+```
+
