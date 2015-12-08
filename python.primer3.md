@@ -22,8 +22,6 @@ c = primer3.bindings.designPrimers(
 
 ```python
 primer3.calcHairpin('CCCCCATCCGATCAGGGGG')
-```
-```sh
-ThermoResult(structure_found=True, tm=34.15, dg=337.09, dh=-36300.00, ds=-118.13)
+# result : ThermoResult(structure_found=True, tm=34.15, dg=337.09, dh=-36300.00, ds=-118.13)
 ```
 
