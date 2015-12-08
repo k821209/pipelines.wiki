@@ -23,5 +23,8 @@ c = primer3.bindings.designPrimers(
 ```python
 primer3.calcHairpin('CCCCCATCCGATCAGGGGG')
 # result : ThermoResult(structure_found=True, tm=34.15, dg=337.09, dh=-36300.00, ds=-118.13)
+primer3.bindings.calcHeterodimer('ATGAACAAGAACAAGATTGATGT','TCAACGAGGAGAAATATGAGAT')
+# result : ThermoResult(structure_found=True, tm=-29.81, dg=8441.74, dh=-71600.00, ds=-258.07)
+primer3.bindings.calcHomodimer('ATGAACAAGAACAAGATTGATGT')
+# result : ThermoResult(structure_found=True, tm=-2.60, dg=3158.73, dh=-98200.00, ds=-326.81)
 ```
-
