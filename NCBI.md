@@ -21,3 +21,13 @@ $ fastq-dump --split-files --fasta 60 SRR390728
 $ fastq-dump --split-files --aligned -Q 64 SRR390728
 # Produces two fastq files (--split-files) that contain only aligned reads (--aligned; Note: only for files submitted as aligned data), with a quality offset of 64 (-Q 64) Please see the documentation on vdb-dump if you wish to produce fasta/qual data.
 ```
+```coffee
+# adaptor clip : clip옵션을 주면 adapter 를 때주는듯.
+$ fastq-dump --clip -Z  -X 5 SRR1004966.sra
+@SRR1004966.1 GZIIFEG01CW94K length=190
+GGCAAGGTTTATTGCTCCTCTCGTTGTTGTCACTCGCAACGTAGTAGGCAAGAAG..
+..
+$ fastq-dump --clip -Z  -X 5 SRR1004966.sra
+@SRR1004966.1 GZIIFEG01CW94K length=194
+GACTGGCAAGGTTTATTGCTCCTCTCGTTGTTGTCACTCGCAACGTAGTAGGCAAGAAG..
+```
