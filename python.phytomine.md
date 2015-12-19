@@ -93,11 +93,9 @@ def get_info(genelist): # genelist should be consisted with genenames
 
     for gene in genelist:
 
-            rows = template.rows(
-                A = {"op": "=", "value": gene}
-            )
+            query.add_constraint("primaryIdentifier", "=", gene, code = "A")
 
-            for row in rows:
+            for row in query.rows():
                 dic["organism.shortName"].append(row["organism.shortName"])
                 dic["primaryIdentifier"].append(row["primaryIdentifier"])
                 dic["transcripts.primaryIdentifier"].append(row["transcripts.primaryIdentifier"])
