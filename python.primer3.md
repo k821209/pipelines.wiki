@@ -28,3 +28,9 @@ primer3.bindings.calcHeterodimer('ATGAACAAGAACAAGATTGATGT','TCAACGAGGAGAAATATGAG
 primer3.bindings.calcHomodimer('ATGAACAAGAACAAGATTGATGT')
 # result : ThermoResult(structure_found=True, tm=-2.60, dg=3158.73, dh=-98200.00, ds=-326.81)
 ```
+```python
+#http://bioinfo.ut.ee/primer3/primer3web_help.htm#PRIMER_DNA_CONC
+oligo_calc = primer3.thermoanalysis.ThermoAnalysis(mv_conc=50, dv_conc=1.5, dntp_conc=0.6, dna_conc=50, max_nn_length=60)
+# 위 설정이 primer3 default
+oligo_calc.calcTm(seq)
+```
