@@ -1,0 +1,6 @@
+- 파일을 열고
+- ROImanager을 열고 label 과 show all를 선택해놓고
+- 원형 선택툴로 콜로니 영역을 선택한다음 T를 누른다. 
+- 새로 선택영역을 지정하지 않고 원을 이동하면서 T를 누르면 ROImanager에 자동으로 등록이 되고 
+- 측정할때는 ROImanager의 measure를 누른다. 
+- 모든 사진을 Pseudo flatfield correction 을 해줘야한다. 
