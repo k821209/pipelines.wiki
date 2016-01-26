@@ -1,3 +1,9 @@
+**tophat**
+
+```sh
+parallel -j 2 tophat --num-threads 5 --max-intron-length 50000 --output-dir {1}_tophatout Alyrata_107_v1 {1} ::: *.fastq
+```
+
 **blat**
 
 http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/blat/ # download
