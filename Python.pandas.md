@@ -6,7 +6,7 @@
 **multi column selection**
 
 http://stackoverflow.com/questions/16353729/pandas-how-to-use-apply-function-to-multiple-columns
-visualization
+
 
 ```python
 def get_genename(df):
@@ -16,6 +16,7 @@ def get_genename(df):
     return genename
 df_mayra_pcrlist['genename'] = df_mayra_pcrlist.apply(get_genename,axis=1)
 ```
+visualization
 
 http://pandas.pydata.org/pandas-docs/stable/visualization.html
 
