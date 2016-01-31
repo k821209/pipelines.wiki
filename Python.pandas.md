@@ -3,7 +3,19 @@
 - http://pandas.pydata.org/pandas-docs/dev/cookbook.html 
 - https://gist.github.com/why-not/4582705
 
+**multi column selection**
+
+http://stackoverflow.com/questions/16353729/pandas-how-to-use-apply-function-to-multiple-columns
 visualization
+
+```python
+def get_genename(df):
+    x = df['platename']
+    y = df['Pos.Nr']
+    genename = df_mayra_plate_index_platename.loc[(x,y)]['ChlreGene_ID55']
+    return genename
+df_mayra_pcrlist['genename'] = df_mayra_pcrlist.apply(get_genename,axis=1)
+```
 
 http://pandas.pydata.org/pandas-docs/stable/visualization.html
 
