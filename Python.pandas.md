@@ -16,6 +16,14 @@ def get_genename(df):
     return genename
 df_mayra_pcrlist['genename'] = df_mayra_pcrlist.apply(get_genename,axis=1)
 ```
+```python
+df_mayra_plate_index_platename.loc[('P1kCre1+2',1)]
+```
+```sh
+ChlreGene_ID55    Cre11.g468300
+samegenemodel                 1
+Name: (P1kCre1+2, 1), dtype: object
+```
 visualization
 
 http://pandas.pydata.org/pandas-docs/stable/visualization.html
