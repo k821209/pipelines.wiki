@@ -1,6 +1,7 @@
 **tophat**
 
 ```sh
+tophat --output-dir ${1}.tophat_out  --max-intron-length 1000 --num-threads 10 --no-discordant --no-mixed ../ref/Creinhardtii_281_v5.0 ${1}_1.fastq ${1}_2.fastq
 parallel -j 2 tophat --num-threads 5 --max-intron-length 50000 --output-dir {1}_tophatout Alyrata_107_v1 {1} ::: *.fastq
 ```
 
