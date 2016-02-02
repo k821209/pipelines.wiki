@@ -6,7 +6,8 @@ apt-get update
 sudo apt-get install apache2 apache2-doc apache2-utils
 ```
 - /var/www/html/ 에 Jbrowser를 받아서 깔고. 
-- http://141.40.254.xxx:7080/JBrowse-1.11.6/?data=sample_data/json/volvox # 7080은 임의로 포워딩해놓은 것 상황에 맞게 바꾸라. 
+- http://141.40.254.xxx:7080/JBrowse-1.11.6/?data=sample_data/json/volvox 
+# 7080은 임의로 포워딩해놓은 것 상황에 맞게 바꾸라. 아파치 기본이 80
 - 나오면 성공. 
 - data=이후의 개인적으로 설치한 디렉토리 패스를 입력하면 된다. 
 
