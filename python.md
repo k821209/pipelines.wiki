@@ -1,5 +1,6 @@
 **cigar parsing**
-```
+http://okko73313.blogspot.de/2012/04/using-regular-expressions-to-analyze.html
+```python
 In [60]: match = re.findall(r'(\d+)(\w)', '40M25N5M')
 
 In [61]: match
