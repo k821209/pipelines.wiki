@@ -195,4 +195,5 @@ sns.kdeplot(np.array(data), bw=0.5)
 from matplotlib.backends.backend_pdf import PdfPages
 pp = PdfPages('cre.lengthcomp.exonvsgene.pdf')
 plt.savefig(pp, format='pdf')
+pp.close()
 ```
