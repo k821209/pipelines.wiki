@@ -40,7 +40,10 @@ plt.hist(x,bins=np.arange(min(x),max(x),1))
 - figure(num=None, figsize=(8, 6), dpi=80, facecolor='w', edgecolor='k')
 
 **subplots legend**
-
+```python
+handles, labels = ax[1].get_legend_handles_labels()
+ax[1].legend(handles, labels)
+```
 용법 : plt.figlegend([1.],[2.],3.)
 
 1. 분류를 위해 준비해둔 dicCat2num 딕셔너리의 colors mapping (colors는 seaborn) 를 mpathes.Patch 인스턴스 리스트
