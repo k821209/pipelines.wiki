@@ -3,6 +3,14 @@
 - http://pandas.pydata.org/pandas-docs/dev/cookbook.html 
 - https://gist.github.com/why-not/4582705
 
+
+**index column value ret**
+
+```python
+df_sam_index.index.values
+df_sam_index.index.get_level_values('READID') # 특히 멀티 인덱싱일때 필요
+```
+
 **multi column selection**
 
 http://stackoverflow.com/questions/16353729/pandas-how-to-use-apply-function-to-multiple-columns
