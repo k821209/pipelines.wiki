@@ -1,3 +1,7 @@
+**np save**
+
+np.save('maximums.npy', CXY)
+
 **1darray data type convert**
 - array = array.as_type(np.float)
 
