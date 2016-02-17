@@ -1,3 +1,7 @@
+**np.zeros**
+
+np.zeros((5,), dtype=np.int)
+
 **np save**
 
 np.save('maximums.npy', CXY)
