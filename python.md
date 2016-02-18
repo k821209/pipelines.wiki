@@ -1,3 +1,7 @@
+**reverse dictionary**
+```python
+dicChr2N          = {b:a for a,b in dicN2chr.iteritems()}
+```
 **import**
 
 ```python
