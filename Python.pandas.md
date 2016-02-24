@@ -179,6 +179,7 @@ df = pd.read_pickle(file_name)
 ```
 ```python
 df.to_csv('test.gff',index=None,header=False,sep='\t')
+df[['genename',1,2,3,4,5,6,7,'info']].to_csv(file_gtf+'.converted.gff',index=None,header=False,sep='\t',quoting=csv.QUOTE_NONE)
 ```
 
 **df sort**
