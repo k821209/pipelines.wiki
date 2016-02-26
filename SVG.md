@@ -1,3 +1,14 @@
+**중요한것 마지막에 한번 더그리기**
+```python
+print('<svg xmlns:xlink="http://www.w3.org/1999/xlink" height="%d" width="%d">'%(canvas_height,canvas_width),file=Outfile)
+print(circle%(x1,y1,size,color_a,1,'two'),file=Outfile) # initial gene mark
+print(circle%(x1,y1,rad_size,color_s,1,'one'),file=Outfile)
+print('''<use id="use" xlink:href="#one" />
+      </svg>''',file=Outfile)            
+Outfile.close()
+```
+
+
 ```python
 print('''<html>
 <body>
