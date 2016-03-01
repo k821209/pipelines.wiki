@@ -1,3 +1,8 @@
+
+**data type**
+
+http://docs.scipy.org/doc/numpy-1.10.1/user/basics.types.html
+
 **reverse dictionary**
 ```python
 dicChr2N          = {b:a for a,b in dicN2chr.iteritems()}
