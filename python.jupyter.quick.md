@@ -1,3 +1,8 @@
+**원하는 셀만 저장**
+```python
+%save "RNAseq.bam.visualization.gffindexing.py" _ih[190] # _oh 는 아웃풋 히스토리인듯. 
+```
+
 **gff parsing**
 ```python
 df_gff   = pd.read_csv(file_gff,sep='\t',skiprows=2,header=None)
