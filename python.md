@@ -1,4 +1,9 @@
-
+**string_list to list**
+```python
+import ast
+x = ast.literal_eval('''['Cre03.g149050.t1.1.v5.5', 'Cre03.g149100.t1.2.v5.5']''')
+x
+```
 **data type**
 
 http://docs.scipy.org/doc/numpy-1.10.1/user/basics.types.html
