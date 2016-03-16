@@ -13,7 +13,7 @@ library(rsgcc)
 diurnalCountTable = read.table("D:/analysis/Creinhardtii/tophat/diurnal.pastedcount.txt", header=TRUE, row.names=1 )
 diurnalCountTable_mat = as.matrix(diurnalCountTable)
 diurnalCountTable_pcc <- cor.matrix(diurnalCountTable_mat, cpus = 2,
-+            cormethod = "PCC", style = "all.pairs",
-+            pernum = 0, sigmethod = "two.sided",
-+            output = "matrix")
+            cormethod = "PCC", style = "all.pairs",
+            pernum = 0, sigmethod = "two.sided",
+            output = "matrix")
 ```
