@@ -9,6 +9,7 @@ Cre01.g000100.v5.5	148	132	222	172	176	146	136	150	176	48	234	112	312	208	296	55
 Cre01.g000150.v5.5	324	222	627	558	584	388	38	38	88	46	136	74	238	74	118	112	46	1516	500	523	2166	584	310	442	416	1018	468	88	22	78	65	101	140	109	109	
 ```
 ```R
+library(rsgcc)
 diurnalCountTable = read.table("D:/analysis/Creinhardtii/tophat/diurnal.pastedcount.txt", header=TRUE, row.names=1 )
 diurnalCountTable_mat = as.matrix(diurnalCountTable)
 diurnalCountTable_pcc <- cor.matrix(diurnalCountTable_mat, cpus = 2,
