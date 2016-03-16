@@ -12,8 +12,8 @@ Cre01.g000150.v5.5	324	222	627	558	584	388	38	38	88	46	136	74	238	74	118	112	46	
 library(rsgcc)
 diurnalCountTable = read.table("D:/analysis/Creinhardtii/tophat/diurnal.pastedcount.txt", header=TRUE, row.names=1 )
 diurnalCountTable_mat = as.matrix(diurnalCountTable)
-diurnalCountTable_pcc <- cor.matrix(diurnalCountTable_mat, cpus = 2,\
-            cormethod = "PCC", style = "all.pairs",\
-            pernum = 0, sigmethod = "two.sided",\
+diurnalCountTable_pcc <- cor.matrix(diurnalCountTable_mat, cpus = 2,
+            cormethod = "PCC", style = "all.pairs",
+            pernum = 0, sigmethod = "two.sided",
             output = "matrix")
 ```
