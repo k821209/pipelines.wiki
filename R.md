@@ -10,6 +10,8 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install r-base
 ```
+installing package using tar compressed file
+```sh
 R CMD INSTALL --no-test-load cairoDevice_2.23.tar.gz # wget https://cran.r-project.org/src/contrib/cairoDevice_2.23.tar.gz
 ```
 **Change the orders**
