@@ -1,3 +1,8 @@
+**basics install**
+
+```sh 
+R CMD INSTALL --no-test-load cairoDevice_2.23.tar.gz # wget https://cran.r-project.org/src/contrib/cairoDevice_2.23.tar.gz
+```
 **Change the orders**
 
 ```R
