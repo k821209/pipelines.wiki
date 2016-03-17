@@ -1,3 +1,6 @@
+**vnc**
+https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04
+
 **Jbrowser**
 
 - apache를 깔고.
