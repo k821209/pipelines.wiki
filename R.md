@@ -9,6 +9,8 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
 sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install r-base
+sudo apt-get install pkg-config
+sudo apt-get install libgtk2.0-dev
 ```
 installing package using tar compressed file
 ```sh
