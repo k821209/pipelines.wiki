@@ -4,7 +4,7 @@ sudo apt-get install xfce4 xfce4-goodies tightvncserver
 ```
 
 - ~/.vnc/xstartup 를 다음과 같이 고친다. 
-```
+```coffee
 #!/bin/bash
 vncconfig  -nowin &
 xrdb $HOME/.Xresources
