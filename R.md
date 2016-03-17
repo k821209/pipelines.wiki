@@ -1,6 +1,15 @@
 **basics install**
 
+installing recent R
 ```sh 
+sudo vi /etc/apt/sources.list
+# add at end line
+# deb http://cran.rstudio.com/bin/linux/ubuntu trusty/
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install r-base
+```
 R CMD INSTALL --no-test-load cairoDevice_2.23.tar.gz # wget https://cran.r-project.org/src/contrib/cairoDevice_2.23.tar.gz
 ```
 **Change the orders**
