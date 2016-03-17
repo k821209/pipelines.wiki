@@ -11,6 +11,7 @@ sudo apt-get upgrade
 sudo apt-get install r-base
 sudo apt-get install pkg-config
 sudo apt-get install libgtk2.0-dev
+sudo apt-get install libxml2-dev
 ```
 installing package using tar compressed file
 ```sh
