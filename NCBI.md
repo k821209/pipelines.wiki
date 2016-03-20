@@ -15,6 +15,7 @@ $ ~/.aspera/connect/bin/ascp  -i /home/k821209/.aspera/connect/etc/asperaweb_id_
 $ fastq-dump -X 5 -Z SRR390728
 # Prints the first five spots (-X 5) to standard out (-Z). This is a useful starting point for verifying other formatting options before dumping a whole file.
 $ fastq-dump -I --split-files SRR390728
+$ fastq-dump  --origfmt -I  --split-files --gzip SRR1984571.sra # BWA 쓸때 이거 해줘야 paired end 알아먹음.
 # Produces two fastq files (--split-files) containing ".1" and ".2" read suffices (-I) for paired-end data.
 $ fastq-dump --split-files --fasta 60 SRR390728
 # Produces two (--split-files) fasta files (--fasta) with 60 bases per line ("60" included after --fasta).
