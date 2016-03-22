@@ -23,4 +23,8 @@ pcc <- cor.matrix(normalizedCounts , cpus = 2,
             cormethod = "PCC", style = "all.pairs",
             pernum = 0, sigmethod = "two.sided",
             output = "matrix")
+pcc_neighbor <- cor.matrix(normalizedCounts , cpus = 5,
+            cormethod = "PCC", style = "adjacent.pairs",
+            pernum = 0, sigmethod = "two.sided",
+            output = "matrix")
 ```
