@@ -33,5 +33,5 @@ R CMD INSTALL --no-test-load cairoDevice_2.23.tar.gz # wget https://cran.r-proje
 **matrix to file**
 
 ```R
-write.table(pcc, file="pcc.txt", row.names=True, col.names=True)
+write.table(pcc, file="pcc.txt", row.names=T, col.names=T)
 ```
