@@ -29,3 +29,9 @@ R CMD INSTALL --no-test-load cairoDevice_2.23.tar.gz # wget https://cran.r-proje
 > data<-read.csv("") 
 > test<- lm(V1 ~ V2, data) # V1 엔 x값 V2엔 y값 summary(test)
 ```
+
+**matrix to file**
+
+```R
+write.table(pcc, file="pcc.txt", row.names=True, col.names=True)
+```
