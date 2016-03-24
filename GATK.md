@@ -13,7 +13,7 @@ java -jar /program/picard-tools-2.1.1/picard.jar AddOrReplaceReadGroups INPUT=Pe
 ```
 
 **full pipe**
-```
+```sh
 #Create sequence dictionary
 java -jar~/bin/picard-tools-1.8.5/CreateSequenceDictionary.jar REFERENCE=reference.fasta OUTPUT=reference.dict
 
