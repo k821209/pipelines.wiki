@@ -1,3 +1,24 @@
+**BWA**
+
+```sh
+for input in SRR2751913
+do
+/program/bwa-0.7.12/bwa aln -e 50 -l 30 -k 1 -t 10 -M 6 -O 15 -E 8 ../ref/Cannuum/Pepper.v.1.55.total.chr ${input}_1.fastq.gz > ${input}_1.sai
+/program/bwa-0.7.12/bwa aln -e 50 -l 30 -k 1 -t 10 -M 6 -O 15 -E 8 ../ref/Cannuum/Pepper.v.1.55.total.chr ${input}_2.fastq.gz > ${input}_2.sai
+done
+
+REF=../ref/Cannuum/Pepper.v.1.55.total.chr
+SAMPLE=PERENNIAL
+for input in SRR2751913
+do
+/program/bwa-0.7.12/bwa sampe -r @RG"\t"ID:${input}"\t"SM:${SAMPLE}"\t"LB:${SAMPLE}"\t"PL:Illumina ${REF} ${input}_1.sai ${input}_2.sai ${input}_1.fastq.gz ${input}_2.fastq.gz > ${input}.sam
+done
+
+$ sambamba view -f bam -o SRR2751913.bam -S -t 10 SRR2751913.sam
+$ sambamba sort  -t 10 -o SRR2751913.sort.bam SRR2751913.bam; sambamba mpileup -t 10 -o SRR2751913.bcf SRR2751913.sort.bam  --samtools -gf ../ref/Cannuum/Pepper.v.1.55.total.chr.fa
+$ sambamba mpileup -t 10 -o SRR2751913.cv.vcf SRR2751913.sort.bam  --samtools -gf ../ref/Cannuum/Pepper.v.1.55.total.chr.fa --bcftools call -cv
+```
+
 **tophat**
 
 ```sh
