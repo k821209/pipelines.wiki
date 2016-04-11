@@ -16,7 +16,7 @@ done
 
 $ sambamba view -f bam -o SRR2751913.bam -S -t 10 SRR2751913.sam
 $ sambamba sort  -t 10 -o SRR2751913.sort.bam SRR2751913.bam; sambamba mpileup -t 10 -o SRR2751913.bcf SRR2751913.sort.bam  --samtools -gf ../ref/Cannuum/Pepper.v.1.55.total.chr.fa
-$ sambamba mpileup -t 10 -o SRR2751913.cv.vcf SRR2751913.sort.bam  --samtools -gf ../ref/Cannuum/Pepper.v.1.55.total.chr.fa --bcftools call -cv
+$  sambamba_v0.6.0 mpileup -t 10 -o SRR2751914.cv.vcf SRR2751914.sorted.bam  --samtools -gu ../References/Cannum/Pepper.v.1.55.total.chr --bcftools call -cv
 ```
 
 **tophat**
