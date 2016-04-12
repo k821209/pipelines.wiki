@@ -1,4 +1,4 @@
-**Hisat2 & stringtie**
+**Hisat2 & stringtie & transdecoder**
 
 ```sh
 /program/hisat2-2.0.3-beta/hisat2 --rna-strandness FR  --max-intronlen 30000 \
@@ -7,6 +7,8 @@
                        | sambamba view -f bam -o SRR1521680.bam -S /dev/stdin
 sambamba sort -t 10 SRR1521680.bam
 /program/stringtie-1.2.2.Linux_x86_64/stringtie -p 5 -o SRR1521680.sorted.bam.stringtie.gff  SRR1521680.sorted.bam
+/program/TransDecoder-2.1.0/util/cufflinks_gtf_genome_to_cdna_fasta.pl SRR1521680.sorted.bam.stringtie.gff ../../../ref/Creinhardtii_281_v5.0.fa > transcripts.fasta
+/program/TransDecoder-2.1.0/TransDecoder.LongOrfs -t transcripts.fasta
 ```
 
 **BWA**
