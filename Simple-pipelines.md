@@ -1,10 +1,12 @@
-**Hisat2**
+**Hisat2 & stringtie**
 
 ```
 /program/hisat2-2.0.3-beta/hisat2 --rna-strandness FR  --max-intronlen 30000 \
                                   -p 2 -x ../../../ref/Creinhardtii_281_v5.0 \ 
                                   -1 SRR1521680_1.fastq.gz -2 SRR1521680_2.fastq.gz\
                        | sambamba view -f bam -o SRR1521680.bam -S /dev/stdin
+sambamba sort -t 10 SRR1521680.bam
+/program/stringtie-1.2.2.Linux_x86_64/stringtie -p 5 -o SRR1521680.sorted.bam.stringtie.gff  SRR1521680.sorted.bam
 ```
 
 **BWA**
