@@ -1,3 +1,12 @@
+**Hisat2**
+
+```
+/program/hisat2-2.0.3-beta/hisat2 --rna-strandness FR  --max-intronlen 30000 \
+                                  -p 2 -x ../../../ref/Creinhardtii_281_v5.0 \ 
+                                  -1 SRR1521680_1.fastq.gz -2 SRR1521680_2.fastq.gz\
+                       | sambamba view -f bam -o SRR1521680.bam -S /dev/stdin
+```
+
 **BWA**
 
 ```sh
