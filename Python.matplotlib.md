@@ -1,3 +1,7 @@
+**markers**
+
+http://matplotlib.org/api/markers_api.html
+
 **import**
 ```python
 %matplotlib inline
