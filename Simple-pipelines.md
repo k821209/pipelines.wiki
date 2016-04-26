@@ -7,8 +7,11 @@
                        | sambamba view -f bam -o SRR1521680.bam -S /dev/stdin
 sambamba sort -t 10 SRR1521680.bam
 /program/stringtie-1.2.2.Linux_x86_64/stringtie -p 5 -o SRR1521680.sorted.bam.stringtie.gff  SRR1521680.sorted.bam
+/program/TransDecoder-2.1.0/util/cufflinks_gtf_to_alignment_gff3.pl intron3000.merge.sorted.bam.stringtie.gff.strandcor.gff > intron3000.merge.sorted.bam.stringtie.gff.strandcor.gff.gff3
 /program/TransDecoder-2.1.0/util/cufflinks_gtf_genome_to_cdna_fasta.pl SRR1521680.sorted.bam.stringtie.gff ../../../ref/Creinhardtii_281_v5.0.fa > transcripts.fasta
 /program/TransDecoder-2.1.0/TransDecoder.LongOrfs -t transcripts.fasta
+/program/TransDecoder-2.1.0/TransDecoder.Predict -t transcripts.fasta
+/program/TransDecoder-2.1.0/util/cdna_alignment_orf_to_genome_orf.pl transcripts.fasta.transdecoder.gff3 intron3000.merge.sorted.bam.stringtie.gff.strandcor.gff.gff3 transcripts.fasta > transcripts.fasta.transdecoder.genome.gff3
 ```
 
 **BWA**
