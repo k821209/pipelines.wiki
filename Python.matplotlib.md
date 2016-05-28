@@ -45,8 +45,8 @@ plt.hist(x,bins=np.arange(min(x),max(x),1))
 
 **subplots legend**
 ```python
-handles, labels = ax[1].get_legend_handles_labels()
-ax[1].legend(handles, labels)
+handles, labels = ax.get_legend_handles_labels()
+ax.legend(handles, labels,bbox_to_anchor=(1.5, 0.98))
 ```
 용법 : plt.figlegend([1.],[2.],3.)
 
