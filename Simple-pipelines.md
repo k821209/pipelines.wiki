@@ -1,3 +1,10 @@
+**Htseq-count**
+```
+htseq-count -q -f bam ${1}.tophat_out_maxintron10000/accepted_hits.bam Creinhardtii_281_v5.5.gene_exons.gff3.exon.gtf > ${1}.tophat_out_maxintron10000.count
+```
+
+
+
 **Hisat2 & stringtie & transdecoder**
 
 ```sh
