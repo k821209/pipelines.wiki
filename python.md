@@ -1,3 +1,9 @@
+**intersection**
+
+```python
+list(set(list1).intersection(list2))
+```
+
 **string_list to list**
 ```python
 import ast
