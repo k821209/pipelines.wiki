@@ -1,3 +1,54 @@
+**trend line**
+
+```python
+def window_mean(x,y,window,overlap):
+    x = np.array(x)
+    newx = []
+    newy = []
+    for i in range(max(x)//(window-overlap)):
+        start = i*(window-overlap)
+        end   = i*(window-overlap) + window
+        mask = (x<end) & (start<=x)
+        if np.sum(mask) > 0:
+            newy.append(np.mean(y[mask]))
+            newx.append((start+end/2))
+    return newx,newy
+```
+example
+```python
+df = pd.read_csv('Cre/mayra.ngs.txt',sep='\t',header=None)
+
+swin = 100000
+sovp = 50000
+
+fig,ax = plt.subplots(3,figsize=(10,10),sharex=True,sharey=True)
+x = df[4].values
+y = df[0].values
+ax[0].scatter(x,y,c='r',label='Cov1x')
+xnew, ynew = window_mean(x,y,swin,sovp)
+ax[0].plot(xnew,ynew,c='gray',linewidth=5,alpha=0.5)
+
+
+x = df[4].values
+y = df[1].values
+ax[1].scatter(x,y,c='b',label='Cov10x')
+xnew, ynew = window_mean(x,y,swin,sovp)
+ax[1].plot(xnew,ynew,c='gray',linewidth=5,alpha=0.5)
+
+x = df[4].values
+y = df[2].values
+ax[2].scatter(x,y,c='g',label='Cov30x')
+xnew, ynew = window_mean(x,y,swin,sovp)
+ax[2].plot(xnew,ynew,c='gray',linewidth=5,alpha=0.5)
+
+ax[2].set_xlim(0,2000000)
+ax[2].set_ylim(0,1.2)
+
+
+plt.tight_layout()
+```
+
+
 **markers**
 
 http://matplotlib.org/api/markers_api.html
