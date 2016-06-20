@@ -1,3 +1,13 @@
+**combination**
+
+```python
+import itertools as it
+list(it.combinations([1,2,3,4],2))
+```
+```
+result : [(1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)]
+```
+
 **intersection**
 
 ```python
