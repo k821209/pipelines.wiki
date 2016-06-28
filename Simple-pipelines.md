@@ -1,3 +1,11 @@
+**vcf merge**
+
+```sh
+parallel -j 5 bgzip {1} ::: *.raw.vcf  # tabix 는 bgzip으로 해야함! 
+parallel -j 5 tabix -p vcf {1} ::: *.vcf.gz
+vcf-merge *.vcf.gz > test.c.vcf
+```
+
 **Htseq-count**
 ```
 htseq-count -q -f bam ${1}.tophat_out_maxintron10000/accepted_hits.bam Creinhardtii_281_v5.5.gene_exons.gff3.exon.gtf > ${1}.tophat_out_maxintron10000.count
