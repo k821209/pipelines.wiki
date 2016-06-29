@@ -14,8 +14,6 @@ G = PvPNPvA()
 colors = [df_tajima.loc[x+'.TAIR10']['TajimaD'] for x in G]
 sizes  = np.array([G.degree()[x] for x in G]) * 2
 pos = graphviz_layout(G, prog="neato")
-c = [] # size
-s = [] # color 
 #  prog=[‘neato’|’dot’|’twopi’|’circo’|’fdp’|’nop’]
 plt.figure(1, figsize=(10, 10))
 nx.draw(G,pos,node_color=colors,node_size=sizes,cmap=plt.cm.bwr)
