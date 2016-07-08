@@ -1,3 +1,7 @@
+**coloring the letters**
+
+http://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html
+
 **combination**
 
 ```python
