@@ -3,6 +3,15 @@
 - http://pandas.pydata.org/pandas-docs/dev/cookbook.html 
 - https://gist.github.com/why-not/4582705
 
+
+**determine type**
+
+```python
+isinstance(df_sub_ix.loc['STRG.12455.1|m.45759'],pd.Series)
+True
+```
+
+
 **Index**
 ```python
 df.set_index(['fileName','phrase'],inplace=True)
