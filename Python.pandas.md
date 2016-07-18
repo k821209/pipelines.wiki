@@ -11,7 +11,11 @@ isinstance(df_sub_ix.loc['STRG.12455.1|m.45759'],pd.Series)
 True
 ```
 
-
+**read_csv**
+```python
+df_gff = pd.read_csv(file_gff,sep='\t',header=None,comment='#')
+# comment line을 무시!
+```
 **Index**
 ```python
 df.set_index(['fileName','phrase'],inplace=True)
