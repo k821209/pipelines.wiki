@@ -1,3 +1,12 @@
+**FTP**
+
+```sh
+docker run -d --name ftpd_server -p 0.0.0.0:2121:21 -p 30000-30009:30000-30009 -e "PUBLICHOST=localhost" -v /root/data1/ftp:/data  stilliard/pure-ftpd:hardened
+docker exec -it ftpd_server /bin/bash
+pure-pw useradd guest -u ftpuser -d /data
+pure-pw mkdb
+```
+
 **vcf merge**
 
 ```sh
