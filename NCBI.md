@@ -31,4 +31,9 @@ GGCAAGGTTTATTGCTCCTCTCGTTGTTGTCACTCGCAACGTAGTAGGCAAGAAG..
 $ fastq-dump --clip -Z  -X 5 SRR1004966.sra
 @SRR1004966.1 GZIIFEG01CW94K length=194
 GACTGGCAAGGTTTATTGCTCCTCTCGTTGTTGTCACTCGCAACGTAGTAGGCAAGAAG..
+```'
+
+```sh
+parallel -j 3 "python ncbi_download.py {1}" :::: samples
+parallel -j 1  "fastq-dump  --origfmt -I  --gzip {1}; rm {1}" ::: *.sra
 ```
