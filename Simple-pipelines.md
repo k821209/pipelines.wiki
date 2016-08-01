@@ -1,3 +1,10 @@
+**gtf to gff3**
+
+```sh
+# from https://github.com/jorvis/biocode
+ python3 /program/biocode/gff/convert_augustus_to_gff3.py -i Ahal.assembly.genepred.gff -o Ahal.assembly.genepred.gff3
+```
+
 **FTP**
 
 ```sh
