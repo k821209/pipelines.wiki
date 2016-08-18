@@ -131,7 +131,8 @@ fig.text(-0.02, 0.5, 'Counts', va='center', rotation='vertical',fontsize=20)
 **savefig시에 짤릴때 추가**
 
 ``` python
-plt.gcf().subplots_adjust(bottom=0.15)
+plt.savefig('pie.chart.tmap.svg',bbox_inches='tight' )
+#plt.gcf().subplots_adjust(bottom=0.15)
 ```
 
 **tick change**
