@@ -1,3 +1,17 @@
+**venndia**
+```python
+plt.rcParams['figure.figsize'] = (10,10)
+mask     = (df_tmap['class_code'] == '=')
+ref_t_cs = set(df_tmap[mask]['ref_id'].values)# completely supported 
+mask     = (df_tmap['class_code'] == 'j')
+ref_t_is = set(df_tmap[mask]['ref_id'].values)# isoform support
+mask     = (df_tmap['class_code'] == 'c')
+ref_t_ps = set(df_tmap[mask]['ref_id'].values)# part support
+from matplotlib_venn import venn3
+
+venn3([ref_t_cs,ref_t_is,ref_t_ps], ('Complete match (%d)'%len(ref_t_cs), 'Isoform (%d)'%len(ref_t_is),'Part (%d)'%len(ref_t_ps)))
+plt.show()
+```
 **trend line**
 
 ```python
