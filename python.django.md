@@ -1,3 +1,37 @@
+**Build DB**
+```sh
+django-admin startproject mysite .
+python manage.py migrate
+python manage.py runserver 0.0.0.0:8000
+python manage.py startapp blog
+# 수정사항 반영
+python manage.py makemigrations blog 
+# 수정사항 적용
+python manage.py migrate blog
+# 관리자 아이디 파기. 
+python manage.py createsuperuser
+```
+한글 입력문제 (python2)
+```python
+# model.py
+class Post(models.Model):
+        author = models.ForeignKey('auth.User')
+        title = models.CharField(max_length=200)
+        text = models.TextField()
+        created_date = models.DateTimeField(
+                default=timezone.now)
+        published_date = models.DateTimeField(
+                blank=True, null=True)
+
+        def publish(self):
+            self.published_date = timezone.now()
+            self.save()
+
+        def __unicode__(self):
+            return self.title
+
+```
+
 **basic commands**
 ```sh
 # run server
