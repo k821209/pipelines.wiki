@@ -11,11 +11,10 @@ python manage.py startapp blog # 이후 mysite/setting.py INSTALLED_APP 에 blog
 ```python 
 url(r'^blog/', include('blog.urls'))
 ```
-> blog/urls.py 에 다음을 추가
+blog/urls.py 에 다음을 추가
 ```python
 from django.conf.urls import url
 from . import views
-
 urlpatterns = [
     url(r'^$', views.post_list, name='post_list'),
 ]
