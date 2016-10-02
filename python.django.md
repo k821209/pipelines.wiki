@@ -19,7 +19,13 @@ urlpatterns = [
     url(r'^$', views.post_list, name='post_list'),
 ]
 ```
-
+*view*
+> blog/view.py 에 다음을 추가. 
+```python
+def post_list(request):
+        return render(request, 'blog/post_list.html', {}) 
+# url에서 view.post_list를 부르면 blog/post_list.html을 부른다. 부를때 {}안에 변수를 보내준다. 
+```
 
 ```sh
 # 수정사항 반영
