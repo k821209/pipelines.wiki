@@ -63,6 +63,9 @@ admin.site.register(DBmodel)
 ```sh
 # django script running 
 ./manage.py shell < myscript.py
+# 혹은
+./manage.py shell
+>>> execfile('myscript.py')
 ```
 >> myscript.py
 ```python
@@ -76,6 +79,11 @@ for post in posts:
     post.publish()
 ```
 
+>사후에 필드를 추가했을때
+```python
+# 다음을 알아서 루프를 돌리든 함. 
+DBmodel.object.filter(genename="name").update(newfield="ATGC")
+```
 
 ```sh
 # 수정사항 반영
