@@ -47,7 +47,11 @@ class Post(models.Model):
             return self.title
 ```
 
-
+> 원하는 테이블을 모델에 쑤셔넣을때 개인적으로는 스크립트를 짜는게 편한듯. 
+```sh
+# django script running 
+./manage.py shell < myscript.py
+```
 ```sh
 # 수정사항 반영
 python manage.py makemigrations blog 
