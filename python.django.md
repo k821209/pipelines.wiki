@@ -48,6 +48,7 @@ class Post(models.Model):
 ```
 모델을 작성하고는 꼭
 ```sh
+# 사후에 모델에 field를 추가하더라도, 다음을 실행해주면된다. 필드를 추가했을 때 디폴트 값을 주라고 경고를 줄것인데, 암것이나주면된다. 
 python manage.py makemigrations blog 
 python manage.py migrate blog
 ```
