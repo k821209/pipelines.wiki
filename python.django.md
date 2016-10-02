@@ -43,7 +43,6 @@ class Post(models.Model):
         def publish(self):
             self.published_date = timezone.now()
             self.save()
-
         def __unicode__(self):  # __str__ 대신에 이렇게 해준다. 
             return self.title
 ```
