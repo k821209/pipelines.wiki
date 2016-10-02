@@ -28,6 +28,28 @@ def post_list(request):
 # url에서 view.post_list를 부르면 blog/post_list.html을 부른다. 부를때 {}안에 변수를 보내준다. 해당 변수는 model.py 에서 가져오게됨.  
 ```
 
+*model*
+> blog/model.py 에 다음을 추가
+```python
+# model.py
+class Post(models.Model):
+        author = models.ForeignKey('auth.User')
+        title = models.CharField(max_length=200)
+        text = models.TextField()
+        created_date = models.DateTimeField(
+                default=timezone.now)
+        published_date = models.DateTimeField(
+                blank=True, null=True)
+
+        def publish(self):
+            self.published_date = timezone.now()
+            self.save()
+
+        def __unicode__(self):  # __str__ 대신에 이렇게 해준다. 
+            return self.title
+```
+
+
 ```sh
 # 수정사항 반영
 python manage.py makemigrations blog 
