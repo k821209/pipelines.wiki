@@ -3,7 +3,18 @@
 django-admin startproject mysite .
 python manage.py migrate
 python manage.py runserver 0.0.0.0:8000
+# DB작성시작. 
 python manage.py startapp blog # 이후 mysite/setting.py INSTALLED_APP 에 blog 추가
+```
+*urls*
+> mysite/urls.py 에 다음을 추가 
+```python 
+url(r'^blog/', include('blog.urls'))
+```
+
+
+
+```sh
 # 수정사항 반영
 python manage.py makemigrations blog 
 # 수정사항 적용
