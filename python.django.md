@@ -51,6 +51,12 @@ class Post(models.Model):
 python manage.py makemigrations blog 
 python manage.py migrate blog
 ```
+```python
+# app/admin.py
+from django.contrib import admin
+from .models import DBmodel
+admin.site.register(DBmodel)
+```
 
 > 원하는 테이블을 모델에 쑤셔넣을때 개인적으로는 스크립트를 짜는게 편한듯. 
 ```sh
