@@ -19,6 +19,7 @@ urlpatterns = [
     url(r'^$', views.post_list, name='post_list'),
 ]
 ```
+
 *view*
 > blog/view.py 에 다음을 추가. 
 ```python
