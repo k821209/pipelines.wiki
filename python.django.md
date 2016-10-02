@@ -52,6 +52,7 @@ class Post(models.Model):
 # django script running 
 ./manage.py shell < myscript.py
 ```
+
 ```sh
 # 수정사항 반영
 python manage.py makemigrations blog 
