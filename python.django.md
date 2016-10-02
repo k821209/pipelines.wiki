@@ -3,7 +3,7 @@
 django-admin startproject mysite .
 python manage.py migrate
 python manage.py runserver 0.0.0.0:8000
-python manage.py startapp blog
+python manage.py startapp blog # 이후 mysite/setting.py INSTALLED_APP 에 blog 추가
 # 수정사항 반영
 python manage.py makemigrations blog 
 # 수정사항 적용
