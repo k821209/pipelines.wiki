@@ -46,6 +46,11 @@ class Post(models.Model):
         def __unicode__(self):  # __str__ 대신에 이렇게 해준다. 
             return self.title
 ```
+모델을 작성하고는 꼭
+```sh
+python manage.py makemigrations blog 
+python manage.py migrate blog
+```
 
 > 원하는 테이블을 모델에 쑤셔넣을때 개인적으로는 스크립트를 짜는게 편한듯. 
 ```sh
