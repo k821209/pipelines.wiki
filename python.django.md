@@ -34,6 +34,31 @@ def index(request):
         DBex    = DBmodel.objects.order_by('?')[0:2] # 렌덤으로 클레스를 가져온다. 
         return render(request, 'CreDB/index.html', {'DBex' : DBex}) # 렌덤으로 가져온 클레스를 html로 보낸다. 
 ```
+>>검색버튼 넣기
+```python
+from django.shortcuts import render
+from django import forms
+from .models import DBmodel
+
+class NameForm(forms.ModelForm):
+    class Meta:
+        model = DBmodel
+        fields = ('genename',)
+
+def index(request):
+        DBex       = DBmodel.objects.order_by('?')[0]
+        if request.method=='POST':
+            form = NameForm(request.POST)
+            if form.is_valid():
+                query = form.cleaned_data['genename']
+                DBex = DBmodel.objects.get(genename=query)
+                form = NameForm()
+                return render(request, 'CreDB/index.html', {'DBex' : DBex, 'form': form})
+                #return redirect('',query=genename)
+        else:
+            form = NameForm()
+            return render(request, 'CreDB/index.html', {'DBex' : DBex, 'form': form})
+```
 
 *model*
 > blog/model.py 에 다음을 추가
