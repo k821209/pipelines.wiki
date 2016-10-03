@@ -39,12 +39,10 @@ def index(request):
 from django.shortcuts import render
 from django import forms
 from .models import DBmodel
-
 class NameForm(forms.ModelForm):
     class Meta:
         model = DBmodel
         fields = ('genename',)
-
 def index(request):
         DBex       = DBmodel.objects.order_by('?')[0]
         if request.method=='POST':
