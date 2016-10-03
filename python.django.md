@@ -194,6 +194,7 @@ class Choice(models.Model):
 - 변수명이 주로 각 필드명이 됨. 필드명을 지정해주려면 models.DateTimeField('date published') 과 같이 첫번째 입력값으로 지정해줌
 - models.CharField(max_length=200) 의 경우는 max_length값을 지정해줘야함 (필수). 
 - models.DecimalField(max_digits=4, decimal_places=3) : 숫자 필드. 해당 케이스는 1.000 같은 수가 해당
+- models.TextField() : 글류. 시퀀스 박으면 딱. 
 ```sh 
 # app migration (make)
 ~/django/mysite$ python manage.py makemigrations polls
