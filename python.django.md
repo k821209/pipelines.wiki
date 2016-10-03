@@ -27,6 +27,13 @@ def post_list(request):
         return render(request, 'blog/post_list.html', {}) 
 # url에서 view.post_list를 부르면 blog/post_list.html을 부른다. 부를때 {}안에 변수를 보내준다. 해당 변수는 model.py 에서 가져오게됨.  
 ```
+```python
+from django.shortcuts import render
+from .models import DBmodel
+def index(request):
+        DBex    = DBmodel.objects.order_by('?')[0:2] # 렌덤으로 클레스를 가져온다. 
+        return render(request, 'CreDB/index.html', {'DBex' : DBex}) # 렌덤으로 가져온 클레스를 html로 보낸다. 
+```
 
 *model*
 > blog/model.py 에 다음을 추가
@@ -85,6 +92,41 @@ for post in posts:
 DBmodel.object.filter(genename="name").update(newfield="ATGC")
 ```
 
+*html*
+>css #~/static/css/CreDB.css 라는 파일을 만든다. 
+```css
+#table 형식 테이블을 넣을때는 이걸로 고정하는게 좋은듯. 
+table {
+       width: 60%;
+      }
+
+td, th {
+        border: 2px solid #dddddd;
+        text-align: left;
+        padding: 8px;
+       }
+tr:nth-child(even) {
+                   background-color: #dddddd;
+                   }
+#body 폰트 및 기타등등
+body {
+     font-family: "Times New Roman", Times, serif;
+     padding-left: 15px;
+     }
+# 기타등등 많은것들은 w3school가면 많음. 
+``` 
+```html
+# css를 적용하려면 다음 항목이 들어가야한다. 
+{% load staticfiles %}
+<html>
+<head>
+<link rel="stylesheet" href="{% static 'css/CreDB.css' %}">
+</head>
+```
+
+
+
+
 ```sh
 # 수정사항 반영
 python manage.py makemigrations blog 
@@ -93,6 +135,11 @@ python manage.py migrate blog
 # 관리자 아이디 파기. 
 python manage.py createsuperuser
 ```
+
+
+
+
+
 한글 입력문제 (python2)
 ```python
 # model.py
