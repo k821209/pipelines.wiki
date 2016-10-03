@@ -99,7 +99,6 @@ DBmodel.object.filter(genename="name").update(newfield="ATGC")
 table {
        width: 60%;
       }
-
 td, th {
         border: 2px solid #dddddd;
         text-align: left;
