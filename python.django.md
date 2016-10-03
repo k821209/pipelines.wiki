@@ -122,8 +122,30 @@ body {
 <link rel="stylesheet" href="{% static 'css/CreDB.css' %}">
 </head>
 ```
-
-
+```html
+#테이블만들때
+<table>
+         <tr>
+          <th>Cov.1x</th>
+          <th>Cov.10x</th>
+          <th>Cov.30x</th>
+          <th>Depth.ratio</th>
+          <th>Cov.1x.match</th> # table header
+         </tr>
+         <tr>
+          <td>{{DBex.cov_1x}}</td>
+          <td>{{DBex.cov_10x}}</td>
+          <td>{{DBex.cov_30x}}</td>
+          <td>{{DBex.depth_ratio}}</td>
+          <td>{{DBex.match_ratio}}</td> # table values
+        </table>
+```
+```html
+# 글상자 (시퀀스 상자)
+<textarea cols="100" rows="5">
+        {{DBex.CDS}}
+</textarea>
+```
 
 
 ```sh
