@@ -57,6 +57,14 @@ def index(request):
             form = NameForm()
             return render(request, 'CreDB/index.html', {'DBex' : DBex, 'form': form})
 ```
+```html
+#검색버튼을 넣을자리에
+<form method=POST>
+{% csrf_token %}
+{{form}}
+<input type="submit" value="Submit"/>
+</form>
+```
 
 *model*
 > blog/model.py 에 다음을 추가
