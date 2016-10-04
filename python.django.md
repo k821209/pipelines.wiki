@@ -174,6 +174,8 @@ body {
 </head>
 ```
 ```html
+#가로줄 넣을때
+<hr style="border: dotted 2px gray;">
 #테이블만들때
 <table>
          <tr>
