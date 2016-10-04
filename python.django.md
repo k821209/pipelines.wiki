@@ -34,6 +34,26 @@ def index(request):
         DBex    = DBmodel.objects.order_by('?')[0:2] # 렌덤으로 클레스를 가져온다. 
         return render(request, 'CreDB/index.html', {'DBex' : DBex}) # 렌덤으로 가져온 클레스를 html로 보낸다. 
 ```
+>>model class field값 가져오기.
+```python
+...
+DBex          = DBmodel.objects.order_by('?')[0] # 하나만 선택해놨음. 
+final_comp_ex = final_comp.objects.get(transcriptname=DBex.genename) # DBex 라는 모델 클레스의 genename 필드의 값을 가져와라. 
+...
+```
+>>form class field값 가져오기 
+```python
+class NameForm_plain(forms.Form): # view 안에서 그냥 선언을 함. 
+    transcript_name = forms.CharField(label='transcript name', max_length=50)
+def index(request):
+        DBex          = DBmodel.objects.order_by('?')[0]
+        final_comp_ex = final_comp.objects.get(transcriptname=DBex.genename)
+        if request.method=='POST':
+            form = NameForm_plain(request.POST)
+            if form.is_valid():
+                query = form.cleaned_data['transcript_name'] # 쿼리라는 변수에 폼에서 받은 값을 넣어준다. 클레스의 변수명이 딕셔너리의 키값으로 변신한것에 주목. 모델 클레스와 다르다.
+...
+```
 >>검색버튼 넣기
 ```python
 from django.shortcuts import render
