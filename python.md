@@ -1,3 +1,7 @@
+**regular expression**
+```python
+re.search('AT[0-9]G[0-9]+',text.upper()).group(0)
+```
 **coloring the letters**
 
 http://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html
