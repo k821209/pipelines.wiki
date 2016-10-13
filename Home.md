@@ -13,3 +13,6 @@ http://webberstudy.com/html-css/css-1/font-style/
 html
 
 http://www.html.am/html-codes/textboxes/html-textbox.cfm
+
+Scikit-flow
+http://www.kdnuggets.com/2016/02/scikit-flow-easy-deep-learning-tensorflow-scikit-learn.html
