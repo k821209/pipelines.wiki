@@ -8,6 +8,10 @@ apt-get install nvidia-346
 #reboot 
 sudo add-apt-repository -r ppa:xorg-edgers/ppa
 wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run #https://developer.nvidia.com/cuda-75-downloads-archive
+tar -xvzf cudnn-7.5-linux-x64-v5.1.solitairetheme8 # cudadnn download https://developer.nvidia.com/rdp/cudnn-download
+sudo cp cuda/include/cudnn.h /usr/local/cuda/include
+sudo cp cuda/lib64/libcudnn* /usr/local/cuda/lib64
+sudo chmod a+r /usr/local/cuda/include/cudnn.h /usr/local/cuda/lib64/libcudnn*
 
 
 ```
