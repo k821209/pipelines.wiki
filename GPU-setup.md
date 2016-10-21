@@ -1,7 +1,7 @@
 ```sh
 apt-get install pciutils 
 lspci |grep VGA
-#http://www.yourownlinux.com/2015/04/how-to-install-nvidia-346-59-stable-graphics-drivers-in-linux.html
+service lightdm stop
 add-apt-repository -y ppa:xorg-edgers/ppa
 apt-get update
 apt-get install nvidia-346
