@@ -10,7 +10,7 @@ apt-get install nvidia-346
 #reboot 
 sudo add-apt-repository -r ppa:xorg-edgers/ppa
 
-## for NVIDIA TITAN
+## for NVIDIA TITAN 이거 안하고 바로 cuda install step 에서 깔아주는 드라이버를 사용하는게 더낫다. 
 add-apt-repository ppa:graphics-drivers/ppa
 apt-get update
 apt-get install nvidia-352 nvidia-settings
