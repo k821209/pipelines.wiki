@@ -2,11 +2,20 @@
 apt-get install pciutils 
 lspci |grep VGA
 service lightdm stop
+
+## for NVIDIA Quadro K620
 add-apt-repository -y ppa:xorg-edgers/ppa
 apt-get update
 apt-get install nvidia-346
 #reboot 
 sudo add-apt-repository -r ppa:xorg-edgers/ppa
+
+## for NVIDIA TITAN
+add-apt-repository ppa:graphics-drivers/ppa
+apt-get update
+apt-get install nvidia-352 nvidia-settings
+
+
 wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run #https://developer.nvidia.com/cuda-75-downloads-archive
 tar -xvzf cudnn-7.5-linux-x64-v5.1.solitairetheme8 # cudadnn download https://developer.nvidia.com/rdp/cudnn-download
 sudo cp cuda/include/cudnn.h /usr/local/cuda/include
