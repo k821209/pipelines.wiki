@@ -1,3 +1,28 @@
+**heatmap clustering visualization**
+```python
+genename = 'Cre14.g612633'
+fig = plt.figure(figsize=(8,8))
+ax1 = fig.add_axes([0.09,0.1,0.2,0.6])
+df = df_v11_ix.loc[genename]
+D  = df[df.columns[1:]].values
+Y  = sch.linkage(D, method='ward')
+Z = sch.dendrogram(Y, orientation='left')
+ax1.set_xticks([])
+ax1.set_yticks([])
+ax1.set_axis_off()
+zix = Z['leaves']
+
+ax2 = fig.add_axes([0.53,0.1,0.5,0.6])
+cax = ax2.pcolor(D[zix])
+ax2.set_yticks(np.arange(0.5, len(df.index), 1))
+ax2.set_yticklabels(df['target_id'][zix],ha='right')
+
+ax2.set_xticks(np.arange(0.5, len(df.columns[1:]), 1))
+ax2.set_xticklabels(df.columns[1:],rotation='vertical')
+fig.colorbar(cax, ticks=[0, 10,20,30,40,50,60], orientation='vertical')
+plt.show()
+```
+
 **venndia**
 ```python
 plt.rcParams['figure.figsize'] = (10,10)
