@@ -1,3 +1,14 @@
+**font config**
+```python
+params = {'legend.fontsize': 'small',
+          'figure.figsize': (15, 5),
+         'axes.labelsize': 'small',
+         'axes.titlesize':'small',
+         'xtick.labelsize':'small',
+         'ytick.labelsize':'small'}
+plt.rcParams.update(params)
+```
+
 **heatmap clustering visualization**
 ```python
 genename = 'Cre14.g612633'
