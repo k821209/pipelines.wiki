@@ -1,3 +1,12 @@
+**augustus training**
+
+```sh
+scipio.pl --blat_output=prot.vs.genome.psl Ahal.assembly.scf.fasta selected.fa > scipio.yaml
+cat scipio.yaml | yaml2gff.1.4.pl > scipio.scipiogff
+../scipiogff2gff.pl --in=scipio.scipiogff --out=scipio.gff
+cat scipio.yaml | yaml2log.1.4.pl > scipio.log
+```
+
 **TE 걸르는법**
 
 ```sh
