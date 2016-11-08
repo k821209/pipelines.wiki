@@ -1,3 +1,15 @@
+**mysql**
+
+```sh
+apt-get update
+apt-get install mysql-server-5.6
+service mysql start
+mysql_secure_installation
+mysql_install_db
+apt-get install libmysqlclient-dev
+cpan install DBD::mysql
+```
+
 **vnc**
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04
