@@ -1,5 +1,10 @@
 **augustus training**
 
+http://busco.ezlab.org/ 
+```sh
+./BUSCO_v1.22.py -in Ahal.assembly.scf.fasta -c 5 -o Ahaleri -l embryophyta_odb9 -m genome --long
+```
+
 ```sh
 scipio.pl --blat_output=prot.vs.genome.psl Ahal.assembly.scf.fasta selected.fa > scipio.yaml
 cat scipio.yaml | yaml2gff.1.4.pl > scipio.scipiogff
