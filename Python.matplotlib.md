@@ -1,3 +1,5 @@
+http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
+
 **font config**
 ```python
 params = {'legend.fontsize': 'small',
