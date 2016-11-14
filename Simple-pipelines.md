@@ -1,3 +1,11 @@
+**MUMMER**
+
+```sh
+/program/MUMmer3.23/nucmer --prefix=ken2ute Ahal.assembly.scf.fasta.addhd.fa  Ahal_masked.rm.fa.addhd.fa
+/program/MUMmer3.23/delta-filter -g -i 98 ken2ute.delta > ken2ute.delta.filter
+/program/MUMmer3.23/show-coords -rcl ken2ute.delta.filter > ken2ute.flt.coords
+```
+
 **augustus training**
 
 http://busco.ezlab.org/ 
