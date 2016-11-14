@@ -4,6 +4,17 @@
 /program/MUMmer3.23/nucmer --prefix=ken2ute Ahal.assembly.scf.fasta.addhd.fa  Ahal_masked.rm.fa.addhd.fa
 /program/MUMmer3.23/delta-filter -g -i 98 ken2ute.delta > ken2ute.delta.filter
 /program/MUMmer3.23/show-coords -rcl ken2ute.delta.filter > ken2ute.flt.coords
+# scaffold a 와 scaffold b 간에 alignment
+/program/MUMmer3.23/mummerplot ute2ute.delta.filter -r ute_000430F-pilon -q ute_scaffold-58  --png
+# scaffold a 와 나머지 모두 간의 alignment 
+/program/MUMmer3.23/mummerplot ute2ute.delta.filter -r ute_000430F-pilon   --png
+# scaffold a 와 나머지 모두 간의 alignment 의 coverage plot
+/program/MUMmer3.23/mummerplot ute2ute.delta.filter -r ute_000430F-pilon   --png --coverage
+# scaffold a 와 나머지 모두 간의 alignment, coverage 값을 gradient로 준다. 결과는 dot plot like 
+/program/MUMmer3.23/mummerplot ute2ute.delta.filter -r ute_000430F-pilon   --png  --color
+# scaffold a 와 나머지 모두 간의 alignment, SNP를 빨갛게 표시. 결과는 dot plot like 
+/program/MUMmer3.23/mummerplot ute2ute.delta.filter -r ute_000430F-pilon   --png  --SNP
+
 ```
 
 **augustus training**
