@@ -1,3 +1,5 @@
+http://gatkforums.broadinstitute.org/gatk/discussion/3891/calling-variants-in-rnaseq
+
 **MUMMER**
 
 ```sh
