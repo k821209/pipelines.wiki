@@ -1,3 +1,11 @@
+**putty connection**
+
+- putty keygen 으로 pub key, private key 만든다. 
+- pub key는 구글 클라우드의 meta data의 ssh 란에 업로드. 사용자는 putty로그인 아이디로 해야함. pub key 의 마지막부분이 아이디부분
+- putty에 private key를 장착하고 로그인. 
+
+
+
 
 ```sh
 # https://cloud.google.com/sdk/downloads 
