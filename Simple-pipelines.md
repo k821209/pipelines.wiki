@@ -20,6 +20,21 @@ http://gatkforums.broadinstitute.org/gatk/discussion/3891/calling-variants-in-rn
 ```
 
 **augustus training**
+```sh
+GFF=../my_csv.csv.addgene.gff3.sort.gff3
+GL=../good.list.td # gene list
+REF=../../ref/Ahal.assembly.scf.fasta
+parallel -j 4 "cat ${GFF} | grep {1} > {1}.test.gff" :::: ${GL}
+cat Gene*.test.gff > test.gff
+rm Gene*.test.gff
+/programs/augustus-3.2.2/scripts/gff2gbSmallDNA.pl test.gff ${REF} 1000 test.gb
+/programs/augustus-3.2.2/scripts/randomSplit.pl test.gb 100
+/programs/augustus-3.2.2/scripts/new_species.pl --species=aha_v1
+/programs/augustus-3.2.2/bin/etraining --species=aha_v1 test.gb.train
+/programs/augustus-3.2.2/scripts/optimize_augustus.pl --species=aha_v1 test.gb.train  # takes ~1d
+augustus --species=aha_v1 test.gb.test | tee firsttest.out
+```
+
 
 http://busco.ezlab.org/ 
 ```sh
