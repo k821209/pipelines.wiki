@@ -196,7 +196,9 @@ key  = BAM alignments from sample XYZ
 http://gmod.org/wiki/MAKER_Tutorial
 
 ```sh
-$ maker -CTL
+apt-get install libcr-dev mpich2 mpich2-doc
+maker -CTL
+mpiexec -n 4 /program/maker/bin/maker </dev/null
 ```
 **E-PCR**
 
