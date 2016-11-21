@@ -3,6 +3,10 @@
 - http://pandas.pydata.org/pandas-docs/dev/cookbook.html 
 - https://gist.github.com/why-not/4582705
 
+**merge df**
+```python
+reduce(lambda a,b : pd.merge(a,b,on="target_id",how='outer'),df_list_v55)
+```
 
 **determine type**
 
