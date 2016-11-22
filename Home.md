@@ -1,5 +1,9 @@
 Welcome to the pipelines wiki!
 
+visNetwork
+
+https://cran.r-project.org/web/packages/visNetwork/vignettes/Introduction-to-visNetwork.html
+
 python lecture
 
 http://bagrow.com/ds2/
