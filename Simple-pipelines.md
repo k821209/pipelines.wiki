@@ -1,5 +1,10 @@
 http://gatkforums.broadinstitute.org/gatk/discussion/3891/calling-variants-in-rnaseq
 
+**blast xml parse**
+```python
+#list all element (tags)
+list(root.iter())
+```
 **MUMMER**
 
 ```sh
