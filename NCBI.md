@@ -10,6 +10,7 @@ $ ~/.aspera/connect/bin/ascp  -i /home/k821209/.aspera/connect/etc/asperaweb_id_
 
 
 **sra toolkit**
+https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
 ```sh
 # Use examples:
 $ fastq-dump -X 5 -Z SRR390728
