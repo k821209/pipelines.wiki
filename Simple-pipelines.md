@@ -2,8 +2,27 @@ http://gatkforums.broadinstitute.org/gatk/discussion/3891/calling-variants-in-rn
 
 **blast xml parse**
 ```python
-#list all element (tags)
-list(root.iter())
+
+outxml = 'temp.%s.xml'%selected_sbix
+print('cmd: blastn -query %s -subject %s -outfmt 5 -out %s'%(seqA_name,seqB_name,outxml))
+subprocess.call('blastn -query %s -subject %s -outfmt 5 -out %s'%(seqA_name,seqB_name,outxml),shell=True)
+
+tree = ET.parse(outxml)
+root = tree.getroot()
+dic = {'hitfrom':[],
+       'hitto':[]
+      }
+with open('%s.twoblast.parsed.txt'%selected_sbix,'w') as f:
+    print ('# synteny block id : %s'%selected_sbix,file=f)
+    aligned_pos_ref = {0}
+    aligned_pos_query = {0}
+    for hsps in root.iter('Hsp'):
+        hsp_num      = hsps.find('Hsp_num').text
+        hsp_hit_from = hsps.find('Hsp_hit-from').text
+        hsp_hit_to   = hsps.find('Hsp_hit-to').text
+        hsp_query_from = hsps.find('Hsp_query-from').text
+        hsp_query_to   = hsps.find('Hsp_query-to').text
+        hsp_align_len  = hsps.find('Hsp_align-len').text
 ```
 **MUMMER**
 
