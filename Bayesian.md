@@ -1,8 +1,14 @@
 **bayesian 정리**
->P(M1|D1) = P(D1|M1) * P(M1) / P(D1) 
+```
+P(M1|D1) = P(D1|M1) * P(M1) / P(D1) 
+P(M1) : M1 의 가정이 맞을 확률 
+      ex1 > biased coin (head 가 더 많이 나오는 코인일 것이다.)
+      ex2 > 이 위치가 과녁일 것이다. ( location x,y 가 과녁일 것이다. x,y에 따라서 posterior 분포가 생길 것 )  
+P(D1) : M1의 가정에 따른 데이터 관찰 확률
+      ex1 > 동전의 Head관찰 확률
+      ex2 > x,y에 화살이 맞은 확률
 
->P(M1) : M1 의 가정이 맞을 확률 
-
->ex1 > biased coin (**head** 가 더 많이 나오는 코인일 것이다.)
+P(M1|D1) 은 사후확률로 다음 데이터가 나타나면 Prior를 대체한다. 계속 업데이트
+```
 
 
