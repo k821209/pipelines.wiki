@@ -1,5 +1,9 @@
 Welcome to the pipelines wiki!
 
+bayesian
+
+http://faculty.washington.edu/kenrice/BayesIntroClassEpi515.pdf
+
 visNetwork
 
 https://cran.r-project.org/web/packages/visNetwork/vignettes/Introduction-to-visNetwork.html
