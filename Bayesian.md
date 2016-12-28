@@ -24,5 +24,10 @@ input 데이터
 arabidopsis gene seq 100개
 test set chromosome 1 의 일부
 ```
+
+| Kmer  | Prior | P(E|H)_gene_1~n | P(E|~H)_gene_1~n |
+| :------------ | :-----------: | :-------------------: | ---------:|
+
+
 |kmer| init_P| P(E|H)_gene_1~n| P(E|~H)_gene_1~n|
 
