@@ -26,7 +26,7 @@ test set chromosome 1 의 일부
 ```
 
 
-| Kmer          | Prior         | P(E_H)_gene_1~n       | P(E_~H)_gene_1~n |
+| Kmer          | Prior         | P(E\|H)_gene_1~n       | P(E\|~H)_gene_1~n |
 | :------------ | :-----------: | :-------------------: | ----------------:|
 | 1             | 2             | 3                     | 4                |
 
