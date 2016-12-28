@@ -1,3 +1,24 @@
+**kmer gen**
+```python
+def convert(n, base):
+    T = "0123456789ABCDEF"
+    q, r = divmod(n, base)
+    if q == 0:
+        return T[r]
+    else:
+        return convert(q, base) + T[r]
+def kmer_gen(kmer_length):
+    bases = {'0':'A','1':'T','2':'G','3':'C'}
+    destination = int('3'*kmer_length,4)
+    seq_list = []
+    for i in range(destination+1):
+        nseq = convert(i,4).zfill(kmer_length)
+        seq = ''.join([bases[x] for x in nseq])
+        seq_list.append(seq)
+    return seq_list
+```
+
+
 http://gatkforums.broadinstitute.org/gatk/discussion/3891/calling-variants-in-rnaseq
 
 **blast xml parse**
