@@ -1,3 +1,8 @@
+**random**
+```python
+# 0~1사이에 한개뽑음 숫자 바꾸면 여러개 뽑음 리스트 리턴
+np.random.random_sample(1) 
+```
 **np.zeros**
 
 np.zeros((5,), dtype=np.int)
