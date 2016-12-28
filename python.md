@@ -1,3 +1,15 @@
+**진법변환**
+
+```python
+def convert(n, base):
+    T = "0123456789ABCDEF"
+    q, r = divmod(n, base)
+    if q == 0:
+        return T[r]
+    else:
+        return convert(q, base) + T[r]
+```
+
 **regular expression**
 ```python
 re.search('AT[0-9]G[0-9]+',text.upper()).group(0)
