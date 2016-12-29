@@ -48,3 +48,12 @@ P(E|H) = 이미 알고 있는 TF의 산물 비율. (답안지)  # 이것을 보�
 P(H)   = TF가 맞을 가능성. 
 ```
 
+
+**Markov model **
+
+P(E|H) 가 markov process 그림으로 정의됨. 
+
+ >-Rainy <-> Sunny-< 
+
+각 edge에 해당하는 prob가 선행지식으로 제공. 
+
