@@ -5,6 +5,32 @@ http://blog.synapsoft.co.kr/103
 - 선행지식이 있는 A계를 바탕으로 어떤 계에서 생산된 데이터를 입력하여 A계에서 나왔는지에 대해 확률을 만들어나간다. 
 - E는 가설과 가설이 아닌 계에서 나온 데이터를 모두 포함해야한다. (특정 gene family를 모델하고 엉뚱한 유전자만E로 넣으면 모순) 
 
+```
+H : AP2 gene family이다.
+D : "ATGGCC" kmer 가 있다. 
+
+P(H|D) = P(D|H)P(H)/P(D)
+
+P(D|H) = AP2 gene family 에서 "ATGGCC" kmer 의 빈도
+P(H)   = prior 
+P(D)   = 모든 유전자에서의 "ATGGCC"의 빈도
+
+이것을 AP2 gene family 에서 관찰 가능한 모든 kmer에 대해서 한다.
+각 kmer당 P(D|H) 와 P(E) 가 생긴다. 
+테이블이 완성되면 
+
+DELLA 유전자중 하나를 골라서 출현하는 kmer중 훈련된 kmer 가 존재 하는지를 확인하고
+P(H|D) 를 계산하고 P(H)로 업데이트한다. 
+관찰에 의해서 kmer가 존재하는 것이 확인이 되엇으므로 P(H|D) = P(H) 로 이동하는것. 
+이때 중요한것은 업데이트된 P(H) 가 너무 커서 (0.9) 다음 kmer 의 경우와 너무 동떨어질 경우가 있다. 
+예를들면 P(D|H)= 0.1 P(D)=0.01 이때 P(H) 가 0.9가 되면 P(H|D) 가 1이 넘어가버린다. 
+1보다큰 P(D|H)/P(D) 값에 의해서 prior값이 더높은 posterior값으로 업데이트 되게 되는데 이런 급격한 증식은 1보다 작은 P(D|H)/P(D) 값이 충분히 반영이 안된 상태로 1보다 큰값부터 계산이 되어서이다. 따라서 P(D|H)/P(D) 값을 오름 차순으로 정렬한다음 해당하는 kmer 부터 계산을 하면 안정적인 update를 할 수 있다. 
+http://seven.15:9999/notebooks/ref/analysis/bayesian/bayesian.ipynb
+
+ 
+```
+
+
 ```coffee
 P(H1|E1) = P(E1|H1) * P(H1) / P(E1) 
 P(H1) : H1 의 가정이 맞을 확률 
