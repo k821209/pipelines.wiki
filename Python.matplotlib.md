@@ -13,6 +13,7 @@ plt.rcParams.update(params)
 
 **heatmap clustering visualization**
 ```python
+import scipy.cluster.hierarchy as sch
 genename = 'Cre14.g612633'
 fig = plt.figure(figsize=(8,8))
 ax1 = fig.add_axes([0.09,0.1,0.2,0.6])
