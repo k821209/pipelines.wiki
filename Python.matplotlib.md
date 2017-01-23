@@ -27,6 +27,7 @@ zix = Z['leaves']
 
 ax2 = fig.add_axes([0.53,0.1,0.5,0.6])
 cax = ax2.pcolor(D[zix])
+ax2.axis('tight') # remove blank column
 ax2.set_yticks(np.arange(0.5, len(df.index), 1))
 ax2.set_yticklabels(df['target_id'][zix],ha='right')
 
