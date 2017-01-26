@@ -1,5 +1,9 @@
 Welcome to the pipelines wiki!
 
+ML
+
+https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/
+
 bayesian
 
 http://faculty.washington.edu/kenrice/BayesIntroClassEpi515.pdf
