@@ -1,5 +1,7 @@
 Welcome to the pipelines wiki!
 
+https://github.com/jakevdp/PythonDataScienceHandbook
+
 ML
 
 https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/
