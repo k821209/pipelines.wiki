@@ -26,12 +26,17 @@ labels=nx.draw_networkx_labels(G,pos)
 G_lasso = nx.Graph()
 nodes = list(df_gene2coef['transcript']) + [sg]
 G_lasso.add_nodes_from(nodes)
-edges = [[sg,x,{'weight':y,'name':z}] for x,y,z in df_gene2coef[['transcript','coefficient','name']].values ]
+edges = [[sg,x,{'weight':y}] for x,y in df_gene2coef[['transcript','coefficient']].values ]
 G_lasso.add_edges_from(edges)
 edgewidth = [ d['weight'] for (u,v,d) in G_lasso.edges(data=True)]
-pos = graphviz_layout(G_lasso, prog="twopi")
-plt.figure(1, figsize=(20, 20))
+#$pos = graphviz_layout(G_lasso, prog="twopi")
+pos = nx.spring_layout(G_lasso,weight='weight')
+plt.figure(1, figsize=(30, 20))
 #nx.draw(G_lasso,pos=pos)
-nx.draw_networkx_nodes(G_lasso, pos)
-nx.draw_networkx_edges(G_lasso, pos, width=edgewidth,edge_color=edgewidth)
+nx.draw_networkx_nodes(G_lasso,pos=pos)
+cbar = nx.draw_networkx_edges(G_lasso,pos=pos, edge_color=edgewidth)
+labels = dict(zip(df_gene2coef['transcript'],df_gene2coef['name']))
+labels[sg] = sgn
+labels=nx.draw_networkx_labels(G_lasso,pos,labels)
+plt.colorbar(cbar)
 ```
