@@ -35,3 +35,6 @@ http://www.kdnuggets.com/2016/02/scikit-flow-easy-deep-learning-tensorflow-sciki
 network visualization
 
 https://gephi.org/
+
+high level DNN
+https://keras.io/
