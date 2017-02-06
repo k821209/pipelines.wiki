@@ -19,6 +19,7 @@ plt.figure(1, figsize=(10, 10))
 nx.draw(G,pos,node_color=colors,node_size=sizes,cmap=plt.cm.bwr)
 # http://matplotlib.org/examples/color/colormaps_reference.html
 #  prog=[‘neato’|’dot’|’twopi’|’circo’|’fdp’|’nop’]
+labels=nx.draw_networkx_labels(G,pos)
 ```
 
 ```python
