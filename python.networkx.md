@@ -20,3 +20,17 @@ nx.draw(G,pos,node_color=colors,node_size=sizes,cmap=plt.cm.bwr)
 # http://matplotlib.org/examples/color/colormaps_reference.html
 #  prog=[‘neato’|’dot’|’twopi’|’circo’|’fdp’|’nop’]
 ```
+
+```python
+G_lasso = nx.Graph()
+nodes = list(df_gene2coef['transcript']) + [sg]
+G_lasso.add_nodes_from(nodes)
+edges = [[sg,x,{'weight':y,'name':z}] for x,y,z in df_gene2coef[['transcript','coefficient','name']].values ]
+G_lasso.add_edges_from(edges)
+edgewidth = [ d['weight'] for (u,v,d) in G_lasso.edges(data=True)]
+pos = graphviz_layout(G_lasso, prog="twopi")
+plt.figure(1, figsize=(20, 20))
+#nx.draw(G_lasso,pos=pos)
+nx.draw_networkx_nodes(G_lasso, pos)
+nx.draw_networkx_edges(G_lasso, pos, width=edgewidth,edge_color=edgewidth)
+```
