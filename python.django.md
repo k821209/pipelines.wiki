@@ -1,3 +1,5 @@
+https://beomi.github.io/python/2017/02/08/Setup-SocialAuth-for-Django.html
+
 **Build DB**
 ```sh
 django-admin startproject mysite .
