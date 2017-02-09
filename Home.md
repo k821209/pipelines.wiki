@@ -1,5 +1,7 @@
 Welcome to the pipelines wiki!
 
+http://www.cbs.dtu.dk/index.shtml
+
 https://github.com/jakevdp/PythonDataScienceHandbook
 
 ML
