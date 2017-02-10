@@ -6,6 +6,8 @@ https://github.com/jakevdp/PythonDataScienceHandbook
 
 ML
 
+https://www.youtube.com/watch?v=wuo4JdG3SvU
+
 https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/
 
 bayesian
