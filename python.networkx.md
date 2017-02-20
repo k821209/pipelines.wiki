@@ -40,3 +40,31 @@ labels[sg] = sgn
 labels=nx.draw_networkx_labels(G_lasso,pos,labels)
 plt.colorbar(cbar)
 ```
+
+```python
+def get_onestep(target_node):
+    #target_node = 'AT2G38610'
+    presubnodes = set([y for x,y in G_ai1.edges(target_node)]) #+ [target_node]
+    for gene in presubnodes:
+        #if gene == 'AT3G47620':
+        #    print (target_node)
+        df_scores_ix.loc[gene,'OneStep'] += 1
+    subnodes = list(set(presubnodes))
+    return subnodes
+```
+
+```python
+def get_twostep(target_node):
+    #target_node = 'AT2G38610'
+    
+    presubnodes = set([y for x,y in G_ai1.edges(target_node)]) #+ [target_node]
+    for gene in presubnodes:
+        if gene == 'AT3G27960':
+            print (target_node)
+        try:
+            df_scores_ix.loc[gene,'TwoStep'] += 1
+        except KeyError:
+            pass
+    subnodes = list(set(presubnodes))
+    return subnodes
+```
