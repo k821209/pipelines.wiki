@@ -68,3 +68,16 @@ def get_twostep(target_node):
     subnodes = list(set(presubnodes))
     return subnodes
 ```
+
+```python
+# 미리 정해둔 size에 따라서 node크기를 결정한다.
+sizes  = np.array([subgraph.degree()[x] for x in subgraph])*20
+nx.draw_networkx_nodes(subgraph,pos,node_size=sizes)
+# 미리 정해둔 weight에 따라서 edge 색을 결정한다.
+edges = subgraph.edges()
+weight = [subgraph[u][v]['weight'] for u,v in edges]
+nx.draw_networkx_edges(subgraph,pos,edge_color=weight,width=np.array(weight)+1,edge_cmap=plt.cm.Accent,alpha=0.5)#node_color=colors,node_size=sizes,cmap=plt.cm.bwr)
+# 선택한 edge만 그린다. (선택한 엣지만 덧칠하는게 편함) 
+selected_edges = [(u,v)  for u,v in edges if subgraph[u][v]['weight']>0.1]
+nx.draw_networkx_edges(subgraph,pos,edgelist=selected_edges,edge_color='green',width=1)
+```
