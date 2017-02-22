@@ -55,17 +55,12 @@ def get_onestep(target_node):
 
 ```python
 def get_twostep(target_node):
-    #target_node = 'AT2G38610'
-    
-    presubnodes = set([y for x,y in G_ai1.edges(target_node)]) #+ [target_node]
+    presubnodes = set([y for x,y in G.edges(target_node)]) #+ [target_node]
+    twosteps = []
     for gene in presubnodes:
-        if gene == 'AT3G27960':
-            print (target_node)
-        try:
-            df_scores_ix.loc[gene,'TwoStep'] += 1
-        except KeyError:
-            pass
-    subnodes = list(set(presubnodes))
+        outs = list(set([y for x,y in G.edges(gene)]))
+        twosteps+= outs
+    subnodes = list(set(list(set(presubnodes)) + twosteps)) + [target_node]
     return subnodes
 ```
 
