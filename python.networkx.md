@@ -76,3 +76,11 @@ nx.draw_networkx_edges(subgraph,pos,edge_color=weight,width=np.array(weight)+1,e
 selected_edges = [(u,v)  for u,v in edges if subgraph[u][v]['weight']>0.1]
 nx.draw_networkx_edges(subgraph,pos,edgelist=selected_edges,edge_color='green',width=1)
 ```
+
+```python
+# random graph 만들기, node number, edge number 주어짐. 
+from networkx.generators.random_graphs import gnm_random_graph
+random_degrees = []
+for i in tqdm(range(100)):
+    tempG = gnm_random_graph(len(nodes),len(edges))
+    random_degrees.append(np.mean(tempG.degree().values()))
