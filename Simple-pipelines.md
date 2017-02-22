@@ -1,3 +1,9 @@
+**그림으로 동영상 만들기**
+
+```sh
+mencoder mf://*.png -mf w=800:h=600 -ovc x264 -of avi
+```
+
 **kmer gen**
 ```python
 def convert(n, base):
