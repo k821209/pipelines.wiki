@@ -1,4 +1,4 @@
-**window10 bash**
+**window10 bash jupyter**
 
 ```sh
 sudo apt-get install gcc gfortran git lsb
