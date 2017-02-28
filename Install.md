@@ -1,3 +1,12 @@
+**window10 bash**
+
+```sh
+sudo apt-get install gcc gfortran git lsb
+wget https://repo.continuum.io/archive/Anaconda2-4.3.0-Linux-x86_64.sh
+bash Anaconda2-4.3.0-Linux-x86_64.sh
+```
+
+
 **mysql**
 
 ```sh
