@@ -1,6 +1,18 @@
+**win10 bash error**
+```sh
+OMP: Error #100: Fatal system error detected.
+OMP: System error #22: Invalid argument
+forrtl: error (76): Abort trap signal
+```
+```sh
+#solution
+export KMP_AFFINITY=disabled
+```
+
 **window10 bash jupyter**
 
 ```sh
+#잘안됨.  
 sudo apt-get install gcc gfortran git lsb
 wget https://repo.continuum.io/archive/Anaconda2-4.3.0-Linux-x86_64.sh
 bash Anaconda2-4.3.0-Linux-x86_64.sh
