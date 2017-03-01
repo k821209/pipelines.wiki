@@ -6,6 +6,8 @@ https://github.com/jakevdp/PythonDataScienceHandbook
 
 ML
 
+http://iamtrask.github.io/2015/07/12/basic-python-network/
+
 https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/
 
 https://www.youtube.com/watch?v=wuo4JdG3SvU
