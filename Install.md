@@ -12,11 +12,21 @@ export KMP_AFFINITY=disabled
 **window10 bash jupyter**
 
 ```sh
-#잘안됨.  
-sudo apt-get install gcc gfortran git lsb
-wget https://repo.continuum.io/archive/Anaconda2-4.3.0-Linux-x86_64.sh
-bash Anaconda2-4.3.0-Linux-x86_64.sh
-pip3 install -vU setuptools
+cmd
+> lxrun /uninstall /full
+> lxrun /install 
+다되면 
+> bash 
+$ sudo bash
+# add-apt-repository ppa:aseering/wsl
+# apt-get update
+# apt-get install libzmq3 libzmq3-dev
+# export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
+# apt-get install python-pip python-dev
+# pip install --no-use-wheel -v pyzmq
+# pip install -vU setuptools
+# pip install jupyter
+# jupyter notebook --no-browser
 ```
 
 
