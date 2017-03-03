@@ -4,6 +4,10 @@ http://www.cbs.dtu.dk/index.shtml
 
 https://github.com/jakevdp/PythonDataScienceHandbook
 
+HTML 
+
+http://blog.fperez.org/2012/09/blogging-with-ipython-notebook.html
+
 ML
 
 http://iamtrask.github.io/2015/07/12/basic-python-network/
