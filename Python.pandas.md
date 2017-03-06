@@ -2,6 +2,7 @@
 - http://www.gregreda.com/2013/10/26/working-with-pandas-dataframes/
 - http://pandas.pydata.org/pandas-docs/dev/cookbook.html 
 - https://gist.github.com/why-not/4582705
+- https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf
 
 **merge df**
 ```python
