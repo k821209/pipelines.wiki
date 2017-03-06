@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=wuo4JdG3SvU
 
 https://devblogs.nvidia.com/parallelforall/deep-learning-nutshell-core-concepts/
 
+https://github.com/GunhoChoi/GAN_simple/blob/master/LSGAN/LSGAN_TF.ipynb
+
 bayesian
 
 http://faculty.washington.edu/kenrice/BayesIntroClassEpi515.pdf
