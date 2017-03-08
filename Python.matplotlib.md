@@ -1,5 +1,15 @@
 http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
 
+**plot with percent**
+
+```python
+rects = ax[0].bar(x,y,width=0.5)
+for rect in rects:
+    height = rect.get_height()
+    ax[0].text(rect.get_x() + rect.get_width()/2., 0.99*height,
+            '%d' % int(height*100/sum(y)) + "%", ha='center', va='bottom')
+```
+
 **font config**
 ```python
 params = {'legend.fontsize': 'small',
