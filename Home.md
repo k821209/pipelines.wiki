@@ -10,6 +10,8 @@ http://blog.fperez.org/2012/09/blogging-with-ipython-notebook.html
 
 ML
 
+https://elitedatascience.com/keras-tutorial-deep-learning-in-python
+
 http://iamtrask.github.io/2015/07/12/basic-python-network/
 
 https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/
