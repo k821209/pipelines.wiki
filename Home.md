@@ -10,6 +10,8 @@ http://blog.fperez.org/2012/09/blogging-with-ipython-notebook.html
 
 ML
 
+http://nbviewer.jupyter.org/github/metamath1/ml-simple-works/blob/master/GAN/GANs.ipynb
+
 https://github.com/sbrugman/deep-learning-papers
 
 https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/object_localization_and_detection.html
