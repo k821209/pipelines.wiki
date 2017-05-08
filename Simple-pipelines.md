@@ -1,3 +1,21 @@
+**annotation cloud**
+
+```python
+from wordcloud import WordCloud
+text = ' '.join(x.split('=')[0][:-2] for x in df_annot['annotation'].values)
+
+# Generate a word cloud image
+wordcloud = WordCloud(width=1600,height=1000,stopwords=["protein","homolog","kDa","related","Probable"]).generate(text)
+
+# Display the generated image:
+# the matplotlib way:
+import matplotlib.pyplot as plt
+plt.figure(figsize=(20,20))
+plt.imshow(wordcloud)
+plt.axis("off")
+plt.show()
+```
+
 **그림으로 동영상 만들기**
 
 ```sh
