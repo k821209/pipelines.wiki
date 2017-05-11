@@ -1,3 +1,7 @@
+**GPU**
+
+https://cloud.google.com/compute/docs/gpus/add-gpus#host-maintenance
+
 **putty connection**
 
 - putty keygen 으로 pub key, private key 만든다. 
