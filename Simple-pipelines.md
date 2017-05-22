@@ -1,5 +1,6 @@
 **GO enrichment**
 ```python
+import goenrich
 O = goenrich.obo.ontology('../../go_db/go-basic.obo')
 annot = goenrich.read.sgd('../../go_db/gene_association.tair.gz')
 annot_ix = annot.set_index('db_object_name')
@@ -9,6 +10,13 @@ values = {k: set(v) for k,v in annot.groupby('go_id')['db_object_name']}
 background_attribute = 'annot_sub'
 goenrich.enrich.propagate(O, values, background_attribute)
 annot_ix = annot.set_index('db_object_name')
+def get_GO_from_genelist(gl,f='test'): # gene list
+    df = goenrich.enrich.analyze(O, gl, background_attribute, gvfile='temp.dot')
+    subprocess.check_call(['dot', '-Tpng', 'temp.dot', '-o', '%s.png'%f])
+    #m = (df['namespace'] == 'biological_process') & (df['rejected'] == 1 )
+    #m = (df['namespace'] == 'biological_process') & (df['p'] < 0.01 )
+    m = (df['p'] < 0.01 )
+    return df[m]
 ```
 
 **annotation cloud**
