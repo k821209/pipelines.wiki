@@ -1,3 +1,16 @@
+**GO enrichment**
+```python
+O = goenrich.obo.ontology('../../go_db/go-basic.obo')
+annot = goenrich.read.sgd('../../go_db/gene_association.tair.gz')
+annot_ix = annot.set_index('db_object_name')
+#annot_sub = annot_ix.loc[gnx.node]
+values = {k: set(v) for k,v in annot.groupby('go_id')['db_object_name']}
+# reference group was restricted to nodes in AI1 
+background_attribute = 'annot_sub'
+goenrich.enrich.propagate(O, values, background_attribute)
+annot_ix = annot.set_index('db_object_name')
+```
+
 **annotation cloud**
 
 ```python
