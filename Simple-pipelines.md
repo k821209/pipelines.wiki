@@ -4,7 +4,6 @@ import goenrich
 O = goenrich.obo.ontology('../../go_db/go-basic.obo')
 annot = goenrich.read.sgd('../../go_db/gene_association.tair.gz')
 annot_ix = annot.set_index('db_object_name')
-#annot_sub = annot_ix.loc[gnx.node]
 # db_object_name 으로 해야, 인풋값을 일반적인 유전자 아이디로 할 수 있다. db_object_symbol로 하면 정신없는 유전자이름이랑, 유전자아이디랑 섞여서 결과에 문제가 생김. 
 values = {k: set(v) for k,v in annot.groupby('go_id')['db_object_name']}
 # reference group was restricted to nodes in AI1 
