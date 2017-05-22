@@ -10,6 +10,7 @@ values = {k: set(v) for k,v in annot.groupby('go_id')['db_object_name']}
 background_attribute = 'annot_sub'
 goenrich.enrich.propagate(O, values, background_attribute)
 annot_ix = annot.set_index('db_object_name')
+
 def get_GO_from_genelist(gl,f='test'): # gene list
     df = goenrich.enrich.analyze(O, gl, background_attribute, gvfile='temp.dot')
     subprocess.check_call(['dot', '-Tpng', 'temp.dot', '-o', '%s.png'%f])
