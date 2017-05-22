@@ -38,6 +38,8 @@ https://cran.r-project.org/web/packages/visNetwork/vignettes/Introduction-to-vis
 
 python lecture
 
+http://christopherroach.com/articles/statistics-for-hackers/ # basic statistics
+
 http://bagrow.com/ds2/
 
 https://datascienceschool.net/view-notebook/661128713b654edc928ecb455a826b1d/
