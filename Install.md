@@ -3,6 +3,7 @@
 ```sh
 apt-get install libcr-dev mpich2 mpich2-doc
 apt-get install libopenmpi-dev
+apt-get install openmpi-bin
 ```
 
 **win10 bash error**
