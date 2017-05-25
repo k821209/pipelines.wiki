@@ -1,3 +1,10 @@
+**ABYSS**
+
+```sh
+apt-get install libcr-dev mpich2 mpich2-doc
+apt-get install libopenmpi-dev
+```
+
 **win10 bash error**
 ```sh
 OMP: Error #100: Fatal system error detected.
