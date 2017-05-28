@@ -10,6 +10,8 @@ http://blog.fperez.org/2012/09/blogging-with-ipython-notebook.html
 
 ML
 
+http://distill.pub/2016/deconv-checkerboard/ # conv AE
+
 http://kvfrans.com/variational-autoencoders-explained/ # VAE
 
 http://nbviewer.jupyter.org/github/metamath1/ml-simple-works/blob/master/GAN/GANs.ipynb
