@@ -1,4 +1,5 @@
 **GO enrichment**
+- 인풋에는 없는 유전자가 카운팅 되는 문제가 있다. 어디서 껴드는지 알수가 없음; 
 ```python
 import goenrich
 O = goenrich.obo.ontology('../../go_db/go-basic.obo')
