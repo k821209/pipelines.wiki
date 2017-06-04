@@ -2,6 +2,31 @@
 ```python
 import goenrich
 O = goenrich.obo.ontology('../../go_db/go-basic.obo')
+gene2go = goenrich.read.gene2go('../../go_db/gene2go',tax_id=3702)
+values = {k: set(v) for k,v in gene2go.groupby('GO_ID')['GeneID']}
+background_attribute = 'gene2go'
+goenrich.enrich.propagate(O, values, background_attribute)
+annot = pd.read_csv('../../go_db/Arabidopsis_thaliana.gene_info',sep='\t')
+ATID = annot['LocusTag']
+GENEID = annot['GeneID']
+dicAT2GD = dict(zip(ATID,GENEID))
+
+def get_GO_from_genelist(gl,f='test'): # gene list
+    df = goenrich.enrich.analyze(O, gl, background_attribute, gvfile='temp.dot')
+    subprocess.check_call(['dot', '-Tpng', 'temp.dot', '-o', '%s.png'%f])
+    m = (df['namespace'] == 'biological_process') & (df['rejected'] == 1 )
+    #m = (df['namespace'] == 'biological_process') & (df['p'] < 0.01 )
+    #m = (df['p'] < 0.01 )
+    return df[m]
+
+gl_GD = [dicAT2GD[x] for x in gl] # gl is list of arabidopsis gene name 
+
+df_out = get_GO_from_genelist(gl_GD,f='test')
+```
+
+```python
+import goenrich
+O = goenrich.obo.ontology('../../go_db/go-basic.obo')
 annot = goenrich.read.sgd('../../go_db/gene_association.tair.gz')
 annot_ix = annot.set_index('db_object_name')
 # db_object_name 으로 해야, 인풋값을 일반적인 유전자 아이디로 할 수 있다. db_object_symbol로 하면 정신없는 유전자이름이랑, 유전자아이디랑 섞여서 결과에 문제가 생김. 
