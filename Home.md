@@ -10,6 +10,8 @@ http://blog.fperez.org/2012/09/blogging-with-ipython-notebook.html
 
 ML
 
+http://norman3.github.io/prml/
+
 https://tkipf.github.io/graph-convolutional-networks/
 
 https://kaonashi-tyc.github.io/2017/04/06/zi2zi.html
