@@ -1,5 +1,7 @@
 Welcome to the pipelines wiki!
 
+https://github.com/gokceneraslan/awesome-deepbio
+
 http://www.barcodinglife.com/
 
 http://www.cbs.dtu.dk/index.shtml
