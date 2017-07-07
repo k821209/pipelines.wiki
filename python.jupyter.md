@@ -1,3 +1,11 @@
+**현재 python 버전으로 jupyter kernel 사용하려면**
+
+https://stackoverflow.com/questions/39007571/running-jupyter-with-multiple-python-and-ipython-paths
+
+```sh
+python -m ipykernel install
+``` 
+
 **Install and run**
 
 ```sh
