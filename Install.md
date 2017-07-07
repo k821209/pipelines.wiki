@@ -1,3 +1,16 @@
+**OpenCV**
+
+```sh
+apt-get update 
+apt-get install build-essential checkinstall cmake git pkg-config yasm libtiff4-dev libjpeg-dev libjasper-dev libavcodec-dev libavformat-dev libswscale-dev libdc1394-22-dev libxine-dev libgstreamer0.10-dev libgstreamer-plugins-base0.10-dev  libv4l-dev python-dev python-numpy libtbb-dev libgtk2.0-dev libfaac-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev libvorbis-dev libxvidcore-dev x264 v4l-utils libopenexr-dev python-tk  libeigen3-dev libx264-dev
+apt-add-repository ppa:mc3man/trusty-media
+apt-get update
+apt-get install ffmpeg gstreamer0.10-ffmpeg
+conda install -c menpo opencv3=3.1.0
+pip install opencv-python
+```
+
+
 **ABYSS**
 
 ```sh
