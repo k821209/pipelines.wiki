@@ -1,3 +1,9 @@
+**community detection**
+
+http://perso.crans.org/aynaud/communities/
+
+
+
 pip install pydot2
 
 ```python
