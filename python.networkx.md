@@ -2,10 +2,12 @@
 
 http://perso.crans.org/aynaud/communities/
 
-
-
+**installs**
+```sh
+apt-get install python-dev graphviz libgraphviz-dev pkg-config
+pip install pygraphviz
 pip install pydot2
-
+```
 ```python
 %matplotlib inline
 import networkx as nx
