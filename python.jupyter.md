@@ -1,3 +1,11 @@
+**python3 kernel 깔기**
+
+```sh
+pip3 install --upgrade setuptools pip # 위젯 에런지 먼지 나면.
+pip3 install jupyter
+ipython3 kernelspec install-self
+```
+
 **현재 python 버전으로 jupyter kernel 사용하려면**
 
 https://stackoverflow.com/questions/39007571/running-jupyter-with-multiple-python-and-ipython-paths
