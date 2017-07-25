@@ -8,6 +8,13 @@ apt-get install python-dev graphviz libgraphviz-dev pkg-config
 pip install pygraphviz
 pip install pydot2
 ```
+**Graphviz layout이 안될때는**
+이렇게 해보면 된다. 왜인지는 모르겠다. ; 
+```python
+pos = nx.nx_pydot.graphviz_layout(G,prog='neato')
+```
+
+
 ```python
 %matplotlib inline
 import networkx as nx
