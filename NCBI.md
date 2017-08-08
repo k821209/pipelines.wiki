@@ -1,5 +1,7 @@
 **Aspera download**
 
+wget http://download.asperasoft.com/download/sw/connect/3.7.2/aspera-connect-3.7.2.141527-linux-64.sh
+
 만약에 SRR304976.sra를 받고 싶다면 절대주소는 다음과 같다.
 
 /sra/sra-instant/reads/ByRun/sra/SRR/**SRR304**/**SRR304976**/**SRR304976.sra** 
