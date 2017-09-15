@@ -68,6 +68,8 @@ $ apt-get install libfreetype6-dev
 # apt-get install -y libgd2-xpm-dev zlibc zlib1g zlib1g-dev libncurses5-dev libpng-dev libssl-dev vim
 # apt-get install python-numpy python-scipy python-matplotlib ipython ipython-notebook python-pandas python-sympy python-nose 
 ```
-# google chrome in linux
+## google chrome in linux
 http://webnautes.tistory.com/1079
+## ubuntu firewall disable 
 
+sudo ufw disable
