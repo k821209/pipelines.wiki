@@ -73,3 +73,6 @@ http://webnautes.tistory.com/1079
 ## ubuntu firewall disable 
 
 sudo ufw disable
+
+## java 8 install 
+https://zetawiki.com/wiki/%EC%9A%B0%EB%B6%84%ED%88%AC_Java_8_%EC%84%A4%EC%B9%98
