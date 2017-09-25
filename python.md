@@ -16,10 +16,7 @@ def convert(n, base):
     else:
         return convert(q, base) + T[r]
 # n 진수 -> 10진수
-int( 12345, 7 ) -> 7진수를 10진수로 변환
-
-출처: http://doriri.tistory.com/30 [My Programming]
-
+int( '12345', 7 )
 ```
 
 **regular expression**
