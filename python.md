@@ -7,6 +7,7 @@
 **진법변환**
 
 ```python
+# 10진수 -> n 진수
 def convert(n, base):
     T = "0123456789ABCDEF"
     q, r = divmod(n, base)
@@ -14,6 +15,11 @@ def convert(n, base):
         return T[r]
     else:
         return convert(q, base) + T[r]
+# n 진수 -> 10진수
+int( 12345, 7 ) -> 7진수를 10진수로 변환
+
+출처: http://doriri.tistory.com/30 [My Programming]
+
 ```
 
 **regular expression**
