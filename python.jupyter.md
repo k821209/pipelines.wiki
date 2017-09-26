@@ -1,3 +1,8 @@
+## jupyter 에 LD_LIB_PATH 안먹을때 
+
+https://github.com/jupyter/notebook/issues/1290
+
+
 **python3 kernel 깔기**
 
 ```sh
