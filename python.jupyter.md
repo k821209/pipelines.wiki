@@ -1,3 +1,7 @@
+## password 설정방법
+
+http://goodtogreate.tistory.com/entry/IPython-Notebook-%EC%84%A4%EC%B9%98%EB%B0%A9%EB%B2%95
+
 ## jupyter 에 LD_LIB_PATH 안먹을때 
 
 https://github.com/jupyter/notebook/issues/1290
