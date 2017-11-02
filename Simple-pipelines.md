@@ -1,3 +1,24 @@
+**Heatmap clustering python**
+
+```python
+from scipy.cluster.hierarchy import dendrogram, ward
+X = X_pca
+fig = plt.figure(figsize=(5,10))
+axdendro = fig.add_axes([0.09,0.1,0.2,0.8])
+linkage_array = ward(X)
+axdendro.axis('off')
+Z = dendrogram(linkage_array,orientation='left')
+axmatrix = fig.add_axes([0.3,0.1,0.6,0.8])
+Zix = Z['leaves']
+axmatrix.matshow(X[Zix],aspect='auto', origin='lower')
+axmatrix.axis('off')
+axans = fig.add_axes([0.92,0.1,0.1,0.8])
+im = axans.matshow(y.T[Zix],aspect='auto', origin='lower')
+axans.axis('off')
+axcolor = fig.add_axes([1.02,0.1,0.02,0.8])
+plt.colorbar(im, cax=axcolor)
+```
+
 **GO enrichment**
 - 인풋에는 없는 유전자가 카운팅 되는 문제가 있다. 어디서 껴드는지 알수가 없음; 
 ```python
