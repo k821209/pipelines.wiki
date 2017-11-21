@@ -2,6 +2,8 @@ Welcome to the pipelines wiki!
 
 **NLTK**
 
+http://khanrc.tistory.com/entry/Bag-of-Words-Meet-Bags-of-Popcorn-2-Part-2?category=561977
+
 https://www.lucypark.kr/courses/2015-dm/text-mining.html
 
 
