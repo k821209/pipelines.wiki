@@ -1,5 +1,10 @@
 Welcome to the pipelines wiki!
 
+**Gebot**
+
+http://throughkim.kr/2016/07/11/kakao-haksik/
+
+
 **NLTK**
 
 http://khanrc.tistory.com/entry/Bag-of-Words-Meet-Bags-of-Popcorn-2-Part-2?category=561977
