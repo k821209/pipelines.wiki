@@ -2,7 +2,6 @@
 
 https://github.com/tpruvot/ccminer
 
-```coffee
 First, install Cuda toolkit and nVidia Driver, and type `nvidia-smi` to check if your card is detected.
 
 Install dependencies
@@ -18,5 +17,4 @@ Then use the helper ./build.sh in ccminer source folder, edit configure.sh and t
 ```
 ./build.sh
 ./ccminer --version
-```
 ```
