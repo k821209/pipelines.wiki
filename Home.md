@@ -4,6 +4,8 @@ Welcome to the pipelines wiki!
 
 https://github.com/adventuresinML/adventures-in-ml-code
 
+https://github.com/cesc-park/CRCN/blob/master/keras/examples/skipgram_word_embeddings.py ## keras word2vector
+
 **Gebot**
 
 http://throughkim.kr/2016/07/11/kakao-haksik/
