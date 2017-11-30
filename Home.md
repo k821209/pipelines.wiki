@@ -6,6 +6,8 @@ https://github.com/adventuresinML/adventures-in-ml-code
 
 https://github.com/cesc-park/CRCN/blob/master/keras/examples/skipgram_word_embeddings.py ## keras word2vector
 
+https://github.com/PacktPublishing/Deep-Learning-with-Keras/blob/master/Chapter05/word2vec_skipgram.py ## 모델이 좀 이상한데 트리플렛 만드는 방법이 독특함 참고. 
+
 **Gebot**
 
 http://throughkim.kr/2016/07/11/kakao-haksik/
