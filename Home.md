@@ -1,5 +1,9 @@
 Welcome to the pipelines wiki!
 
+**KERAS codes**
+
+https://github.com/adventuresinML/adventures-in-ml-code
+
 **Gebot**
 
 http://throughkim.kr/2016/07/11/kakao-haksik/
