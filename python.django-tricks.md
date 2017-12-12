@@ -19,7 +19,7 @@ for i in tqdm( range((end/1000)+1)):
    if (i+1)*1000 > end:
       edf = df_django.loc[range(i*1000,end+1)]
    else:
-   edf = df_django.loc[range(i*1000,(i+1)*1000)]
+      edf = df_django.loc[range(i*1000,(i+1)*1000)]
    edf.to_sql('mytable', engine,if_exists='append',index=False)
 30분안에 쏙 다 들어갔네요. 한숨덜었습니다. 감사합니다.
 ```
