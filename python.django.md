@@ -5,6 +5,7 @@ https://beomi.github.io/python/2017/02/08/Setup-SocialAuth-for-Django.html
 django-admin startproject mysite .
 python manage.py migrate
 python manage.py runserver 0.0.0.0:8000
+manage.py flush --database DB_NAME # 디비 날리기
 # DB작성시작. 
 python manage.py startapp blog # 이후 mysite/setting.py INSTALLED_APP 에 blog 추가
 ```
