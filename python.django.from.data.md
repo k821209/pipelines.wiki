@@ -80,6 +80,9 @@ df_django.to_sql('go', engine,if_exists='append',index=False) # 'go' 라는 이�
 ```
 
 
+## 계속 제작중. 
+
+
 
 
 
