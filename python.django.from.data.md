@@ -4,6 +4,6 @@
 
 2. table 의 column 명에 따라서 model작성 
 
- * ㅅㄷㄴㅅ
+  * ㅅㄷㄴㅅ
 
 
