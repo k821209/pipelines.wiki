@@ -47,6 +47,7 @@ class GO(models.Model):
 $ vi admin.py
 ```
 ```python
+# ./dbname/admin.py
 from django.contrib import admin
 from .models import GO
 
