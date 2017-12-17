@@ -14,7 +14,7 @@ class MyModel(Model):
     field_1 = ...
     field_2 = ...
 ```
-```
+```python
 import pandas as pd
 from django.conf import settings
 from sqlalchemy import create_engine
