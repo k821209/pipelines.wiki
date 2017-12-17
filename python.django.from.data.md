@@ -1,4 +1,4 @@
-## django DB 준비
+## Django DB 준비
 
 1. Django 시작
 
