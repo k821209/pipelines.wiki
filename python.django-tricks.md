@@ -3,6 +3,17 @@
 http://stackoverflow.com/questions/34425607/how-to-write-a-pandas-dataframe-to-django-model
 
 안녕하세요 얼마전에 pandas dataframe 을 django로 바로 쑤셔넣는 것에 대해서 질문했던 강양제 입니다. 이진석님이 힌트를 주셔서 해결했습니다 감사합니다. 내용을 정리해서 올립니다.
+
+'''python
+class MyModel(Model):
+    class Meta:
+        db_table = 'mytable' # This tells Django where the SQL table is
+        managed = False # Use this if table already exists
+                        # and doesn't need to be managed by Django
+
+    field_1 = ...
+    field_2 = ...
+'''
 ```
 import pandas as pd
 from django.conf import settings
