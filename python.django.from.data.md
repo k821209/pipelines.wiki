@@ -59,7 +59,25 @@ $ python3 manage.py makemigrations dbname
 $ python3 manage.py migrate
 $ python3 manage.py runserver 0.0.0.0:8888
 ```
+3. table loading
+```sh
+# manage.py 가 있는 directory
+$ vi db_create.py
+```
+```python
+# ./db_create.py
+import pandas as pd
+from django.conf import settings
+from sqlalchemy import create_engine
+import os
+os.environ['DJANGO_SETTINGS_MODULE'] = 'mysite.settings'
 
+database_name = settings.DATABASES['default']['NAME']
+database_url = 'sqlite:////%s'%database_name
+engine = create_engine(database_url, echo=False)
+df_django = pd.read_csv('GO_list.txt',sep='\t') # 넣고자하는 테이블. excel형식도 좋다. 테이블의 column 이름이 model에서 지정한것과 일치 해야한다. 
+df_django.to_sql('go', engine,if_exists='append',index=False) # 'go' 라는 이름은 model파일을 만들때 지정했음. 
+```
 
 
 
