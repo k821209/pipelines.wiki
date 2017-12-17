@@ -1,4 +1,4 @@
-## django 
+## django DB 준비
 
 1. Django 시작
 
@@ -80,7 +80,7 @@ df_django.to_sql('go', engine,if_exists='append',index=False) # 'go' 라는 이�
 ```
 
 
-## 계속 제작중. 
+## Django view, HTML 제작 
 
 
 
