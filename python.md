@@ -1,3 +1,7 @@
+**인코딩**
+
+https://financedata.github.io/posts/faq_crawling_data_encoding.html
+
 **숫자 앞에 0 붙이기**
 ```python
 '10'.zfill(10)
