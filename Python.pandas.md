@@ -4,6 +4,31 @@
 - https://gist.github.com/why-not/4582705
 - https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf
 
+**SPSS to pandas**
+```python
+import pandas as pd
+import numpy as np
+import savReaderWriter as spss
+# metadata parsing
+## column metadata 로딩 
+with spss.SavHeaderReader('./HN0811_ALLDXA(65세남성).sav',ioUtf8=True) as header:
+    metadata = header.all()
+    report = str(header)
+dicC2M = dict([[x, y.decode('euc-kr')] for x, y in metadata.varLabels.items()])
+
+# data parsing
+with spss.SavReader('./HN0811_ALLDXA(65세남성).sav') as reader:
+    records = reader.all()
+    header = reader.header
+df = pd.DataFrame(records,columns=header)
+df.head()
+
+# na많은 column 제외하기 
+nacount = np.array([len(df[x].isnull().nonzero()[0]) for x in df.columns])
+df_lownas_dropna = df[df.columns[(nacount < 100 )]].dropna()
+df_lownas_dropna.head()
+```
+
 **merge df**
 ```python
 reduce(lambda a,b : pd.merge(a,b,on="target_id",how='outer'),df_list_v55)
