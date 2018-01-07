@@ -1,7 +1,7 @@
 http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
 
 
-**matplotlib 한글나오게 **
+**matplotlib 한글나오게**
 ```python
 import matplotlib.font_manager as fm
 import matplotlib
