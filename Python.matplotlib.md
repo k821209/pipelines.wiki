@@ -1,5 +1,18 @@
 http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
 
+
+**matplotlib 한글나오게 **
+```python
+import matplotlib.font_manager as fm
+import matplotlib
+
+#fm.get_fontconfig_fonts()
+
+font_location = '/usr/share/fonts/truetype/nanum/NanumGothic_Coding_Bold.ttf'
+font_name = fm.FontProperties(fname=font_location).get_name()
+matplotlib.rc('font', family=font_name)
+```
+
 **plot with percent**
 
 ```python
