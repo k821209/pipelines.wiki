@@ -80,4 +80,41 @@ for (set in 1:nSets)
        xlab="", sub="", cex = 0.7);
 dev.off();
 
+# 그림을 보고 트리에서 컷오프 높이를 정함. 
+# Choose the "base" cut height for the female data set
+baseHeight = 16
+
+# 총 두개의 샘플에 대해서 baseHeight를 정해준다. 
+# Adjust the cut height for the male data set for the number of samples
+cutHeights = c(16, 16*exprSize$nSamples[2]/exprSize$nSamples[1]);
+
+# 새로그림. 컷 라인을 넣는다. 두번째 샘플은 나오지 않는다. 두번째샘플에 선이 나오게 하려면 cutHeights의 값을 내려줘야함. 
+# Re-plot the dendrograms including the cut lines
+pdf(file = "Plots/SampleClustering.pdf", width = 12, height = 12);
+par(mfrow=c(2,1))
+par(mar = c(0, 4, 2, 0))
+for (set in 1:nSets)
+{
+  plot(sampleTrees[[set]], main = paste("Sample clustering on all genes in", setLabels[set]),
+       xlab="", sub="", cex = 0.7);
+  abline(h=cutHeights[set], col = "red");
+}
+dev.off();
+
+
+# 
+for (set in 1:nSets)
+{
+  # Find clusters cut by the line
+  # 위에서 정해준 cutHeight 값으로 자른뒤 큰 클러스터만 남긴다. 큰 클러스터가 1로 label 되나봄
+  labels = cutreeStatic(sampleTrees[[set]], cutHeight = cutHeights[set])
+  # Keep the largest one (labeled by the number 1)
+  keep = (labels==1)
+  multiExpr[[set]]$data = multiExpr[[set]]$data[keep, ]
+}
+collectGarbage();
+# Check the size of the leftover data
+exprSize = checkSets(multiExpr)
+exprSize
+
 ```
