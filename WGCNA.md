@@ -125,3 +125,100 @@ save(multiExpr, Traits, nGenes, nSamples, setLabels, shortLabels, exprSize,
      file = "Consensus-dataInput.RData");
 
 ```
+
+2. Network construction and consensus module detection
+
+```R
+# 워킹디렉토리 등록
+getwd();
+workingDir = ".";
+setwd(workingDir); 
+
+library(WGCNA)
+
+# The following setting is important, do not omit.
+# 시키는대로 하자. 
+options(stringsAsFactors = FALSE);
+
+# Allow multi-threading within WGCNA. 
+# Caution: skip this line if you run RStudio or other third-party R environments.
+# See note above.
+# 시키는대로 하자. 
+enableWGCNAThreads()
+
+# 1번에서 작성했던 데이터를 불러오자. 
+lnames = load(file = "Consensus-dataInput.RData");
+
+# 웃긴건 데이터가 lnames에 들어가는게 아니라 변수명들이 불러와지고, 변수명 목록이 lnames에 들어감. 
+lnames
+
+# 준비햇던 세트 수를 불러옴. 
+nSets = checkSets(multiExpr)$nSets
+
+
+## 본격 네트워크 작성 
+# power 값을 정하는 과정임. 찔러볼 power값 list를 정함. 
+powers = c(seq(4,10,by=1), seq(12,20, by=2));
+
+
+# powerTable 준비 R은 기본적으로 빈통을 만들고 채워넣는 식임. 빈통부터 만들어야함 
+powerTables = vector(mode = "list", length = nSets);
+
+# Call the network topology analysis function for each set in turn
+# pickSoftThreshold 기능을 이용해서 준비한 찔러볼 powers와 expression 데이터를 집어넣고 powerTable을 채워 넣는다. 
+# 요 기능을 이용하면 scale free topology 분석이 되는듯함. 논문에서도 선행연구를 언급한것으로 보아 topology분석에 대한 다른 연구가 존재 
+for (set in 1:nSets)
+  powerTables[[set]] = list(data = pickSoftThreshold(multiExpr[[set]]$data, powerVector=powers,
+                                                     verbose = 2)[[2]]);
+collectGarbage();
+
+# 시각화 
+colors = c("black", "red")
+
+# Will plot these columns of the returned scale free analysis tables
+plotCols = c(2,5,6,7)
+colNames = c("Scale Free Topology Model Fit", "Mean connectivity", "Median connectivity",
+"Max connectivity");
+# Get the minima and maxima of the plotted points
+ylim = matrix(NA, nrow = 2, ncol = 4);
+for (set in 1:nSets)
+{
+  for (col in 1:length(plotCols))
+  {
+    ylim[1, col] = min(ylim[1, col], powerTables[[set]]$data[, plotCols[col]], na.rm = TRUE);
+    ylim[2, col] = max(ylim[2, col], powerTables[[set]]$data[, plotCols[col]], na.rm = TRUE);
+  }
+}
+
+
+# Plot the quantities in the chosen columns vs. the soft thresholding power
+sizeGrWindow(8, 6)
+pdf(paste("scaleFreeAnalysis.pdf",sep=''), wi = 8, he = 6)
+par(mfcol = c(2,2));
+par(mar = c(4.2, 4.2 , 2.2, 0.5))
+cex1 = 0.7;
+for (col in 1:length(plotCols)) for (set in 1:nSets)
+{
+  if (set==1)
+  {
+    plot(powerTables[[set]]$data[,1], -sign(powerTables[[set]]$data[,3])*powerTables[[set]]$data[,2],
+         xlab="Soft Threshold (power)",ylab=colNames[col],type="n", ylim = ylim[, col],
+         main = colNames[col]);
+    addGrid();
+  }
+  if (col==1)
+  {
+    text(powerTables[[set]]$data[,1], -sign(powerTables[[set]]$data[,3])*powerTables[[set]]$data[,2],
+         labels=powers,cex=cex1,col=colors[set]);
+  } else
+    text(powerTables[[set]]$data[,1], powerTables[[set]]$data[,plotCols[col]],
+         labels=powers,cex=cex1,col=colors[set]);
+  if (col==1)
+  {
+    legend("bottomright", legend = setLabels, col = colors, pch = 20) ;
+  } else
+    legend("topright", legend = setLabels, col = colors, pch = 20) ;
+}
+dev.off();
+
+```
