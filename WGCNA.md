@@ -246,4 +246,28 @@ plotDendroAndColors(consTree, moduleColors,
 
 dev.off()
 
+# 작성된 네트워크 메트릭스 저장 
+save(consMEs, moduleLabels, moduleColors, consTree, file = "Consensus-NetworkConstruction-auto.RData")
+```
+
+
+3. sample group specific module 가져오기 
+```R
+getwd();
+workingDir = ".";
+setwd(workingDir); 
+library(WGCNA)
+
+# The following setting is important, do not omit.
+options(stringsAsFactors = FALSE);
+
+# Load the data saved in the first part
+lnames = load(file = "Consensus-dataInput.RData");
+
+#The variable lnames contains the names of loaded variables.
+lnames
+# Load the results of network analysis, tutorial part 2.a
+lnames = load(file = "Consensus-NetworkConstruction-auto.RData");
+lnames
+
 ```
