@@ -228,4 +228,22 @@ net = blockwiseConsensusModules(
         mergeCutHeight = 0.25, numericLabels = TRUE,
         minKMEtoStay = 0,
         saveTOMs = TRUE, verbose = 5)
+
+# 네트워크 시각화, 각 모듈을 트리와 색을 통해 보여줌. 
+consMEs = net$multiMEs;
+moduleLabels = net$colors;
+# Convert the numeric labels to color labels
+moduleColors = labels2colors(moduleLabels)
+consTree = net$dendrograms[[1]]; 
+
+sizeGrWindow(8,6);
+pdf(paste("ConsensusDendrogram-auto.pdf",sep=''), wi = 8, he = 6)
+plotDendroAndColors(consTree, moduleColors,
+                    "Module colors",
+                    dendroLabels = FALSE, hang = 0.03,
+                    addGuide = TRUE, guideHang = 0.05,
+                    main = "Consensus gene dendrogram and module colors")
+
+dev.off()
+
 ```
