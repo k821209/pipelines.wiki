@@ -221,4 +221,11 @@ for (col in 1:length(plotCols)) for (set in 1:nSets)
 }
 dev.off();
 
+# 윗그림에서 power 를 6으로 정하고 그림을 그림. 
+net = blockwiseConsensusModules(
+        multiExpr, power = 6, minModuleSize = 30, deepSplit = 2,
+        pamRespectsDendro = FALSE, 
+        mergeCutHeight = 0.25, numericLabels = TRUE,
+        minKMEtoStay = 0,
+        saveTOMs = TRUE, verbose = 5)
 ```
