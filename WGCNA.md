@@ -1,3 +1,5 @@
+1. 데이터 클린업 및 준비 
+
 ```R
 #워킹디렉토리 세팅
 getwd();
@@ -113,8 +115,13 @@ for (set in 1:nSets)
   multiExpr[[set]]$data = multiExpr[[set]]$data[keep, ]
 }
 collectGarbage();
+
 # Check the size of the leftover data
 exprSize = checkSets(multiExpr)
 exprSize
+
+# 데이터 인풋 작성완료
+save(multiExpr, Traits, nGenes, nSamples, setLabels, shortLabels, exprSize, 
+     file = "Consensus-dataInput.RData");
 
 ```
