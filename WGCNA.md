@@ -39,4 +39,8 @@ rownames(multiExpr[[2]]$data) = names(maleData)[-c(1:8)];
 # Check that the data has the correct format for many functions operating on multiple sets:
 exprSize = checkSets(multiExpr)
 
+# Check that all genes and samples have sufficiently low numbers of missing values.
+gsg = goodSamplesGenesMS(multiExpr, verbose = 3);
+gsg$allOK
+
 ```
