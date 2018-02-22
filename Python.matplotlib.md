@@ -296,6 +296,8 @@ plt.plot(x[c], data[c], "o", label="max")
 
 **peak detection**
 
+https://blog.ytotech.com/2015/11/01/findpeaks-in-python/
+
 https://gist.github.com/endolith/250860
 
 **heat map**
