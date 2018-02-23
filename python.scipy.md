@@ -9,6 +9,7 @@ Z = linkage(X, 'ward')
 
 fig = plt.figure(figsize=(25, 10))
 dn = dendrogram(Z)
+#dn = dendrogram(Z, orientation='left',color_threshold=10) # 트리의 해상력을 높일때 threshold를 바꿔보면된다. 
 zix = dn['leaves']
 
 
