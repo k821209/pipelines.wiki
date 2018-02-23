@@ -1,6 +1,17 @@
 **clustering**
 
 ```python
+from scipy.cluster.hierarchy import dendrogram, linkage
+
+# 클러스터링 
+X = df_samplewise.values # 값만으로 이루어진 메트릭스 
+Z = linkage(X, 'ward')
+
+fig = plt.figure(figsize=(25, 10))
+dn = dendrogram(Z)
+zix = dn['leaves']
+
+
 # 계층 클러스터링 이후 색깔에 해당하는 요소들을 가져오기. 
 q_color = 'c'
 m = np.array(dn['color_list']) == q_color
