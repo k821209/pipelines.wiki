@@ -1,3 +1,8 @@
+## YOUTUBE넣기
+```python
+from IPython.lib.display import YouTubeVideo
+YouTubeVideo('b_pTxGu2L04')
+```
 ## password 설정방법
 
 http://goodtogreate.tistory.com/entry/IPython-Notebook-%EC%84%A4%EC%B9%98%EB%B0%A9%EB%B2%95
