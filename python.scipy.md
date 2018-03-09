@@ -27,4 +27,22 @@ q_color = 'c'
 m = np.array(dn['color_list']) == q_color
 t,b = int((min(np.array(dn['icoord'])[m][:,1])-5)/10),int((max(np.array(dn['icoord'])[m][:,2])-5)/10)
 target_samples = df_samplewise.index[zix][t:b+1]
+
+
+# 엑셀에 색깔 정보 넣어서 저장하기 
+key = []
+value = []
+for c in set(Z['color_list']):
+    if c == 'b':
+        continue
+    q_color = c
+    m = np.array(Z['color_list']) == q_color
+    t,b = int((min(np.array(Z['icoord'])[m][:,1])-5)/10),int((max(np.array(Z['icoord'])[m][:,2])-5)/10)
+    target_samples = df_selected.index[zix][t:b+1]
+    key += list(target_samples)
+    value += [c]*len(target_samples)
+
+dicIndex2color = dict(zip(key,value))
+df_selected['color'] =  [dicID2color[x] for x in df_selected.index]
+df_selected.to_excel('selected_genes_color.xlsx')
 ```
