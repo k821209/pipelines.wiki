@@ -13,6 +13,22 @@ $ wget -qO- https://get.docker.com/ | sh
 **저장 위치 바꾸기**
 
 ```sh
+> systemctl stop docker
+> systemctl daemon-reload
+```
+```
+# Add the following parameters to /lib/systemd/system/docker.service.
+FROM:
+ExecStart=/usr/bin/dockerd
+TO:
+ExecStart=/usr/bin/dockerd -g /home/docker -H fd://
+```
+```sh
+> systemctl start docker
+```
+
+```sh
+# 이방법은 구글 클라우드에서는 되었으나 개인서버에서는 왜인지 되지 않는다.
 #Ubuntu/Debian: edit your /etc/default/docker file with the -g option: 
 DOCKER_OPTS="-dns 8.8.8.8 -dns 8.8.4.4 -g /mnt"
 
