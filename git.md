@@ -1,6 +1,6 @@
 **큰파일 잘 못 커밋 했을때**
 
-`git filter-branch --tree-filter 'rm go_db/ -rf' HEAD`
+``git filter-branch --tree-filter 'rm go_db/ -rf' HEAD``
 
 
 **update the changes**
