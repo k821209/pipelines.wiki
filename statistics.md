@@ -18,6 +18,10 @@ Use linear kernel when number of features is larger than number of observations.
 Use gaussian kernel when number of observations is larger than number of features.
 If number of observations is larger than 50,000 speed could be an issue when using gaussian kernel; hence, one might want to use linear kernel.
 ```
+**penalty parameter C**
+
+서포트 벡터머신에서 나오는 C 값. C값이 커지면, 분류가 최대한 정확해지도록 만들어준다. 약간 다른 분류에 치우친 관찰값을 맞추기 위해 억지로라도 노력하게 된다. 예상하듯, 그렇게 되면 일반화가 잘 안되겠지 트레이닝 셋에 과적합하게 될것. "적당한" C값을 정해주는 것이 중요하다. 
+
 
 
 **P value**
