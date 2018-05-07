@@ -8,6 +8,16 @@ http://darkpgmr.tistory.com/147
 
 확률밀도함수로 바꿀때! Parametric방식은 이미 알고 있는 분포에 껴맞추는 방법임. 이미 알고 있는 분포에 대한 공식을 공부 잘하는 사람들이 만들어놨기 때문에 분산값이랑 평균값 같은것만 구해주면 일은 끝난다. 매우 쉽다. 하지만 보통 분포모양을 알고 있는 경우는 거의 존재하지 않기 때문에 non-parametric 즉 분포(공식)을 모르는 방법을 많이 사용한다. 이때 가장 많이 사용하는 방법이 그냥 Histogram그리는것이다. 그런데 Histogram가지고 공식이 나오지는 않기 때문에 KDE (Kernel density estimation)이라는 것을 한다. 각각의 관찰값하나, 예를들면 x1, 을 가장 잘 뿜을 수 있는 함수로 바꾼다. (뭐 대칭이 되는 함수가 어쩌고 하는 것이 커널임. 뭔말인지?) 그리고 그 함수들을 모두 평균해서 (어떻게? ㅡㅡ;) 하나의 함수로 만드는것이 KDE이다.  그래서. 뭔 커널을 쓸거냐고 물어보는건 그 하나하나의 단위 커널함수를 뭘 쓸거냐 하는거라고 이해하면된다. 
 
+```
+# https://stats.stackexchange.com/questions/73032/linear-kernel-and-non-linear-kernel-for-support-vector-machine
+Andrew Ng gives a nice rule of thumb explanation in this video starting 14:46, though the whole video is worth watching.
+
+Key Points
+
+Use linear kernel when number of features is larger than number of observations.
+Use gaussian kernel when number of observations is larger than number of features.
+If number of observations is larger than 50,000 speed could be an issue when using gaussian kernel; hence, one might want to use linear kernel.```
+
 
 **P value**
 
