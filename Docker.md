@@ -1,3 +1,10 @@
+**도커 이미지 복사해서 옮기기**
+
+```
+docker save -o example.tar docker-image-name:tag 
+# 로 하시면 되고 import 하실때 
+docker load -i example.tar 하시면 될겁니다.
+```
 Docker란, 
 
 1. Host OS (Image)에 Guest구획 (컨테이너) 을 제공함. 
