@@ -1,4 +1,4 @@
-**도커 이미지 복사해서 옮기기**
+**도커 이미지 파일로 복사해서 옮기기**
 
 ```
 docker save -o example.tar docker-image-name:tag 
