@@ -1,3 +1,13 @@
+**ufw**
+
+```sh
+$ ufw allow [portnumber] 
+$ ufw status
+# 파월제거
+$ ufw disable
+$ ufw enable 
+```
+
 **command line**
 
 http://explainshell.com/explain?cmd=tail+-q+-n+%2B2+test.log
