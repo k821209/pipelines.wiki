@@ -1,3 +1,12 @@
+```python
+np.put(a,ix,values)
+#change values with index
+>>> a = np.arange(5)
+>>> np.put(a, [0, 2], [-44, -55])
+>>> a
+array([-44,   1, -55,   3,   4])
+```
+
 **random**
 ```python
 # 0~1사이에 한개뽑음 숫자 바꾸면 여러개 뽑음 리스트 리턴
