@@ -13,6 +13,7 @@ python manage.py startapp blog # 이후 mysite/setting.py INSTALLED_APP 에 blog
 > mysite/urls.py 에 다음을 추가 
 ```python 
 url(r'^blog/', include('blog.urls'))
+path('kkd2/',include('kkd2.urls'))
 ```
 blog/urls.py 에 다음을 추가
 ```python
@@ -20,7 +21,7 @@ from django.conf.urls import url
 from . import views
 urlpatterns = [
     url(r'^$', views.post_list, name='post_list'),
-    path('kkd2/',include('kkd2.urls')),
+    
 ]
 ```
 
