@@ -17,6 +17,9 @@ apt-get install nvidia-352 nvidia-settings
 # cuda 7.5에서 8로 업그레이드 하기
 # http://dhaneshr.net/2016/11/09/upgrading-to-cuda-8-0-on-ubuntu-16-04/
 
+# cuda 8 to 9 
+# https://park-ju-hyeong.github.io/2018/04/05/CUDA-8.0-to-9.0/
+
 wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run #https://developer.nvidia.com/cuda-75-downloads-archive
 tar -xvzf cudnn-7.5-linux-x64-v5.1.solitairetheme8 # cudadnn download https://developer.nvidia.com/rdp/cudnn-download
 sudo cp cuda/include/cudnn.h /usr/local/cuda/include
