@@ -19,6 +19,20 @@ apt-get install nvidia-352 nvidia-settings
 
 # cuda 8 to 9 
 # https://park-ju-hyeong.github.io/2018/04/05/CUDA-8.0-to-9.0/
+```sh
+$ wget https://developer.nvidia.com/compute/cuda/9.0/Prod/patches/1/cuda-repo-ubuntu1604-9-0-local-cublas-performance-update_1.0-1_amd64-deb \
+    -O cuda-patch1.deb
+$ md5sum cuda-patch1.deb
+aa849a2b5ae80278ed1298e4e799df65   cuda-patch2
+$ wget https://developer.nvidia.com/compute/cuda/9.0/Prod/patches/2/cuda-repo-ubuntu1604-9-0-local-cublas-performance-update-2_1.0-1_amd64-deb \
+    -O cuda-patch2.deb
+$ md5sum cuda-patch2.deb
+104a1f4eda51cfc34c56d17da8059bc6   cuda-patch2
+$ sudo dpkg -i cuda-patch1.deb
+$ sudo dpkg -i cuda-patch2.deb
+$ sudo apt update
+$ sudo apt -y upgrade
+```
 
 wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run #https://developer.nvidia.com/cuda-75-downloads-archive
 tar -xvzf cudnn-7.5-linux-x64-v5.1.solitairetheme8 # cudadnn download https://developer.nvidia.com/rdp/cudnn-download
