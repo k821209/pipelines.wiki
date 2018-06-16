@@ -18,6 +18,7 @@ apt-get install nvidia-352 nvidia-settings
 # http://dhaneshr.net/2016/11/09/upgrading-to-cuda-8-0-on-ubuntu-16-04/
 
 # cuda 8 to 9 
+# https://gist.github.com/niderhoff/52c514f20337516500084dd7b17af7e2
 # https://park-ju-hyeong.github.io/2018/04/05/CUDA-8.0-to-9.0/
 ```
 
