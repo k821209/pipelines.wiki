@@ -19,6 +19,8 @@ apt-get install nvidia-352 nvidia-settings
 
 # cuda 8 to 9 
 # https://park-ju-hyeong.github.io/2018/04/05/CUDA-8.0-to-9.0/
+```
+
 ```sh
 $ wget https://developer.nvidia.com/compute/cuda/9.0/Prod/patches/1/cuda-repo-ubuntu1604-9-0-local-cublas-performance-update_1.0-1_amd64-deb \
     -O cuda-patch1.deb
