@@ -66,6 +66,7 @@ $ vi db_create.py
 ```
 ```python
 # ./db_create.py
+# pandas 0.22.0 only. 
 import pandas as pd
 from django.conf import settings
 from sqlalchemy import create_engine
