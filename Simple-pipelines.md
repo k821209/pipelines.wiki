@@ -1,3 +1,9 @@
+**AB1 to Fastq**
+```sh
+parallel -j 10 "seqret -osformat="fastq-sanger" -filter {1} > {1}.fastq" ::: *.ab1
+```
+
+
 **Heatmap clustering python**
 
 ```python
