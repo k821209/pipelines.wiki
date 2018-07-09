@@ -45,4 +45,7 @@ for c in set(Z['color_list']):
 dicIndex2color = dict(zip(key,value))
 df_selected['color'] =  [dicID2color[x] for x in df_selected.index]
 df_selected.to_excel('selected_genes_color.xlsx')
+
+# color html creation 
+# http://nbviewer.jupyter.org/gist/vals/150ec97a5b7db9c82ee9
 ```
