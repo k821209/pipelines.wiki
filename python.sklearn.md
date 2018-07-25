@@ -1,7 +1,8 @@
 **pca model save**
 ```python
 from sklearn.externals import joblib
-joblib.dump(pca, 'uniprot.score.ver1.pca.pkl')
+joblib.dump(pca, 'uniprot.score.ver1.pca.pkl')         # 저장할때
+pca      = joblib.load('./uniprot.score.ver1.pca.pkl') # 부를때
 ```
 
 
