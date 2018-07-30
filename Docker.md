@@ -1,3 +1,9 @@
+**애들 jupyter server 열어주기**
+
+```sh
+docker run --name [name] -it -p 0.0.0.0:8891:8888 -v /home/k821209/common/:/common/ -v /DATA2/:/data2/ basic_jupyter bash
+```
+
 **도커 이미지 파일로 복사해서 옮기기**
 
 ```
