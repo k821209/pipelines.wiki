@@ -1,3 +1,27 @@
+**vcf2matrix**
+
+```python
+def matrix(x):
+    allele = np.array([x['REF']] + x['ALT'].split(','))
+    gt_list = x[c_gt]
+    def change(i):
+        try:
+            ix = list(map(int,i.split(':')[0].split('/')))
+            return ''.join(allele[ix])
+        except ValueError:
+            return 'NN'
+    return [change(i) for i in gt_list]
+
+# 예진이가 모아놓은 엑세션들 
+df_ncbi     = pd.read_csv('./SRP059747.vcf.gz.grep.gz',compression='gzip',sep='\t')
+m_snp       = df_ncbi['INFO'].apply(lambda x : x.split(';')[0] != 'INDEL')
+df_ncbi_snp = df_ncbi[m_snp]
+
+c_gt    = df_ncbi_snp.columns[9:]
+gt_list = df_ncbi_snp.apply(matrix,axis=1)
+gt_list = np.stack(gt_list)
+```
+
 **AB1 to Fastq**
 ```sh
 parallel -j 10 "seqret -osformat="fastq-sanger" -filter {1} > {1}.fastq" ::: *.ab1
