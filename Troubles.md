@@ -1,3 +1,11 @@
+**window linux system에서 그래픽 화면쓰는 앱 실행하기**
+* xming 설치
+* export DISPLAY=localhost:0.0
+* python main.py # 뭐든 걍 실행 
+* 됨
+
+
+
 **부족증상들**
 
 ```sh
