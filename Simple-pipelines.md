@@ -13,6 +13,9 @@ def matrix(x):
     return [change(i) for i in gt_list]
 
 # multi accessions vcf
+# zcat sample.vcf.gz | grep -v '##' > sample.vcf.grep 
+# gzip sample.vcf.grep
+
 df_ncbi     = pd.read_csv('./SRP059747.vcf.gz.grep.gz',compression='gzip',sep='\t')
 m_snp       = df_ncbi['INFO'].apply(lambda x : x.split(';')[0] != 'INDEL')
 df_ncbi_snp = df_ncbi[m_snp]
