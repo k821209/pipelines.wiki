@@ -12,7 +12,7 @@ def matrix(x):
             return 'NN'
     return [change(i) for i in gt_list]
 
-# 예진이가 모아놓은 엑세션들 
+# multi accessions vcf
 df_ncbi     = pd.read_csv('./SRP059747.vcf.gz.grep.gz',compression='gzip',sep='\t')
 m_snp       = df_ncbi['INFO'].apply(lambda x : x.split(';')[0] != 'INDEL')
 df_ncbi_snp = df_ncbi[m_snp]
