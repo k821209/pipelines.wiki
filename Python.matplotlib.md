@@ -1,5 +1,15 @@
 http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
 
+**matplotlib style**
+```
+%matplotlib inline
+import pandas as pd
+from hurry.filesize import size
+import matplotlib.pyplot as plt
+import matplotlib.style as style 
+style.use('seaborn-poster') #sets the size of the charts
+style.use('ggplot')
+```
 
 **matplotlib 한글나오게**
 ```python
