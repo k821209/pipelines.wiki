@@ -9,7 +9,7 @@ def skrun(fis,i):
     rf.fit(X_train,y_train)
     fi =rf.feature_importances_
     fis.append(fi)
-l   = Manager()
+l   = Manager() # 막 담을수 있는 리스트임. 병렬로나오는 결과들을 무식하게 담음. 
 fis = l.list()
 p   = Pool(10)    
 
