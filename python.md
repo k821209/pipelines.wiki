@@ -1,7 +1,7 @@
 **병렬화**
 
 https://m.blog.naver.com/townpharm/220951524843
-
+https://stackoverflow.com/questions/8533318/multiprocessing-pool-when-to-use-apply-apply-async-or-map
 
 **인코딩**
 
