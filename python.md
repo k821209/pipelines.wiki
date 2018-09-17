@@ -1,5 +1,23 @@
 **병렬화**
+```python
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+from multiprocessing import Pool, Manager
+def skrun(fis,i):
+    rf = RandomForestClassifier(n_estimators=2000,n_jobs=1)
+    X_train, X_test, y_train, y_test = train_test_split(X,Y)
+    rf.fit(X_train,y_train)
+    fi =rf.feature_importances_
+    fis.append(fi)
+l   = Manager()
+fis = l.list()
+p   = Pool(10)    
 
+for i in range(0, 1000):
+    p.apply_async(skrun, args=(fis,i))
+p.close()
+p.join()
+```
 https://m.blog.naver.com/townpharm/220951524843
 https://stackoverflow.com/questions/8533318/multiprocessing-pool-when-to-use-apply-apply-async-or-map
 
