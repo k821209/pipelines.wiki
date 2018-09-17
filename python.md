@@ -3,6 +3,14 @@
 https://m.blog.naver.com/townpharm/220951524843
 https://stackoverflow.com/questions/8533318/multiprocessing-pool-when-to-use-apply-apply-async-or-map
 
+>So, if you need to run a function in a separate process, but want the current process to block until that function returns, use Pool.apply. Like Pool.apply, Pool.map blocks until the complete result is returned.
+
+If you want the Pool of worker processes to perform many function calls asynchronously, use Pool.apply_async. The order of the results is not guaranteed to be the same as the order of the calls to Pool.apply_async.
+
+Notice also that you could call a number of different functions with Pool.apply_async (not all calls need to use the same function).
+
+In contrast, Pool.map applies the same function to many arguments. However, unlike Pool.apply_async, the results are returned in an order corresponding to the order of the arguments.
+
 **인코딩**
 
 https://financedata.github.io/posts/faq_crawling_data_encoding.html
