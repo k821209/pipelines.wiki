@@ -1,3 +1,8 @@
+**병렬화**
+
+https://m.blog.naver.com/townpharm/220951524843
+
+
 **인코딩**
 
 https://financedata.github.io/posts/faq_crawling_data_encoding.html
