@@ -1,5 +1,11 @@
 http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
 
+**fig title**
+
+```python
+fig.suptitle('This is a somewhat long figure title', fontsize=16)
+```
+
 **matplotlib style**
 ```
 %matplotlib inline
