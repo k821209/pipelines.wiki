@@ -2,6 +2,7 @@
 
 ```python
 ## x,y 를 정의한 뒤
+## y는 0과 1로 정의 했다고 가정
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split
 from multiprocessing import Pool, Manager
