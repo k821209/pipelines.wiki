@@ -1,3 +1,61 @@
+**RF RNAseq analysis**
+
+```python
+## x,y 를 정의한 뒤
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+from multiprocessing import Pool, Manager
+
+def skrun(fis,i,x,y):
+    rf = RandomForestClassifier(n_estimators=2000,n_jobs=1)
+    rf.fit(x,y)
+    fi =rf.feature_importances_
+    fis.append(fi)
+l   = Manager()
+fis = l.list()
+p   = Pool(10)    
+
+for i in range(0, 1000):
+    p.apply_async(skrun, args=(fis,i,X,y))
+p.close()
+p.join()  
+
+fi_sum = np.sum(np.stack(fis),axis=0)
+## fi_sum 이 정의 된뒤
+## fi_sum, 사용된 df_mat_ix_sub, y 값을 기준으로 중요해 보이는 유전자의 rank,regulation(up/down)를 돌려줌. 
+def get_rankdf(fi_sum,df_mat_ix_sub,y): # df_mat_ixi_sub : columns이 정해지고난 df_mat_ix
+    df_gene2fi       = pd.DataFrame(index=df_mat_ix_sub.index)
+    df_gene2fi['fi'] = fi_sum
+    c1 = df_mat_ix_sub.columns[y==0]
+    c2 = df_mat_ix_sub.columns[y==1]
+    m = df_gene2fi['fi']>0
+    df_gene2fi_cut = df_gene2fi[m]
+
+    from scipy.stats import rankdata
+
+    rank_temp = rankdata(df_gene2fi_cut['fi'].astype(float))
+    rank      = max(rank_temp)-(rank_temp-1)
+    df_gene2fi_cut['RNAseq_rank'] = rank
+
+    m                   = df_gene2fi_cut.RNAseq_rank < 500 
+    df_gene2fi_cut_rank = df_gene2fi_cut[m]
+
+    df_annot_ix = df_annot.set_index('Transcript stable ID version')
+
+    df_gene2fi_cut_rank['gene name'] = [df_annot_ix.loc[x]['Gene name'] for x in df_gene2fi_cut_rank.index]
+    df_gene2fi_cut_rank['gene desc'] = [df_annot_ix.loc[x]['Gene description'] for x in df_gene2fi_cut_rank.index]
+
+    def reg(x):
+        try:
+            return np.mean(df_mat_ix_sub[c2].loc[x].fillna(0).values)/np.mean(df_mat_ix_sub[c1].loc[x].fillna(0).values)
+        except KeyError:
+            return 0
+    df_gene2fi_cut_rank['regulation'] = [reg(x) for x in df_gene2fi_cut_rank.index]
+    return df_gene2fi_cut_rank
+
+```
+
+
 **vcf2matrix**
 
 ```python
