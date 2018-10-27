@@ -1,3 +1,12 @@
+**Illumina adapter 제거**
+
+```
+# https://github.com/seqan/flexbar
+# preset truseq
+parallel -j 1 "flexbar -n 10 -r {1}_1.fastq.gz -p {1}_2.fastq.gz --adapter-preset TruSeq -ap ON -z GZ -t {1}_trim" :::: samples
+```
+
+
 **RF RNAseq analysis**
 
 ```python
