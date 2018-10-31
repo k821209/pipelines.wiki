@@ -1,3 +1,9 @@
+**GBS demult**
+
+```sh
+flexbar -r PP-A1_whole_1.fastq.gz -p PP-A1_whole_2.fastq.gz -b PP-A1.barcode.txt.parsed.fa
+```
+
 **Illumina adapter 제거**
 
 ```
