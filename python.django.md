@@ -1,3 +1,62 @@
+**Multiple DB**
+
+```python
+# setting.py
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+               },
+    'soyped': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'soyped.sqlite3'),
+               },
+    'lemna_tandemDB': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'lemna_tandemDB.sqlite3'),
+               },
+}
+DATABASE_ROUTERS = ['lemna_tandem.router.lemna_Router','SoyPed.router.SP_Router']
+
+# router.py # in app directory
+class lemna_Router(object):
+    def db_for_read(self, model, **hints):
+        "Point all operations on SoyPed models to 'soyped'"
+        if model._meta.app_label == 'lemna_tandem':
+            return 'lemna_tandemDB'
+        return None
+
+    def db_for_write(self, model, **hints):
+        "Point all operations on SoyPed models to 'soyped'"
+        if model._meta.app_label == 'lemna_tandem':
+            return 'lemna_tandemDB'
+        return None # None 으로 안해주고 default로 돌리면 다음 라우터가 일을 못한다. 무조건 None을 하고 setting.py 순서상 마지막 router에는 default return을 해줘도 된다 
+
+    def allow_relation(self, obj1, obj2, **hints):
+        "Allow any relation if a both models in chinook app"
+        if obj1._meta.app_label == 'lemna_tandem' and obj2._meta.app_label == 'lemna_tandem':
+            return True
+        # Allow if neither is chinook app
+        elif 'lemna_tandem' not in [obj1._meta.app_label, obj2._meta.app_label]:
+            return True
+        return None
+
+    def allow_migrate(self, db, app_label, model_name=None, **hints):
+        """
+        Make sure the auth app only appears in the 'auth_db'
+        database.
+        """
+        if app_label == 'lemna_tandem':
+            return db == 'lemna_tandemDB'
+        return None
+    def allow_syncdb(self, db, model):
+        if db == 'lemna_tandemDB' or model._meta.app_label == "lemna_tandem":
+            return False # we're not using syncdb on our legacy database
+        else: # but all other models/databases are fine
+            return True
+```
+
+
 https://beomi.github.io/python/2017/02/08/Setup-SocialAuth-for-Django.html
 
 **Build DB**
