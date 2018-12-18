@@ -1,4 +1,21 @@
 ```python
+# 이미지를 돌려서 augmentation하는 간단한 코드 
+import imutils as im
+data_aug = []
+ixs       = []
+for n,img in enumerate(data):
+    for angle in list(range(-10,10)):
+        aug = im.rotate_bound(img,angle)
+        aug = cv2.resize(aug,(100,300))
+        data_aug.append(aug)
+        ixs.append(n)
+
+index_aug = np.array(filenames)[ixs]
+data_aug  = np.stack(data_aug)
+```
+
+
+```python
 # breast cancer example
 from sklearn.datasets import load_breast_cancer
 from sklearn.model_selection import train_test_split
