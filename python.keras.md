@@ -10,7 +10,7 @@ for n,img in enumerate(data):
         data_aug.append(aug)
         ixs.append(n)
 
-index_aug = np.array(filenames)[ixs]
+y_aug = np.array(y)[ixs,:]
 data_aug  = np.stack(data_aug)
 ```
 
