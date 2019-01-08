@@ -1,4 +1,15 @@
 **clustering**
+```python
+fig = plt.figure(figsize=(5,50))
+ax  = fig.add_subplot(1, 1, 1)
+X   = df.values
+y   = df.index
+linkage_array = complete(X)
+Z   = dendrogram(linkage_array,orientation='left',labels=y,ax=ax)
+ax.tick_params(axis='x', which='major', labelsize=15)
+ax.tick_params(axis='y', which='major', labelsize=8)
+```
+
 
 ```python
 from scipy.cluster.hierarchy import dendrogram, linkage
