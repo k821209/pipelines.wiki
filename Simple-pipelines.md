@@ -1,3 +1,15 @@
+**엽록체 서열 NCBI에 업로드 방법**
+
+
+* genebank file을 sqn파일로 만든다. https://chlorobox.mpimp-golm.mpg.de/GenBank2Sequin.html
+* submission 정보는 genebank2sequin 에 적힌대로 수행
+* file에 대한 정보들은 submission중 생성하라고 하는 excel파일대로 작성
+* submission 하는 곳은 https://submit.ncbi.nlm.nih.gov/subs/genome/
+* new submission을 눌러서 시키는대로하면 끝. #매우 귀찮음
+
+
+
+
 **GBS demult**
 
 ```sh
