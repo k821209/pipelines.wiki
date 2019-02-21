@@ -7,7 +7,7 @@ pip3 install rpy2
 
 **rpy2 deseq2**
 
-```
+```python
 import pandas as pd
 from sklearn.ensemble import ExtraTreesClassifier,RandomForestClassifier
 from sklearn.preprocessing import StandardScaler,scale
