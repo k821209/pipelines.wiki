@@ -1,6 +1,6 @@
 **Link to self **
 ```python
-<a class="item" href="{% url 'network:index' %}" target="_blank">
+<a class="item" href="{% url 'network:index' %}" target="_blank"> # network 라는 이름은 url에 정의 되어 있음 
                     <button class="ui fluid button">
                         LINK
                     </button>
