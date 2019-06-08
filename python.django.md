@@ -1,6 +1,7 @@
 **장고아파치연동**
 * 장고 view 에서 불러오는 기본 데이터들은 (csv같은것) 은 절대경로로 불러와야함.
 * upload 하는 static folder같은건 chmod 777 해주삼 
+* 특히 apache 가 접근할 static폴더에 꼭 chmod 777
 * apache2 설치
 * apt-get install libapache2-mod-wsgi-py3 
 * 접속되는지 확인. 일단 80 포트 기본으로 쓸 거기 때문에 8888으로 바꾸는 짓을 하지말자
@@ -20,7 +21,7 @@
 <VirtualHost *:80>
         WSGIDaemonProcess pgl.gnu.ac.kr threads=10 python-home=/home/k821209/PGL_page/:/usr/local/lib/python3.5/dist-packages/
         WSGIProcessGroup pgl.gnu.ac.kr
-        WSGIScriptAlias /mysite /home/k821209/PGL_page/pgl/wsgi.py process-group=pgl.gnu.ac.kr
+        WSGIScriptAlias / /home/k821209/PGL_page/pgl/wsgi.py process-group=pgl.gnu.ac.kr
 
 
         <Directory /home/k821209/PGL_page/pgl/>
@@ -30,17 +31,13 @@
         </Directory>
 
         Alias /files/ /home/k821209/PGL_page/files/
+        Alias /static/ /home/k821209/PGL_page/static/
         <Directory /home/k821209/PGL_page/files>
-            Order deny,allow
-            Allow from all
+            Require all granted # 최신버전은 꼭 이렇게 해줘야함 allow 어쩌고 하는건 옛버
         </Directory>
-        #<Directory /home/k821209/PGL_page/soy_vcf2genome>
-        #    Order deny,allow
-        #    Allow from all
-        #</Directory>
-
-
-
+        <Directory /home/k821209/PGL_page/static> # 앞으론 여기다 결과파일을 집적하고 불러온다. 
+            Require all granted
+        </Directory>
 </VirtualHost>
 ```
 **Link to self **
