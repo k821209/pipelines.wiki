@@ -2,6 +2,7 @@
 * 장고 view 에서 불러오는 기본 데이터들은 (csv같은것) 은 절대경로로 불러와야함.
 * upload 하는 static folder같은건 chmod 777 해주삼 
 * 특히 apache 가 접근할 static폴더에 꼭 chmod 777
+* DB 파일들이 있는 basedir 도 꼭 chmod 777, 파일들도 해야하는지는 잘 모르지만 에러나면 해보길.
 * apache2 설치
 * 아파치 실행하면서 나는 에러들은 cat /var/log/apache2/error.log
 * apt-get install libapache2-mod-wsgi-py3 
