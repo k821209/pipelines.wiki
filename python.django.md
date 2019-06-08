@@ -1,3 +1,8 @@
+**장고아파치연동**
+* apache2 설치 
+* 접속되는지 확인. 일단 80 포트 기본으로 쓸 거기 때문에 8888으로 바꾸는 짓을 하지말자
+* 
+
 **Link to self **
 ```python
 <a class="item" href="{% url 'network:index' %}" target="_blank"> # network 라는 이름은 url에 정의 되어 있음 
