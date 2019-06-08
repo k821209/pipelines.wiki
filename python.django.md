@@ -1,3 +1,12 @@
+**Link to self **
+```python
+<a class="item" href="{% url 'network:index' %}" target="_blank">
+                    <button class="ui fluid button">
+                        LINK
+                    </button>
+                </a>
+```
+
 **Multiple DB**
 
 ```python
