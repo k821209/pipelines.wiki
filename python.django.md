@@ -10,6 +10,14 @@
 ```
 * 하면 pglhome.conf의 설정으로 아파치가 시작되게 된다. 
 * 그러므로 pglhome.conf를 설정해야한다. 
+* 그전에 기본 아파치 설정에서 다음을 추가 
+```sh
+# apache2.conf
+..
+WSGIPythonPath /usr/local/lib/python3.5/dist-packages # 아파치에서 사용할 파이선 패키지를 지정해줌
+..
+```
+
 ```sh 
 # pglhome.conf
 <VirtualHost *:80>
