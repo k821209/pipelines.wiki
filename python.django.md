@@ -1,5 +1,6 @@
 **장고아파치연동**
-* 장고 view 에서 불러오는 기본 데이터들은 (csv같은것) 은 절대경로로 불러와야함. 
+* 장고 view 에서 불러오는 기본 데이터들은 (csv같은것) 은 절대경로로 불러와야함.
+* upload 하는 static folder같은건 chmod 777 해주삼 
 * apache2 설치
 * apt-get install libapache2-mod-wsgi-py3 
 * 접속되는지 확인. 일단 80 포트 기본으로 쓸 거기 때문에 8888으로 바꾸는 짓을 하지말자
