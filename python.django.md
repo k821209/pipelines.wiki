@@ -1,5 +1,6 @@
 **장고아파치연동**
-* apache2 설치 
+* apache2 설치
+* apt-get install libapache2-mod-wsgi-py3 
 * 접속되는지 확인. 일단 80 포트 기본으로 쓸 거기 때문에 8888으로 바꾸는 짓을 하지말자
 * 기본 접속 포트 바꾸는 것은 /etc/apache2/ports.conf에 있다. Listen 어쩌고.. 
 * /etc/apache2/sites-available/ 에 아파치 호스팅의 기본설정이 있다. 
