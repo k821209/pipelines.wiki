@@ -3,6 +3,7 @@
 * upload 하는 static folder같은건 chmod 777 해주삼 
 * 특히 apache 가 접근할 static폴더에 꼭 chmod 777
 * apache2 설치
+* 아파치 실행하면서 나는 에러들은 cat /var/log/apache2/error.log
 * apt-get install libapache2-mod-wsgi-py3 
 * 접속되는지 확인. 일단 80 포트 기본으로 쓸 거기 때문에 8888으로 바꾸는 짓을 하지말자
 * 기본 접속 포트 바꾸는 것은 /etc/apache2/ports.conf에 있다. Listen 어쩌고.. 
