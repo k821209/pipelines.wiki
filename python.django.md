@@ -40,6 +40,12 @@
         </Directory>
 </VirtualHost>
 ```
+* static을 BASE_DIR에 잘 붙여놓고 아파치로 지정해줬다면, python3 manage.py collectstatic 실행. 그럼 admin도 static으로 들어감
+* 참고 : https://django.readthedocs.io/en/1.3.X/howto/deployment/modwsgi.html#serving-the-admin-files
+
+
+
+
 **Link to self **
 ```python
 <a class="item" href="{% url 'network:index' %}" target="_blank"> # network 라는 이름은 url에 정의 되어 있음 
