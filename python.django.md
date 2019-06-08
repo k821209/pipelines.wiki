@@ -5,8 +5,8 @@
 * /etc/apache2/sites-available/ 에 아파치 호스팅의 기본설정이 있다. 
 * pglhome.conf 같은걸 만들어놓고
 ```sh
-> a2dissite
-> a2ensite pglhome 
+> a2dissite 000-default # 기본 접속 화면을 금지 시킴.  
+> a2ensite pglhome      # 우리가 원하는 장고를 맵핑 시킬 콘피그 
 ```
 * 하면 pglhome.conf의 설정으로 아파치가 시작되게 된다. 
 * 그러므로 pglhome.conf를 설정해야한다. 
