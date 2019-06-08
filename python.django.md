@@ -13,41 +13,32 @@
 * 하면 pglhome.conf의 설정으로 아파치가 시작되게 된다. 
 * 그러므로 pglhome.conf를 설정해야한다. 
 * 그전에 기본 아파치 설정에서 다음을 추가 
-```sh
-# apache2.conf
-..
-WSGIPythonPath /usr/local/lib/python3.5/dist-packages # 아파치에서 사용할 파이선 패키지를 지정해줌
-WSGIScriptAlias / /home/k821209/PGL_page/pgl/wsgi.py
-
-<Directory /home/k821209/PGL_page/pgl/>
- <Files wsgi.py>
-  Require all granted
- </Files>
-</Directory>
-..
-```
 
 ```sh 
 # pglhome.conf
 <VirtualHost *:80>
-       ServerName django1
-        <Directory /home/bhkim/mysite/mysite>
-         <Files wsgi.py>
-                Require all granted
-         </Files>
+        WSGIDaemonProcess pgl.gnu.ac.kr threads=10 python-home=/home/k821209/PGL_page/:/usr/local/lib/python3.5/dist-packages/
+        WSGIProcessGroup pgl.gnu.ac.kr
+        WSGIScriptAlias /mysite /home/k821209/PGL_page/pgl/wsgi.py process-group=pgl.gnu.ac.kr
+
+
+        <Directory /home/k821209/PGL_page/pgl/>
+                <Files wsgi.py>
+                        Require all granted
+                </Files>
         </Directory>
 
-        #Alias /static/ /opt/django_demo/APP/static/
         Alias /files/ /home/k821209/PGL_page/files/
         <Directory /home/k821209/PGL_page/files>
             Order deny,allow
             Allow from all
         </Directory>
+        #<Directory /home/k821209/PGL_page/soy_vcf2genome>
+        #    Order deny,allow
+        #    Allow from all
+        #</Directory>
 
 
-        WSGIDaemonProcess django1 python-path=/usr/local/lib/python3.5/dist-packages
-        WSGIProcessGroup django1
-        WSGIScriptAlias / /home/k821209/PGL_page/pgl/wsgi.py process-group=django1
 
 </VirtualHost>
 ```
