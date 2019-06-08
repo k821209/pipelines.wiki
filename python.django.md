@@ -15,6 +15,13 @@
 # apache2.conf
 ..
 WSGIPythonPath /usr/local/lib/python3.5/dist-packages # 아파치에서 사용할 파이선 패키지를 지정해줌
+WSGIScriptAlias / /home/k821209/PGL_page/pgl/wsgi.py
+
+<Directory /home/k821209/PGL_page/pgl/>
+ <Files wsgi.py>
+  Require all granted
+ </Files>
+</Directory>
 ..
 ```
 
