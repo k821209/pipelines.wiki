@@ -2,8 +2,38 @@
 * apache2 설치 
 * 접속되는지 확인. 일단 80 포트 기본으로 쓸 거기 때문에 8888으로 바꾸는 짓을 하지말자
 * 기본 접속 포트 바꾸는 것은 /etc/apache2/ports.conf에 있다. Listen 어쩌고.. 
-* 
+* /etc/apache2/sites-available/ 에 아파치 호스팅의 기본설정이 있다. 
+* pglhome.conf 같은걸 만들어놓고
+```sh
+> a2dissite
+> a2ensite pglhome 
+```
+* 하면 pglhome.conf의 설정으로 아파치가 시작되게 된다. 
+* 그러므로 pglhome.conf를 설정해야한다. 
+```sh 
+# pglhome.conf
+<VirtualHost *:80>
+       ServerName django1
+        <Directory /home/bhkim/mysite/mysite>
+         <Files wsgi.py>
+                Require all granted
+         </Files>
+        </Directory>
 
+        #Alias /static/ /opt/django_demo/APP/static/
+        Alias /files/ /home/k821209/PGL_page/files/
+        <Directory /home/k821209/PGL_page/files>
+            Order deny,allow
+            Allow from all
+        </Directory>
+
+
+        WSGIDaemonProcess django1 python-path=/usr/local/lib/python3.5/dist-packages
+        WSGIProcessGroup django1
+        WSGIScriptAlias / /home/k821209/PGL_page/pgl/wsgi.py process-group=django1
+
+</VirtualHost>
+```
 **Link to self **
 ```python
 <a class="item" href="{% url 'network:index' %}" target="_blank"> # network 라는 이름은 url에 정의 되어 있음 
