@@ -73,7 +73,7 @@ from sqlalchemy import create_engine
 import os
 os.environ['DJANGO_SETTINGS_MODULE'] = 'mysite.settings'
 
-database_name = settings.DATABASES['default']['NAME']
+database_name = settings.DATABASES['default']['NAME'] # 데이터 베이스 이름은 setting를 참고해서 넣음. 별도의 sql파일을 만들때 꼭 체크
 database_url = 'sqlite:////%s'%database_name
 engine = create_engine(database_url, echo=False)
 df_django = pd.read_csv('GO_list.txt',sep='\t') # 넣고자하는 테이블. excel형식도 좋다. 테이블의 column 이름이 model에서 지정한것과 일치 해야한다. 
