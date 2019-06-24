@@ -82,7 +82,7 @@ class lemna_Router(object):
         "Point all operations on SoyPed models to 'soyped'"
         if model._meta.app_label == 'lemna_tandem':
             return 'lemna_tandemDB'
-        return None
+        return None # 이게 꼭 넌이 되어줘야한다.. 그래야 아닐경우 다음 항목으로 넘어간다... 이런젠장할 이것때문에 내가 
 
     def db_for_write(self, model, **hints):
         "Point all operations on SoyPed models to 'soyped'"
