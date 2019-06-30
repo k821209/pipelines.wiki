@@ -1,5 +1,9 @@
 http://www.futurile.net/2016/03/31/colormaps-in-matplotlib/
 
+**레이블**
+
+ax.set(xlabel='common xlabel', ylabel='common ylabel')
+
 **영역표시**
 ```python
 ax[n].axvspan(left, right, alpha=0.05, color='blue')
