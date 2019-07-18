@@ -4,6 +4,68 @@
 - https://gist.github.com/why-not/4582705
 - https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf
 
+**Pandas df to pdf**
+```python
+def to_html_pretty(df, filename='/tmp/out.html', title=''):
+    '''
+    Write an entire dataframe to an HTML file
+    with nice formatting.
+    Thanks to @stackoverflowuser2010 for the
+    pretty printer see https://stackoverflow.com/a/47723330/362951
+    '''
+    ht = ''
+    if title != '':
+        ht += '<h2> %s </h2>\n' % title
+    ht += df.to_html(classes='wide', escape=False)
+
+    with open(filename, 'w') as f:
+         f.write(HTML_TEMPLATE1 + ht + HTML_TEMPLATE2)
+
+HTML_TEMPLATE1 = '''
+<html>
+<head>
+<style>
+  h2 {
+    text-align: center;
+    font-family: Helvetica, Arial, sans-serif;
+  }
+  table { 
+    margin-left: auto;
+    margin-right: auto;
+  }
+  table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+  }
+  th, td {
+    padding: 5px;
+    text-align: center;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 90%;
+  }
+  table tbody tr:hover {
+    background-color: #dddddd;
+  }
+  .wide {
+    width: 90%; 
+  }
+</style>
+</head>
+<body>
+'''
+
+HTML_TEMPLATE2 = '''
+</body>
+</html>
+'''
+
+def df2pdf(df,out_pdf,title):
+    intermediate_html = '/tmp/intermediate.html'
+    to_html_pretty(df,intermediate_html,title)
+    import weasyprint
+    weasyprint.HTML(intermediate_html).write_pdf(out_pdf)
+```
+
 **SPSS to pandas**
 ```python
 import pandas as pd
