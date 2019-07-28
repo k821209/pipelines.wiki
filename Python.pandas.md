@@ -4,6 +4,24 @@
 - https://gist.github.com/why-not/4582705
 - https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf
 
+**Pandas corr to tree**
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+from scipy.cluster import hierarchy as hc
+import numpy as np
+# pandas .corr() 결과임. 
+df_diff_acc_same_treat.sort_index(inplace=True)
+df_diff_acc_same_treat = df_diff_acc_same_treat[df_diff_acc_same_treat.index]
+
+# 트리그리기 
+corr = 1 - df_diff_acc_same_treat 
+corr_condensed = hc.distance.squareform(corr) # convert to condensed
+z = hc.linkage(corr_condensed, method='average')
+dendrogram = hc.dendrogram(z, labels=corr.columns)
+plt.show()
+```
+
 **Pandas df to pdf**
 ```python
 def to_html_pretty(df, filename='/tmp/out.html', title=''):
