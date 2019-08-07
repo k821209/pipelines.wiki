@@ -28,7 +28,7 @@ from rpy2.robjects.packages import importr
 from rpy2.robjects import Formula,pandas2ri
 pandas2ri.activate()
 deseq = importr('DESeq2') # 패키지는 그냥 R 실행해서 깔아주는게 좋음. package 못찾는다고 그러면 lib_loc 잡아주면 된다고함. 
-
+                          # https://bioconductor.riken.jp/packages/3.0/bioc/html/DESeq2.html
 data = df_circa_count_col.values
 
 d = {}
