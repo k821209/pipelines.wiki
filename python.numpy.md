@@ -1,4 +1,15 @@
 ```python
+import numpy as np
+a1 = np.array(['a', 'b'])
+a2 = np.array(['E', 'F'])
+np.core.defchararray.add(a1, a2)
+#array(['aE', 'bF'], 
+#      dtype='<U2')
+```
+
+
+
+```python
 np.put(a,ix,values)
 #change values with index
 >>> a = np.arange(5)
