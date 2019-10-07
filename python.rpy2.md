@@ -2,7 +2,7 @@
 ```
 apt install r-core
 # which R 을 통해 어느 R을 실행하게 되는지 확인
-pip3 install rpy2
+pip3 install rpy2==2.7.9
 ```
 
 **rpy2 deseq2**
