@@ -604,6 +604,14 @@ vennPlot(counts=counts, ccol=c(rep(1,30),2), lcex=1.5, ccex=c(rep(1.5,5), rep(0.
 $/data2/k821209/programs/interproscan-5-RC4/interproscan.sh -appl Pfam -T /data2/k821209/Mungbean/maker4/TMP/ -i target.pep.fa
 ```
 
+**Repeatmasking**
+
+```sh
+#BuildDatabase -name echinosophora -engine ncbi echinosophora_p_pilon.fasta
+#RepeatModeler -pa 20 -engine ncbi -database echinosophora 2>&1 | tee repeatmodeler.log
+RepeatMasker -pa 20 -e ncbi -lib  echinosophora-families.fa -dir ./echinosophora_repeat_v1/ -gff echinosophora_p_pilon.fasta
+```
+
 **LTR search using gt**
 
 ```sh
