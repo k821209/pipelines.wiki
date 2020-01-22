@@ -1,3 +1,17 @@
+**xml**
+
+```python
+import xml.etree.ElementTree as elemTree
+
+for l in labels:
+    tree = elemTree.parse(l) # l : xml filename 
+    a = tree.find("filename")
+    t = dic[a.text.split('.')[0]]
+    a.text = t+'.jpg'
+    tree.write(t+'.xml')
+```
+
+
 **병렬화**
 ```python
 from sklearn.ensemble import RandomForestClassifier
