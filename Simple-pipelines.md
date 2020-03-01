@@ -1,3 +1,26 @@
+**dcGO 시각화**
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+def get_plot(url,label):
+    filename = label+'.'+url.split('/')[-1]
+    ! wget {url}
+    ! mv {url.split('/')[-1]} {filename}
+    
+    df_sb_enrich = pd.read_csv(filename,sep='\t',comment='#')
+    c = df_sb_enrich.reset_index().columns[1:]
+    df_sb_enrich = df_sb_enrich.reset_index()
+    df_sb_enrich.columns = list(c) + ['']
+    
+    df_sb_enrich.sort_values(by='Z-score',ascending=False).head(30).plot(kind='barh',x='GO term',y='Z-score',\
+                                                                         color='red',legend=False,xlim=(0,10),\
+                                                                         figsize=(4,6))
+    plt.ylabel('')
+    plt.xlabel('Z-score')
+    plt.savefig('{filename}.png'.format(filename=filename),dpi=300,bbox_inches='tight')
+    return df_sb_enrich
+```
+
 **엽록체 서열 NCBI에 업로드 방법**
 
 
