@@ -1,5 +1,6 @@
 **iqtree**
 ```sh
+# protein tree
 $ ./iqtree-1.6.12-Linux/bin/iqtree -s KOG0014_selectedSpecies.fas.fas -st AA -m TEST -bb 1000 -alrt 1000 -nt AUTO 
 ```
 
