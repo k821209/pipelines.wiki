@@ -1,3 +1,9 @@
+**iqtree**
+```sh
+$ ./iqtree-1.6.12-Linux/bin/iqtree -s KOG0014_selectedSpecies.fas.fas -st AA -m TEST -bb 1000 -alrt 1000 -nt AUTO 
+```
+
+
 **SequenceServer**
 ```sh
 $ docker run --rm -itp 4567:4567 -v /path-to-database-dir:/db wurmlab/sequenceserver:1.0.11
