@@ -1,3 +1,15 @@
+**mysql 설치할때 암호를 안물어보는 문제 생길때 (주로 도커에서 문제 발생)**
+```sh
+$ apt update 
+$ apt install lsb-core
+$ apt install wget 
+$ dpkg -i mysql-apt-config_0.8.15-1_all.deb # https://dev.mysql.com/downloads/repo/apt/
+$ apt update 
+$ apt install mysql-server
+
+```
+
+
 **window linux system에서 그래픽 화면쓰는 앱 실행하기**
 * xming 설치
 * export DISPLAY=localhost:0.0
