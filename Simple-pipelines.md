@@ -1,4 +1,7 @@
 **orthomcl-docker**
+
+https://www.jianshu.com/p/6f989a619c57
+
 ```
 dbVendor=mysql 
 # dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:localhost:3306
@@ -19,6 +22,9 @@ oracleIndexTblSpc=NONE
 > grant all privileges on orthomcl.* to 'pgl'@'localhost'; 
 > ALTER USER 'pgl'@'localhost' IDENTIFIED WITH mysql_native_password BY '7890uiop';
 > create database orthomcl;
+> SET GLOBAL local_infile = 1;
+> SET GLOBAL  tmp_table_size =1024*1024*1024;
+> SET GLOBAL innodb_buffer_pool_size=3*1024*1024*1024;
 ```
 
 
