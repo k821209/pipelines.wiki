@@ -1,7 +1,8 @@
-**orthomcl**
+**orthomcl-docker**
 ```
 dbVendor=mysql 
-dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:localhost:3306
+# dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:localhost:3306
+dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:mysql_socket=/var/run/mysqld/mysqld.sock
 dbLogin=pgl
 dbPassword=7890uiop
 similarSequencesTable=SimilarSequences
