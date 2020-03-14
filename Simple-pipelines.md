@@ -17,6 +17,7 @@ oracleIndexTblSpc=NONE
 > CREATE USER 'pgl'@'localhost' IDENTIFIED BY '7890uiop'; 
 > grant all privileges on orthomcl.* to 'pgl'@'localhost'; 
 > ALTER USER 'pgl'@'localhost' IDENTIFIED WITH mysql_native_password BY '7890uiop';
+> create database orthomcl;
 ```
 
 
