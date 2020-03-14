@@ -1,3 +1,25 @@
+**orthomcl**
+```
+dbVendor=mysql 
+dbConnectString=dbi:mysql:orthomcl:mysql_local_infile=1:localhost:3306
+dbLogin=pgl
+dbPassword=7890uiop
+similarSequencesTable=SimilarSequences
+orthologTable=Ortholog
+inParalogTable=InParalog
+coOrthologTable=CoOrtholog
+interTaxonMatchView=InterTaxonMatch
+percentMatchCutoff=50
+evalueExponentCutoff=-5
+oracleIndexTblSpc=NONE
+```
+```
+> CREATE USER 'pgl'@'localhost' IDENTIFIED BY '7890uiop'; 
+> grant all privileges on orthomcl.* to 'pgl'@'localhost'; 
+> ALTER USER 'pgl'@'localhost' IDENTIFIED WITH mysql_native_password BY '7890uiop';
+```
+
+
 **iqtree**
 ```sh
 # protein tree
