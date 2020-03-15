@@ -1,5 +1,10 @@
 **orthomcl-docker**
 
+```
+> docker run -v /data/k821209/:/data/ -d -e MYSQL_ROOT_PASSWORD=7890uiop --name mysql_orthomcl mysql
+> docker exec -it mysql_orthomcl bash 
+```
+
 https://www.jianshu.com/p/6f989a619c57
 
 ```
