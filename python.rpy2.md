@@ -43,9 +43,13 @@ dds_deseq   = deseq.DESeq(dds)
 dds_results = deseq.results(dds_deseq)
 
 mat_obj = dds_results.slots['listData']
-df_deseq = pandas2ri.ri2py_dataframe(mat_obj)
-df_deseq.index = mat_obj.names
-df_deseq = df_deseq.T 
+
+# df_deseq = pandas2ri.ri2py_dataframe(mat_obj)
+# df_deseq.index = mat_obj.names
+# df_deseq = df_deseq.T 
+
+df_deseq = pd.DataFrame(dict(zip(mat_obj.names, map(list,list(mat_obj))))) # rpy3부터는 이렇게
+
 df_deseq['gene'] = df_circa_count_col.index
 df_deseq_col = df_deseq
 
