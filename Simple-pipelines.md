@@ -1,3 +1,34 @@
+**dollop tree**
+https://github.com/guyleonard/orthomcl_tools
+```python
+#+ dollo
+from tqdm import tqdm
+
+from collections import Counter
+df_dollo = pd.DataFrame()
+for c in tqdm(df_clusters.columns): 
+    d = Counter(set([x.split('|')[0] for x in df_clusters.loc['genes'][c].split(',')]))
+    for s in ['ZMA','ZMYS','OSA','SPO','WAU']:
+        try:
+            df_dollo.at[c,s] = d[s]
+        except KeyError:
+            df_dollo.at[c,s] = 0
+
+with open('dollo.phy','w') as f: 
+    print(' '.join(map(str,df_dollo.T.shape)),file=f)
+    for c in df_dollo.columns:
+        print(c,''.join(map(str,df_dollo[c].astype(int).values)),sep=' '*(10-len(c)),file=f)
+#-
+```
+```
+phylip dollop  # 숫자로 선택하는거 전부 yes로 outfile뽑자 
+perl ../extract_dollop_output_sequences_v2-fast.pl -i outfile -s 27661 -o output -cr -l -g list.txt
+# 27661 : orthomcl 클러스터갯수
+# list.txt : orthomcl 클러스터아이디 리스트 (엔터) 
+# outfile : phylip dollop 결과물 
+
+```
+
 **orthomcl-docker**
 
 ```
