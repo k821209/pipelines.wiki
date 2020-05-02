@@ -60,6 +60,26 @@ $ python3 manage.py migrate
 $ python3 manage.py runserver 0.0.0.0:8888
 ```
 3. table loading
+```python
+# new way 
+import sqlite3
+import pandas as pd
+
+v1 = pd.read_csv('PosInFo_v1.csv')
+v2 = pd.read_csv('PosInFo_v2.csv')
+
+con = sqlite3.connect('../db.sqlite3')
+cur = con.cursor()
+
+cur.executemany("INSERT INTO v1 (Pos_v4, Pos_v1, Pos_v1_Info) VALUES (?,?,?)",v1.values)
+cur.executemany("INSERT INTO v2 (Pos_v4, Pos_v2, Pos_v2_Info) VALUES (?,?,?)",v2.values)
+
+con.commit()
+con.close()
+```
+
+
+
 ```sh
 # manage.py 가 있는 directory
 $ vi db_create.py
