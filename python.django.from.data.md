@@ -71,7 +71,7 @@ v2 = pd.read_csv('PosInFo_v2.csv')
 con = sqlite3.connect('../db.sqlite3')
 cur = con.cursor()
 
-cur.executemany("INSERT INTO v1 (Pos_v4, Pos_v1, Pos_v1_Info) VALUES (?,?,?)",v1.values)
+cur.executemany("INSERT INTO v1 (Pos_v4, Pos_v1, Pos_v1_Info) VALUES (?,?,?)",v1.values) # INTO 다음의 v1은 model에서 지정해준 class Meta: dbtable = 'v1' 
 cur.executemany("INSERT INTO v2 (Pos_v4, Pos_v2, Pos_v2_Info) VALUES (?,?,?)",v2.values)
 
 con.commit()
