@@ -37,6 +37,8 @@ TO:
 ExecStart=/usr/bin/dockerd -g /home/docker -H fd://
 ```
 ```sh
+# https://www.guguweb.com/2019/02/07/how-to-move-docker-data-directory-to-another-location-on-ubuntu/
+> sudo rsync -aP /var/lib/docker/ /path/to/your/docker # 기존 도커들 옮기기 rsync는 비교를 통해 카피해줌 (중복은 카피안함)
 > systemctl start docker
 ```
 
