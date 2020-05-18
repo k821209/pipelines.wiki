@@ -1,7 +1,10 @@
 * flask를 이용해서 함수를 서비스할 수 있음. 
 * 대충 이해한 전체 구조 
 * 외부세계 -> Docker (3002포트) -> Nginx (8000포트) -> Gunicorn (5000포트)  
-
+```sh
+# 설치
+sudo apt-get install nginx
+```
 ```sh
 > rm /etc/nginx/sites-available/default
 > rm /etc/nginx/sites-enabled/default
