@@ -4,6 +4,14 @@
 - https://gist.github.com/why-not/4582705
 - https://github.com/pandas-dev/pandas/blob/master/doc/cheatsheet/Pandas_Cheat_Sheet.pdf
 
+**pandas plot**
+```python
+# pandas x ticks label rotation
+ax = eedf[3].value_counts().head(20).plot('bar')
+ax.set_xticklabels(ax.get_xticklabels(),rotation=45,ha='right')
+plt.show()
+```
+
 **Pandas corr to tree**
 ```python
 import pandas as pd
