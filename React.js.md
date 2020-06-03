@@ -69,6 +69,7 @@ import React from 'react';
 function Food(props){ # 여기서 props 가 json모양의 데이터라는 것을 알고 있고 keys를 알고 있고 그중의 일부만 쓸때
                       # 예를 들어 fav 변수만 사용하고 싶다면 props 대신에 {fav} 라고 입력해놓으면 props 의 fav 의 value만
                       # 사용가능하다. return 에서 fav로 바로 사용가능 
+                      # props 에는 꼭 key를 만들어줘야 에러가 안남
     return (
         console.log(props)
         <h1>hello {props.fav} </h1> # props 를 html표현 단에서 사용하기 위해서는 {} 로 변수명을 묶어주면됨. 
