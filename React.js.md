@@ -48,6 +48,11 @@ function App() {
 
 export default App;
 ```
+```sh
+# prop-types install : 컴포넌트들의 props을 관리해주는 도우미 툴... 코딩이 난잡해지면 꼭 써야할듯 
+npm i prop-types 
+```
+
 * 기본개념 
 ```javascript 
 # potato.js
