@@ -14,7 +14,26 @@ starting react.js
 ## scripts 의 test, eject는 삭제 
 # 테스트 실행 
 > npm start 
+# git 붙이기
+> git init
+> 등등
 ```
+```javascript
+# index.js
+import React from 'react';
+import ReactDOM from 'react-dom';
+import './index.css';
+import App from './App';
+
+
+ReactDOM.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+  document.getElementById('root')
+);
+```
+
 
 
 ```sh
