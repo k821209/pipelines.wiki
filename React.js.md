@@ -50,7 +50,7 @@ export default App;
 ```
 ```sh
 # prop-types install : 컴포넌트들의 props을 관리해주는 도우미 툴... 코딩이 난잡해지면 꼭 써야할듯 
-npm i prop-types 
+npm i prop-types # 설치하게 되면 packages.json 이 업데이트 되어 있는 것을 볼 수 있음 
 ```
 
 * 기본개념 
