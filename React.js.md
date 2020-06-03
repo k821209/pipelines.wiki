@@ -71,8 +71,8 @@ function Food(props){ # 여기서 props 가 json모양의 데이터라는 것을
                       # 사용가능하다. return 에서 fav로 바로 사용가능 
     return (
         console.log(props)
-        <h1>hello</h1> 
-    )
+        <h1>hello {props.fav} </h1> # props 를 html표현 단에서 사용하기 위해서는 {} 로 변수명을 묶어주면됨. 
+    ) 
 }
 
 function App(){
