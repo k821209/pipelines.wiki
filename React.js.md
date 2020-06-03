@@ -82,7 +82,15 @@ function App(){
 {
 
 ```
+* 기본문법
+```javascript
+const certainArray = [1,2,3,4]
+certainArray.map(function) # array 형식에 바로 map 메서드가 들어있음. 괄호안에 필요한 함수를 넣으면 그만임. 
+                           # 괄호안에 function(){return calc} 로 진행하면 return의 output 으로 array가 생성
+                           # function 표현은 ES6 ()=>{} 가능  
 
+
+```
 ```sh
 # ngrok 설치. 저렇게 안하면 에러남. 
 $ npm install -g ngrok --unsafe-perm=true --allow-root
