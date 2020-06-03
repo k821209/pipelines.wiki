@@ -52,6 +52,15 @@ export default App;
 # prop-types install : 컴포넌트들의 props을 관리해주는 도우미 툴... 코딩이 난잡해지면 꼭 써야할듯 
 npm i prop-types # 설치하게 되면 packages.json 이 업데이트 되어 있는 것을 볼 수 있음 
 ```
+```javascript
+# prop-types 활용
+import PropTypes from 'prop-types';
+Food.propTypes = {
+   name = PropTypes.string.isRequired
+   age  = PropTypes.string.isRequired # 이런식으로 Prop에 들어가는 변수들의 성격 및 필수 여부를 미리 지정할 수 있음 
+                                      # Warning을 뿜는다. 
+}
+```
 
 * 기본개념 
 ```javascript 
