@@ -55,7 +55,7 @@ npm i prop-types # 설치하게 되면 packages.json 이 업데이트 되어 있
 ```javascript
 # prop-types 활용
 import PropTypes from 'prop-types';
-Food.propTypes = {
+Food.propTypes = {                    # Food는 정의 되어 있는 함수(콤포넌트) 임. 
    name = PropTypes.string.isRequired
    age  = PropTypes.string.isRequired # 이런식으로 Prop에 들어가는 변수들의 성격 및 필수 여부를 미리 지정할 수 있음 
                                       # Warning을 뿜는다. 
