@@ -66,7 +66,9 @@ export default name; # App.js 외에 컴포넌트가 정의되어 있을 경우�
 
 import React from 'react';
 
-function Food(props){
+function Food(props){ # 여기서 props 가 json모양의 데이터라는 것을 알고 있고 keys를 알고 있고 그중의 일부만 쓸때
+                      # 예를 들어 fav 변수만 사용하고 싶다면 props 대신에 {fav} 라고 입력해놓으면 props 의 fav 의 value만
+                      # 사용가능하다. return 에서 fav로 바로 사용가능 
     return (
         console.log(props)
         <h1>hello</h1> 
