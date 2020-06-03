@@ -60,12 +60,26 @@ function name(){  # component이름이 됨 향후 해당 컴포넌트는 html문
 }
 
 export default name; # App.js 외에 컴포넌트가 정의되어 있을 경우에 App.js에서 불러서 쓰기 위해서는 export를 해줘야함 
- 
- 
+```
+```javascript
+# App.js 
 
+import React from 'react';
+
+function Food(props){
+    return (
+        console.log(props)
+        <h1>hello</h1> 
+    )
+}
+
+function App(){
+    return (
+        <div><Food fav='kimchi' boy={true} /></div>  # Food component다음에 들어가는 fav 등등을 property라고 부름 줄여서 props 라고 함. 이것은 Food component의 일종의 parameter로 들어가며 json 형식의 object로 들어가는것을 console.log(props) 로 확인 가능 
+)
+{
 
 ```
-
 
 ```sh
 # ngrok 설치. 저렇게 안하면 에러남. 
