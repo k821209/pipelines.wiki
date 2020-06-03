@@ -1,3 +1,14 @@
+starting react.js 
+```sh
+# node.js 가 설치되어야함 
+> node -v 
+# npm 이 설치되어있을것 
+# npx 를 설치해야함 
+> npm install npx -g # global install로 npx를 설치함 
+
+```
+
+
 ```sh
 # ngrok 설치. 저렇게 안하면 에러남. 
 $ npm install -g ngrok --unsafe-perm=true --allow-root
