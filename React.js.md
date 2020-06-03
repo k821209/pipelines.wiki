@@ -18,6 +18,8 @@ starting react.js
 > git init
 > 등등
 ```
+
+* 초기 셋업은 다음과 같이 
 ```javascript
 # index.js
 import React from 'react';
@@ -45,6 +47,23 @@ function App() {
 }
 
 export default App;
+```
+* 기본개념 
+```javascript 
+# potato.js
+import React from 'react';
+
+function name(){  # component이름이 됨 향후 해당 컴포넌트는 html문법이 들어가는 곳에서 <name /> 식으로 삽입이 된다. 
+    return(  # 여러줄이 들어갈 경우 괄호를 열어주고, 한줄일 경우에는 괄호가 없어도 된다. 
+        <h1>Hello</h1># 여기에는 HTML 문법이 들어온다.    
+    ) 
+}
+
+export default name; # App.js 외에 컴포넌트가 정의되어 있을 경우에 App.js에서 불러서 쓰기 위해서는 export를 해줘야함 
+ 
+ 
+
+
 ```
 
 
