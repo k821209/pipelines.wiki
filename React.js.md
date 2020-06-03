@@ -5,7 +5,15 @@ starting react.js
 # npm 이 설치되어있을것 
 # npx 를 설치해야함 
 > npm install npx -g # global install로 npx를 설치함 
-
+# 원하는 디렉토리를 만들고
+> npx create-react-app {appName} 
+# VSC로 열기
+> code {appName}
+# 기본 파일 관리 
+# package.json 
+## scripts 의 test, eject는 삭제 
+# 테스트 실행 
+> npm start 
 ```
 
 
