@@ -1,3 +1,10 @@
+**눈에보이는 콤파트먼트 쪼개서 리스트 만들기**
+```python
+graphs = list(nx.connected_components(G_sub_final))
+for x in df_kog_ix.loc[graphs[0]]['KO'].dropna().drop_duplicates().values:
+    print(x)
+```
+
 **community detection**
 
 http://perso.crans.org/aynaud/communities/
