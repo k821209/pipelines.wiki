@@ -1,9 +1,6 @@
 **candle chart를 이용해 boxplot그리기**
 
 ```javascript
-
-
-
 // class 안쪽
 
 // box plot을 위해 quantile 함수
