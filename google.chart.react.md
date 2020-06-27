@@ -43,7 +43,7 @@ upData = upData.concat(['color:green'])
 var downData = downLabel.concat([Math.min(...dwExpArray), this.quantile(dwExpArray, 0.25), this.quantile(dwExpArray, 0.75), Math.max(...dwExpArray)])
 downData = downData.concat(['color:blue'])
 
-# render part 
+// render part 
 <Chart
 	width={'100%'}
 	height={350}
