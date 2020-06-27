@@ -4,9 +4,9 @@
 
 
 
-# class 안쪽
+// class 안쪽
 
-# box plot을 위해 quantile 함수
+// box plot을 위해 quantile 함수
 // sort array ascending
 asc = arr => arr.sort((a, b) => a - b);
 
@@ -32,12 +32,12 @@ quantile = (arr, q) => {
 		return sorted[base];
 	}
 };
-# 함수끝 
+// 함수끝 
 
 const upLabel = ['Floating']
 const downLabel = ['Drowning']
-# ... 을 써주면 계층하나가 풀리는 기능
-# [1,2,3,4,...[5,6,7]] -> [1,2,3,4,5,6,7] 
+// ... 을 써주면 계층하나가 풀리는 기능
+// [1,2,3,4,...[5,6,7]] -> [1,2,3,4,5,6,7] 
 var upData = upLabel.concat([Math.min(...upExpArray), this.quantile(upExpArray, 0.25), this.quantile(upExpArray, 0.75), Math.max(...upExpArray)])
 upData = upData.concat(['color:green']) 
 var downData = downLabel.concat([Math.min(...dwExpArray), this.quantile(dwExpArray, 0.25), this.quantile(dwExpArray, 0.75), Math.max(...dwExpArray)])
@@ -50,7 +50,7 @@ downData = downData.concat(['color:blue'])
 	chartType="CandlestickChart"
 	loader={<div>Loading Chart</div>}
 	data={[
-		['phase', 'a', 'b', 'c', 'd', { role: "style" }],  # role : style 이라고 해줘야 해당 columns 이 스타일 용이라는 것을 인식함 
+		['phase', 'a', 'b', 'c', 'd', { role: "style" }],  // role : style 이라고 해줘야 해당 columns 이 스타일 용이라는 것을 인식함 
 		downData,
 		upData,
 	]}
