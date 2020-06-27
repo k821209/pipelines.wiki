@@ -1,6 +1,38 @@
+**candle chart를 이용해 boxplot그리기**
+
 ```javascript
 
+
+
 # class 안쪽
+
+# box plot을 위해 quantile 함수
+// sort array ascending
+asc = arr => arr.sort((a, b) => a - b);
+
+sum = arr => arr.reduce((a, b) => a + b, 0);
+
+mean = arr => this.sum(arr) / arr.length;
+
+// sample standard deviation
+std = (arr) => {
+	const mu = this.mean(arr);
+	const diffArr = arr.map(a => (a - mu) ** 2);
+	return Math.sqrt(this.sum(diffArr) / (arr.length - 1));
+};
+
+quantile = (arr, q) => {
+	const sorted = this.asc(arr);
+	const pos = (sorted.length - 1) * q;
+	const base = Math.floor(pos);
+	const rest = pos - base;
+	if (sorted[base + 1] !== undefined) {
+		return sorted[base] + rest * (sorted[base + 1] - sorted[base]);
+	} else {
+		return sorted[base];
+	}
+};
+# 함수끝 
 
 const upLabel = ['Floating']
 const downLabel = ['Drowning']
