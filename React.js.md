@@ -115,3 +115,36 @@ $ ngrok http 3000 # port 3000인 경우
 ```sh
 $ npx create-react-app weather
 ```
+
+
+**배포**
+
+```sh
+$ apt update
+$ cd react_apps/
+$ apt install git
+$ git clone https://github.com/k821209/rnaseq_app.git
+$ apt install -y npm, nginx, vim, systemctl
+$ npm install react-scripts
+$ npm run build
+$ rm /etc/nginx/sites-available/default
+$ rm /etc/nginx/sites-enabled/default
+$ cd /etc/nginx/sites-available/
+$ touch app.conf
+$ vi app.conf
+$ ln -s /etc/nginx/sites-available/app.conf /etc/nginx/sites-enabled/app.conf
+$ systemctl stop nginx
+$ systemctl start nginx
+```
+
+```coffee
+# app.conf
+server {
+  listen 8000;
+  location / {
+    root   /react_apps/rnaseq_app/build;
+    index  index.html index.htm;
+    try_files $uri $uri/ /index.html;
+  }
+}         
+```
