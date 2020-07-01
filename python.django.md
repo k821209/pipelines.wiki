@@ -1,3 +1,22 @@
+**장고,gunicorn,nginx**
+```sh
+drwxr-xr-x 5 root root     160 Jul  1 03:31 ./
+drwxr-xr-x 6 root root     149 Jul  1 03:22 ../
+drwxr-xr-x 2 root root       6 Jul  1 03:31 .empty/
+drwxr-xr-x 4 root root     203 Jul  1 03:19 RNAseqAPI/
+drwxr-xr-x 3 root root     117 Jul  1 03:19 RNAseqDB/
+-rw-r--r-- 1 root root    1045 Jul  1 03:19 csv2sql.py
+-rw-r--r-- 1 root root 3760128 Jul  1 03:19 db.sqlite3
+-rw-r--r-- 1 root root     540 Jul  1 03:19 manage.py
+-rw-r--r-- 1 root root 4986701 Jul  1 03:19 sarco_count.pk
+/data/RNAseqDB/RNAseqDB# 
+```
+```sh
+$ gunicorn --bind 0.0.0.0:8000 RNAseqDB.wsgi
+```
+
+
+
 **장고아파치연동**
 * 장고 view 에서 불러오는 기본 데이터들은 (csv같은것) 은 절대경로로 불러와야함.
 * upload 하는 static folder같은건 chmod 777 해주삼 
