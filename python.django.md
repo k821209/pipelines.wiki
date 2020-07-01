@@ -9,10 +9,7 @@ drwxr-xr-x 3 root root     117 Jul  1 03:19 RNAseqDB/
 -rw-r--r-- 1 root root 3760128 Jul  1 03:19 db.sqlite3
 -rw-r--r-- 1 root root     540 Jul  1 03:19 manage.py
 -rw-r--r-- 1 root root 4986701 Jul  1 03:19 sarco_count.pk
-/data/RNAseqDB/RNAseqDB# 
-```
-```sh
-$ gunicorn --bind 0.0.0.0:8000 RNAseqDB.wsgi
+/data/RNAseqDB/RNAseqDB# gunicorn --bind 0.0.0.0:8000 RNAseqDB.wsgi
 ```
 
 
