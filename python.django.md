@@ -1,4 +1,22 @@
 **장고,gunicorn,nginx**
+
+project명 : RNAseqDB
+
+```python
+# urls.py
+# static 을 gunicorn이 불러오려면 이런 설정이 필요 
+from django.contrib.staticfiles.urls import staticfiles_urlpatterns
+
+...
+
+urlpatterns += staticfiles_urlpatterns()
+```
+```sh
+# settings.py
+# wsgi 할려면 static 설정해야함 
+echo "STATIC_ROOT = os.path.join(BASE_DIR, 'static')" >> RNAseqDB/settings.py
+python manage.py collectstatic
+```
 ```sh
 drwxr-xr-x 5 root root     160 Jul  1 03:31 ./
 drwxr-xr-x 6 root root     149 Jul  1 03:22 ../
