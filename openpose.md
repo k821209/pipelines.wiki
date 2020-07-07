@@ -6,4 +6,6 @@
 > apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev
 > apt-get install libatlas-base-dev
 > apt-get install libgtk2.0-dev and pkg-config
+# rebuild opencv
+
 ```
