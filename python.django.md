@@ -30,6 +30,7 @@ drwxr-xr-x 3 root root     117 Jul  1 03:19 RNAseqDB/
 /data/RNAseqDB/RNAseqDB# gunicorn --bind 0.0.0.0:8000 RNAseqDB.wsgi
 ```
 
+* nginx 는 flask 방식을 따르면 된다. 
 
 
 **장고아파치연동**
