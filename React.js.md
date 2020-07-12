@@ -124,7 +124,7 @@ $ apt update
 $ cd react_apps/
 $ apt install git
 $ git clone https://github.com/k821209/rnaseq_app.git
-$ apt install -y npm, nginx, vim, systemctl
+$ apt install -y npm nginx vim systemctl
 $ npm install react-scripts
 $ npm run build
 $ rm /etc/nginx/sites-available/default
