@@ -35,6 +35,7 @@ perl add_internal_node_labels.pl > outtree_nodelabel
 
 ```
 ```R
+# plot_tree_gains_loss_in_R.r
 library(ggplot2)
 library(ggtree)
 
