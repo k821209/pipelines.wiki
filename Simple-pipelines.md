@@ -26,8 +26,23 @@ perl ../extract_dollop_output_sequences_v2-fast.pl -i outfile -s 27661 -o output
 # 27661 : orthomcl 클러스터갯수
 # list.txt : orthomcl 클러스터아이디 리스트 (엔터) 
 # outfile : phylip dollop 결과물 
+# output_old 디렉토리 생성
+cd output_old
+old2new.ipynb 실행해서 outfile.phy_newstyle_report.txt 생성
+R < plot_tree_gains_loss_in_R.r --no-save # 트리생성 다음 segment에서 수정 여부 확인 
 perl add_internal_node_labels.pl > outtree_nodelabel
-# outtree 를 인풋으로 가짐 .. 해당 코드를 살펴보면 
+# outtree 를 인풋으로 가짐 .. 해당 코드를 살펴보면 다음 segment에서 확인... 
+
+```
+```R
+library(ggplot2)
+library(ggtree)
+
+user_report <- read.csv("outfile.phy_newstyle_report.txt", sep = "\t", header=TRUE, as.is=1, row.names=NULL) # infile 이름 
+user_tree <- read.tree("outtree_nodelabel") # tree파일 이름 add_internal_node_labels.pl 의 결과물 
+user_p <- ggplot(user_tree, aes(x, y), ladderize=TRUE) + geom_tree() + theme_tree() + geom_tiplab(size=3, align=TRUE, color="purple", x=13) + xlab("") + ylab("") + geom_text(aes(label=Gain, x=branch,subset=!isTip), size=3, color="springgreen4", vjust=-0.6) + geom_text(aes(label=Gain,subset=isTip), size=3, color="springgreen4", hjust=0, x=13.5) + geom_text(aes(label=Loss, x=branch,subset=!isTip), size=3, color="firebrick3", vjust=1.3) + geom_text(aes(label=Loss,subset=isTip), size=3, color="firebrick3", hjust=0, x=14) + geom_text(aes(label=node,subset=!isTip), size=2, hjust=-1.5,color="grey") + scale_x_continuous(expand = c(.1, .2))
+user_p <- user_p %<+% user_report
+print(user_p)
 ```
 ```perl
 #add_internal_node_labels.pl
