@@ -26,9 +26,41 @@ perl ../extract_dollop_output_sequences_v2-fast.pl -i outfile -s 27661 -o output
 # 27661 : orthomcl 클러스터갯수
 # list.txt : orthomcl 클러스터아이디 리스트 (엔터) 
 # outfile : phylip dollop 결과물 
-
+perl add_internal_node_labels.pl > outtree_nodelabel
+# outtree 를 인풋으로 가짐 .. 해당 코드를 살펴보면 
 ```
+```perl
+#add_internal_node_labels.pl
+#!/usr/bin/perl
+use strict;
+use warnings;
 
+use Bio::Phylo::IO qw(parse); # bioperl 깔기 귀찮으므로 bioperl 도커를 활용하자 
+
+#my $newick  = '(((trad,necr),didi),(nagr,(chre,phra)));';
+
+my $filename = 'outtree'; # 인풋으로 outtree가 들어감
+open my $newick_file, '<', $filename or die "Could not open file '$filename' $!";
+
+my $newick_tree = '';
+while (my $line = <$newick_file>) {
+  chomp $line;
+  $newick_tree = $line;
+}
+
+my $tree    = parse( '-format' => 'newick', '-string' => $newick_tree )->first;
+my $number_of_leaves = 23; # 인풋 species갯수 꼭 바꿔주라
+my $counter = $number_of_leaves + 1;
+
+$tree->visit(
+    sub {
+        my $node = shift;
+        $node->set_name( $counter++ ) if $node->is_internal;
+    }
+);
+
+print $tree->to_newick( '-nodelabels' => 1 );
+```
 **orthomcl-docker**
 
 ```
