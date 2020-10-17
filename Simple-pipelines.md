@@ -1,6 +1,8 @@
 **dollop tree**
 https://github.com/guyleonard/orthomcl_tools
 ```python
+# dollo gainloss : 각 클레이드를 기준으로 모두 존재하는 것으로 나오는 것들은 root으로 들어가는듯
+#                  이끼 클레이드에서 0 랜드플랜트 클레이드에서 1 이면, 랜드 플랜트 gain. (순차적으로 root으로 간주하고 새로 계산) 
 #+ dollo
 from tqdm import tqdm
 
