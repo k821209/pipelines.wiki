@@ -1,3 +1,20 @@
+**대용량파일허용**
+```config
+# nginx.config
+...
+client_max_body_size 5000M;
+...
+```
+```python
+# django setting.py
+FILE_UPLOAD_MAX_MEMORY_SIZE = 5242880000 # 5 MB
+
+```
+```sh
+$ service nginx reload
+```
+
+
 **장고,gunicorn,nginx**
 
 project명 : RNAseqDB
