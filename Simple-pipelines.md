@@ -238,7 +238,8 @@ def get_rankdf(fi_sum,df_mat_ix_sub,y): # df_mat_ixi_sub : columns이 정해지�
 **vcf2matrix**
 
 ```python
-def matrix(x):
+def matrix(x,c_gt):
+    import numpy as np
     allele = np.array([x['REF']] + x['ALT'].split(','))
     gt_list = x[c_gt]
     def change(i):
