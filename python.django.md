@@ -1,3 +1,7 @@
+**django 3 suit install**
+```
+> pip install https://github.com/darklow/django-suit/tarball/v2
+```
 **대용량파일허용**
 ```config
 # nginx.config
