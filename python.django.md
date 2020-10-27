@@ -56,7 +56,31 @@ drwxr-xr-x 3 root root     117 Jul  1 03:19 RNAseqDB/
 ```
 
 * nginx 는 flask 방식을 따르면 된다. 
-
+```sh
+server{
+        listen 8888;
+        server_name thisApp;
+        client_max_body_size 5000M;
+        root /data/forestDB;
+        location / {
+                proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
+                proxy_set_header Host $http_host;
+                proxy_redirect off;
+               if (!-f $request_filename) {
+                        proxy_pass http://0.0.0.0:5000;
+                        break;
+                        }
+                }
+        location /static{
+            alias /data/forestDB/static;
+            proxy_pass http://0.0.0.0:5000; #
+        }
+        location /media{
+            alias /data/forestDB/media;
+            proxy_pass http://0.0.0.0:5000; #
+        }
+}
+```
 
 **장고아파치연동**
 * 장고 view 에서 불러오는 기본 데이터들은 (csv같은것) 은 절대경로로 불러와야함.
