@@ -1,3 +1,22 @@
+**django api setting**
+```
+conda install -yc conda-forge django-cors-headers
+```
+```
+INSTALLED_APPS = (
+    ...
+    'corsheaders',
+    ...
+)
+MIDDLEWARE_CLASSES = (
+    ...
+    'corsheaders.middleware.CorsMiddleware',
+    'django.middleware.common.CommonMiddleware',
+    ...
+)
+```
+
+
 **django 3 suit install**
 ```
 > pip install https://github.com/darklow/django-suit/tarball/v2
