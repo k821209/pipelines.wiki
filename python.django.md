@@ -1,5 +1,5 @@
 **django api setting**
-
+https://www.django-rest-framework.org/#installation
 
 ```
 # cors
