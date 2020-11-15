@@ -1,5 +1,8 @@
 **django api setting**
+
+
 ```
+# cors
 conda install -yc conda-forge django-cors-headers
 ```
 ```
