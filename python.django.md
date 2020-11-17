@@ -34,6 +34,16 @@ client_max_body_size 5000M;
 ```
 ```python
 # django setting.py
+
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+FILE_UPLOAD_MAX_MEMORY_SIZE = 5242880000  # 5 MB
+REST_FRAMEWORK = {
+    'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
+    'PAGE_SIZE': 10
+}
+
 FILE_UPLOAD_MAX_MEMORY_SIZE = 5242880000 # 5 MB
 
 ```
