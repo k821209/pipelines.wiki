@@ -1,3 +1,42 @@
+**mapping and snp calling**
+
+```sh
+# mapping.sh
+SAMPLE=${3}
+READ1=${1}
+READ2=${2}
+REF=/data/k821209/KKH/ref/GCF_000188075.1_Si_gnG_genomic.fna
+touch ${SAMPLE}.bwa.start
+bwa mem -t 20 $REF $READ1 $READ2 -o ${SAMPLE}.sam 
+touch ${SAMPLE}.bwa.end
+```
+```sh
+# mapping2.sh
+SAMPLE=${1}
+REF=/data/k821209/KKH/ref/GCF_000188075.1_Si_gnG_genomic.fna
+samtools fixmate -O bam ${SAMPLE}.sam ${SAMPLE}.bam &&
+rm ${SAMPLE}.sam 
+sambamba sort -t 5 -o ${SAMPLE}.sort.bam ${SAMPLE}.bam --tmpdir ./tmp &&
+touch ${SAMPLE}.sort.end
+bcftools mpileup -g 10 -Oz -o ${SAMPLE}.gvcf.gz -f ${REF} ${SAMPLE}.sort.bam &&
+bcftools index ${SAMPLE}.gvcf.gz
+```
+```sh
+# merge.sh
+bcftools merge -Oz --gvcf ../ref/GCF_000188075.1_Si_gnG_genomic.fna --merge all -o ant_merged.vcf.v1.gz *.gvcf.gz 
+```
+```sh
+# call
+bcftools call -mv ant_merged.vcf.v1.gz -o ant_merged.vcf.v1.gz.mv.vcf
+```
+```sh
+# plink
+# to grep with minimum allele count (mac)
+/data/k821209/tomato/program/plink2 --mac 3 --min-alleles 2 --out ${1}.plink2 --export vcf --new-id-max-allele-len 20 truncate --set-all-var-ids @:#:\$1,\$2 --vcf ${1} --freq cols=chrom,pos,ref,alt,eq,nobs --allow-extra-chr
+
+```
+
+
 **dollop tree**
 https://github.com/guyleonard/orthomcl_tools
 ```python
