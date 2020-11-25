@@ -1,5 +1,7 @@
 **basics install**
 
+https://github.com/Jiefei-Wang/Painless-R-compilation-and-installation-on-Ubuntu/blob/master/README.md
+
 installing recent R
 ```sh 
 sudo vi /etc/apt/sources.list
