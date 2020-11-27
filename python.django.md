@@ -1,3 +1,7 @@
+**django debug=false 설정을 위한 static 세팅 확인**
+
+
+
 **django api setting**
 
 https://www.django-rest-framework.org/#installation
