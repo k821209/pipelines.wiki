@@ -1,3 +1,16 @@
+**patch**
+```
+안녕하세요. 여기저기 헤매다가 질문을 올립니다. 
+DRF로 API만들고 React로 API를 불러서 화면에 띄우고 입력받은 데이터를 DRF에 axios로 업데이트를 하는 구성을 만들고 있습니다. ModelViewSet을 써서 view를 구성했더니 별 무리없이 axios.patch로 입력받은 값을 디비에 업데이트하는게 가능했습니다. 
+조금 다른 니즈가 있어서 웹에서 axios로 업데이트 하는게 아니라, 파이썬에서 requests 모듈을 써서 똑같이 patch로 디비값을 업데이트 하려니 Method Not Allowed 가 뜹니다. 
+파이썬에서 쓰는 requests모듈과 리엑트의 axios가 하는일이 다른건지요. 파이썬에서 patch를 통해 업데이트를 하려면 어떤 방법을 써야할까요 
+미리 감사드립니다.
+```
+```
+알아냈습니다. ;; axios에서는 url을 ~~~~/?auto_id=1이렇게 주고 param을 줘도 큰 문제가 없었는데 python requests에서는 url 을 ~~~~/1/ 이런모양으로 주고 param을 줘야하는것이군요! https://www.django-rest-framework.org/tutorial/6-viewsets-and-routers/?fbclid=IwAR2DthW_8vfuzb3WZXcePoQcuqtkw5eDaY8YCxykZONrjg5AfKxWtjOeDDk
+```
+
+
 **django debug=false 설정을 위한 static 세팅 확인**
 
 
