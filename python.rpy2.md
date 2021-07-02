@@ -37,6 +37,14 @@ d["key_1"] = robjects.IntVector(categories)
 dataframe = robjects.DataFrame(d)
 design = Formula("~ key_1")
 
+# https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html#interactions
+# 이렇게 가능 Multi factor design
+categories = tuple(c_cat) # 실험디자인 지정. 
+d["treat"] = robjects.StrVector(treat)
+d["type"] = robjects.IntVector(typ)
+dataframe = robjects.DataFrame(d)
+design = Formula("~ type + treat + type:treat")
+
 # Create the design matrix, and run DESeqDataSetFromMatrix
 dds         = deseq.DESeqDataSetFromMatrix(countData=data, colData=dataframe,design=design)
 dds_deseq   = deseq.DESeq(dds)
