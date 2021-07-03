@@ -3,9 +3,9 @@
 ****
 **error**
 ```
-ValueError: The field admin.LogEntry.user was declared with a lazy reference to 'recommend.authuser', but app 'recommend' doesn't provide model 'authuser'
-https://stackoverflow.com/questions/50324561/valueerror-the-field-admin-logentry-user-was-declared-with-a-lazy-reference/65112242
-연관된 admin이나 폼을 모두 코멘트 아웃 하고
+# ValueError: The field admin.LogEntry.user was declared with a lazy reference to 'recommend.authuser', but app 'recommend' doesn't provide model 'authuser'
+# https://stackoverflow.com/questions/50324561/valueerror-the-field-admin-logentry-user-was-declared-with-a-lazy-reference/65112242
+# 연관된 admin이나 폼을 모두 코멘트 아웃 하고
 # comment AUTH_USER_MODEL in settings.py so it points to default User model
 python manage.py migrate auth zero
 # uncomment to be AUTH_USER_MODEL='recommend.AuthUser'
