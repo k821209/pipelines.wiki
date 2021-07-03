@@ -10,6 +10,8 @@
 python manage.py migrate auth zero
 # uncomment to be AUTH_USER_MODEL='recommend.AuthUser'
 python manage.py migrate auth
+python manage.py migrate appname 
+python manage.py migrate 
 ```
 
 **patch**
