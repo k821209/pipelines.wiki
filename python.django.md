@@ -1,5 +1,13 @@
 **login 구현**
+```
 # https://developer0809.tistory.com/98
+conda install -yc conda-forge django-allauth
+conda install -yc conda-forge  django-rest-auth
+conda install -yc conda-forge django-cors-headers
+conda install -yc conda-forge django-filter
+conda install -yc conda-forge djangorestframework
+```
+
 ****
 **error**
 ```
