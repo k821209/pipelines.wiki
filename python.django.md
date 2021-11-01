@@ -1,5 +1,90 @@
 **django, react, 하나의 포트**
+```nginx
+server{
+        listen 8888;
+        server_name thisApp;
+        client_max_body_size 5000M;
+        root /data;
+        location /api {
+                proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
+                proxy_set_header Host $http_host;
+                proxy_redirect off;
+               if (!-f $request_filename) {
+                        proxy_pass http://0.0.0.0:5000;
+                        break;
+                        }
+                }
+        location /static_django {
+            root /data/static;
+            proxy_pass http://0.0.0.0:5000; #
+        }
+        location /media {
+            root /data/media;
+            proxy_pass http://0.0.0.0:5000; #
+        }
+        location / {
+            root   /data/reactapp/build;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+        }
+
+}
+# /data/omics-react/build
+
+#server {
+#  listen 8888;
+#  location / {
+#    root   /data/gnurdb/build;
+#    index  index.html index.htm;
+#    try_files $uri $uri/ /index.html;
+#  }
+#}
 ```
+
+```python
+# setting.py
+
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+MEDIA_URL = '/media/'
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+FILE_UPLOAD_MAX_MEMORY_SIZE = 5242880000  # 5 MB
+# STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+# STATIC_ROOT = '/static/'
+STATIC_URL = '/static_django/'
+print(BASE_DIR)
+
+```
+
+```python
+# main:urls.py
+from django.contrib import admin
+from django.urls import path
+from django.conf.urls import url, include
+from app.views import Researcher_view
+from rest_framework import routers
+from django.contrib.staticfiles.urls import staticfiles_urlpatterns
+from django.conf.urls.static import static
+from django.conf import settings
+
+
+
+router = routers.DefaultRouter()
+router.register('Researcher', Researcher_view)
+
+urlpatterns = [
+    path('api/admin/', admin.site.urls),
+    # url(r'^', include(router.urls)),
+    path('api/', include(router.urls)),
+    path('markdownx/', include('markdownx.urls')),
+]
+
+urlpatterns += staticfiles_urlpatterns()
+urlpatterns += static(settings.MEDIA_URL,
+                      document_root=settings.MEDIA_ROOT)
+urlpatterns += static(settings.STATIC_URL,
+                              document_root=settings.STATIC_ROOT)
+
+print(urlpatterns)
 ```
 
 
