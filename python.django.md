@@ -1,3 +1,50 @@
+**django react, ssl**
+```
+server{
+        # listen 8888;
+        listen 8889 ssl;
+        # proxy_ssl_server_name on;
+
+        #ssl_password_file /etc/nginx/ssl/pw.txt;
+        ssl_certificate /etc/nginx/ssl/cert.crt;
+        ssl_certificate_key /etc/nginx/ssl/cert.key;
+
+        ssl_session_timeout 5m;
+        #ssl_protocols SSLv2 SSLv3 TLSv1;
+        ssl_ciphers HIGH:!aNULL:!MD5;
+        ssl_prefer_server_ciphers on;
+
+        server_name tools.gnu.ac.kr;
+        client_max_body_size 5000M;
+
+        root /data;
+        location /api {
+                proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
+                proxy_set_header Host $http_host;
+                proxy_redirect off;
+               if (!-f $request_filename) {
+                        proxy_pass http://0.0.0.0:5000;
+                        break;
+                        }
+                }
+        location /static_django {
+            root /data/static;
+            proxy_pass http://0.0.0.0:5000; #
+        }
+        location /media {
+            root /data/media;
+            proxy_pass http://0.0.0.0:5000; #
+        }
+        location / {
+            root   /data/gnurdb/build;
+            index  index.html index.htm;
+            try_files $uri $uri/ /index.html;
+        }
+
+}
+```
+
+
 **django, react, 하나의 포트**
 ```nginx
 server{
