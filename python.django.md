@@ -43,6 +43,10 @@ server{
 
 }
 ```
+```
+# SSL 설정하고 server nginx restart 시에 다음이 뜬다. 비번은 업체에 문의 !!! 
+Enter PEM pass phrase:
+```
 
 
 **django, react, 하나의 포트**
