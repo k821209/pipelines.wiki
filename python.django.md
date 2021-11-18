@@ -27,13 +27,13 @@ server{
                         break;
                         }
                 }
-        location /static_django {
-            root /data/static;
-            proxy_pass http://0.0.0.0:5000; #
+        location /static_django/ {
+            alias /data/static/;
+            #proxy_pass http://0.0.0.0:5000; # debug = False 하고 나서는 proxy_pass를 없애주자. 장고를 통해서 static을 서빙 안하기 때문이다
         }
-        location /media {
-            root /data/media;
-            proxy_pass http://0.0.0.0:5000; #
+        location /media/ {
+            alias /data/media/;
+            #proxy_pass http://0.0.0.0:5000; #
         }
         location / {
             root   /data/gnurdb/build;
